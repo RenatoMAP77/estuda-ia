@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Answer, api, ApiError, Doc, SessionInfo, Source, where } from './api'
+import { Answer, api, ApiError, Doc, EDITION, SessionInfo, Source, where } from './api'
+import { onEngineStatus, type EngineStatus } from './api.edge'
 
 type ChatItem =
   | { role: 'user'; text: string; id: string }
@@ -340,6 +341,29 @@ function Quiz({ ready, openSource }: { ready: boolean; openSource: (id: number) 
   )
 }
 
+/* ------------------------------------------------------------------ modelos locais (edição web) */
+function EngineBanner() {
+  const [st, setSt] = useState<EngineStatus | null>(null)
+  const [dl, setDl] = useState<Record<string, { loaded: number; total: number }>>({})
+  useEffect(() => onEngineStatus(s => {
+    if (s.phase === 'download') setDl(d => ({ ...d, [`${s.model}:${s.total}`]: { loaded: s.loaded, total: s.total } }))
+    setSt(s)
+  }), [])
+  if (!st || st.phase === 'ready') return null
+  if (st.phase === 'indexing') return <p className="hint banner-info" role="status">Indexando material neste navegador: {st.done} de {st.total} trechos…</p>
+  if (st.phase === 'error') return <p role="alert" className="error banner">Não foi possível carregar os modelos de busca neste navegador ({st.message}). Recarregue a página; se persistir, use um navegador atualizado (Chrome, Edge ou Firefox) em um computador.</p>
+  const files = Object.values(dl)
+  const loaded = files.reduce((a, f) => a + f.loaded, 0), total = files.reduce((a, f) => a + f.total, 0)
+  const pct = total ? Math.min(100, Math.round(100 * loaded / total)) : 0
+  return (
+    <div className="hint banner-info" role="status" aria-live="polite">
+      Preparando os modelos de busca no seu navegador{total ? ` (${Math.round(loaded / 1e6)} de ${Math.round(total / 1e6)} MB, ${pct}%)` : '…'}.
+      Na primeira visita isso leva alguns minutos; depois fica guardado no navegador.
+      {total > 0 && <progress max={100} value={pct} aria-label="Progresso do download dos modelos" />}
+    </div>
+  )
+}
+
 /* ------------------------------------------------------------------ app */
 export default function App() {
   const [session, setSession] = useState<SessionInfo | null | undefined>(undefined)
@@ -386,6 +410,7 @@ export default function App() {
           </div>
         )}
       </header>
+      {session && EDITION === 'edge' && <EngineBanner />}
       {toast && <p role="alert" className="error banner" onClick={() => setToast('')}>{toast}</p>}
       <main id="main">
         {!session ? (
@@ -396,7 +421,11 @@ export default function App() {
               <li><strong>Sem cadastro:</strong> a sessão é anônima e fica só neste navegador.</li>
               <li><strong>Retenção de 24 horas:</strong> arquivos, trechos e conversas são apagados automaticamente após 24 h, ou na hora, quando você clicar em “Encerrar e excluir tudo”.</li>
               <li><strong>Finalidade:</strong> seus arquivos são usados apenas para responder às suas perguntas nesta sessão e nunca para treinar modelos.</li>
-              <li><strong>Processamento:</strong> a busca nos documentos roda no nosso servidor. Apenas os trechos mais relevantes de cada pergunta são enviados a um provedor de modelo de linguagem (Groq, EUA), configurado sem retenção.</li>
+              {EDITION === 'edge' ? (
+                <li><strong>Processamento:</strong> a leitura dos arquivos, a busca e a verificação das respostas rodam <strong>no seu navegador</strong>; os arquivos não são enviados a nenhum servidor. Apenas os trechos mais relevantes de cada pergunta são enviados a um provedor de modelo de linguagem (Groq, EUA) para redigir a resposta. Na primeira visita o navegador baixa os modelos de busca (~400 MB, uma única vez).</li>
+              ) : (
+                <li><strong>Processamento:</strong> a busca nos documentos roda no nosso servidor. Apenas os trechos mais relevantes de cada pergunta são enviados a um provedor de modelo de linguagem (Groq, EUA), configurado sem retenção.</li>
+              )}
               <li><strong>Limites:</strong> o assistente pode errar; confira sempre as fontes citadas. Quando não houver evidência nos materiais, ele dirá isso em vez de inventar.</li>
             </ul>
             <button className="btn primary big" onClick={start}>Iniciar sessão de estudo</button>
@@ -421,7 +450,7 @@ export default function App() {
           </div>
         )}
       </main>
-      <footer className="foot">EstudaIA v1.0 · Time de Engenharia de IA 30 · PUC Minas · Tópicos em Computação I</footer>
+      <footer className="foot">EstudaIA v{EDITION === 'edge' ? '1.1 (edição web)' : '1.0'} · <a href="https://github.com/RenatoMAP77/estuda-ia">código-fonte</a> · Time de Engenharia de IA 30 · PUC Minas · Tópicos em Computação I</footer>
       <SourceDialog chunkId={source} onClose={() => setSource(null)} />
     </>
   )

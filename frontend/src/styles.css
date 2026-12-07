@@ -81,3 +81,6 @@ fieldset { border: 1px solid var(--border); border-radius: .5rem; }
 .dialog-head { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
 .chunk { white-space: pre-wrap; background: #f6f7f9; border-left: 4px solid var(--primary); margin: .5rem 0 0; padding: .75rem; max-height: 60vh; overflow: auto; }
 .foot { text-align: center; color: var(--muted); font-size: .85rem; padding: 1.5rem 1rem; }
+.banner-info { background: #eef4ff; padding: .6rem 1rem; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.banner-info progress { width: min(320px, 100%); }
+.foot a { color: inherit; }

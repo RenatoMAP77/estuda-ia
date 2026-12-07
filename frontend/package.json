@@ -6,9 +6,13 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "build:edge": "tsc --noEmit && vite build --mode edge",
+    "sample": "tsx scripts/build-sample.ts ../sample_data/Enem2023_Dia1_Caderno1_Azul_INEP.pdf public/sample/enem2023-dia1-index.json"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "pdfjs-dist": "^4.10.38",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
@@ -16,6 +20,8 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
+    "fake-indexeddb": "^6.2.9",
+    "tsx": "^4.23.15",
     "typescript": "~5.6.3",
     "vite": "^6.0.3"
   }

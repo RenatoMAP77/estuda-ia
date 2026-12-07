@@ -1,3 +1,5 @@
+import * as edge from './api.edge'
+
 export type Doc = {
   id: string; filename: string; kind: string; size_bytes: number;
   status: 'aguardando' | 'processando' | 'concluido' | 'erro'; error: string | null;
@@ -41,7 +43,7 @@ async function req<T>(method: string, url: string, body?: unknown, form?: FormDa
   return data as T
 }
 
-export const api = {
+const serverApi = {
   getSession: () => req<SessionInfo>('GET', '/api/session'),
   startSession: () => req<SessionInfo>('POST', '/api/session'),
   endSession: () => req('DELETE', '/api/session'),
@@ -65,6 +67,33 @@ export const api = {
     req<{ score: number; total: number; results: { n: number; your_answer: number | null; correct_index: number; correct: boolean; explanation: string; source: Source }[] }>(
       'POST', `/api/quiz/${id}/submit`, { answers }),
 }
+
+// ------------------------------------------------------------------ edição web (processamento no navegador)
+export const EDITION: 'edge' | 'server' = import.meta.env.VITE_EDITION === 'edge' ? 'edge' : 'server'
+
+function viaWorker<T>(op: string, ...args: unknown[]): Promise<T> {
+  return edge.call<T>(op, ...args).catch((e: any) => { throw new ApiError(e?.message || 'Erro inesperado.', e?.status ?? 500, e?.kind || 'erro', e?.corrId) })
+}
+
+const edgeApi: typeof serverApi = {
+  getSession: () => viaWorker('getSession'),
+  startSession: () => viaWorker('startSession'),
+  endSession: () => viaWorker('endSession'),
+  listDocs: () => viaWorker('listDocs'),
+  upload: files => edge.uploadFiles(files),
+  loadSample: () => viaWorker('loadSample', new URL('/sample/enem2023-dia1-index.json', location.href).href),
+  deleteDoc: id => viaWorker('deleteDoc', id),
+  ask: question => viaWorker('ask', question),
+  history: () => viaWorker('history'),
+  clearHistory: () => viaWorker('clearHistory'),
+  chunk: id => viaWorker('chunk', id),
+  feedback: (msgId, useful, reason) => viaWorker('feedback', msgId, useful, reason),
+  summary: (level, document_id, theme) => viaWorker('summary', level, document_id || null, theme || null),
+  quiz: n => viaWorker('quiz', n),
+  submitQuiz: (id, answers) => viaWorker('submitQuiz', id, answers),
+}
+
+export const api = EDITION === 'edge' ? edgeApi : serverApi
 
 export const where = (s: { page: number | null; section: string | null; filename: string }) =>
   `${s.filename}, ${s.page ? `página ${s.page}` : `seção “${s.section}”`}`
