@@ -9,5 +9,11 @@ __pycache__/
 eval/results/raw_*
 .env.*
 !.env.example
+!frontend/.env.edge
 *.log
 .venv/
+
+# Cloudflare (segredos locais do wrangler dev)
+.dev.vars
+.dev.vars.*
+.wrangler/
