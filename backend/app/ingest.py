@@ -253,7 +253,7 @@ def index_document(document_id: str) -> dict:
                     "INSERT INTO chunks (document_id, session_id, ord, page, section, content, n_tokens, flagged, embedding)"
                     " VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)",
                     [(document_id, row["session_id"], ch["ord"], ch["page"], ch["section"], ch["text"],
-                      ch["n_tokens"], ch["flagged"], v) for ch, v in zip(chunks, vecs)])
+                      ch["n_tokens"], ch["flagged"], v) for ch, v in zip(chunks, vecs, strict=False)])
             timings["indexacao_ms"] = int((time.perf_counter() - t) * 1000)
             timings["total_ms"] = int((time.perf_counter() - t0) * 1000)
             c.execute("UPDATE documents SET status='concluido', pages=%s, n_chunks=%s, blob=NULL, timings=%s "

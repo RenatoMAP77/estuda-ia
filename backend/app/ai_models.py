@@ -35,7 +35,7 @@ class _FakeEmbedder:
             for w in re.findall(r"\w+", t.lower()):
                 if w in ("query", "passage") or len(w) < 3:
                     continue
-                h = int(hashlib.md5(w.encode()).hexdigest(), 16)
+                h = int(hashlib.md5(w.encode(), usedforsecurity=False).hexdigest(), 16)
                 v[h % 768] += 1.0
             n = np.linalg.norm(v)
             out.append(v / n if n else v)

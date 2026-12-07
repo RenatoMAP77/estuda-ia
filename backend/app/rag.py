@@ -80,7 +80,7 @@ def hybrid_search(session_id: str, question: str) -> list[dict]:
 
 def rerank_candidates(question: str, cands: list[dict]) -> list[dict]:
     scores = rerank(question, [c["content"] for c in cands])
-    for c, s in zip(cands, scores):
+    for c, s in zip(cands, scores, strict=False):
         c["score"] = s
     return sorted(cands, key=lambda c: -c["score"])
 
@@ -153,7 +153,7 @@ def verify(out: dict, ctx: list[dict]) -> tuple[list[dict], dict]:
         return [], stats
     vecs = embed_passages([s["text"] for s in sentences])
     kept = []
-    for s, v in zip(sentences, vecs):
+    for s, v in zip(sentences, vecs, strict=False):
         cites = [c for c in dict.fromkeys(s.get("citations", [])) if isinstance(c, str)]
         bad = [c for c in cites if c not in valid]
         stats["invalid_ids"] += len(bad)

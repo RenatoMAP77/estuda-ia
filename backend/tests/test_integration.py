@@ -1,13 +1,12 @@
 """Testes de integração/contrato: API + PostgreSQL/pgvector + Redis + LLM simulado (INT-01..INT-20 do plano)."""
 import os
-import time
 
 import pytest
 from fastapi.testclient import TestClient
 
 pytestmark = pytest.mark.skipif(not os.getenv("DATABASE_URL"), reason="requer PostgreSQL e Redis")
 
-from app import ingest, main, quotas  # noqa: E402
+from app import ingest, main  # noqa: E402
 from app.db import conn  # noqa: E402
 
 DOC_A = """# Fotossíntese

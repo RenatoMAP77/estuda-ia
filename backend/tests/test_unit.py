@@ -1,8 +1,7 @@
 """Testes unitários (sem banco): validação, segmentação, verificação de citações, guardrails, parser JSON."""
-import numpy as np
 import pytest
 
-from app import ingest, rag
+from app import rag
 from app.ingest import ValidationError, chunk_units, extract_units, validate_upload
 from app.llm import LLMError, parse_json
 
