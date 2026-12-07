@@ -29,14 +29,16 @@ export async function index() {
 }
 
 // ------------------------------------------------------------------ chamada à função de borda
-export type GenResult = { blocked: boolean; data: any; tokens: number }
+export type GenResult = { blocked: boolean; data: any; tokens: number; model?: string }
 export let generateUrl = '/api/generate'
-export const setGenerateUrl = (u: string) => { generateUrl = u }
+let extraHeaders: Record<string, string> = {}
+/** Usado só pelo script de avaliação (Node) para apontar para o servidor publicado. */
+export const setGenerateUrl = (u: string, headers: Record<string, string> = {}) => { generateUrl = u; extraHeaders = headers }
 
 export async function generate(body: Record<string, unknown>): Promise<GenResult> {
   let r: Response
   try {
-    r = await fetch(generateUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    r = await fetch(generateUrl, { method: 'POST', headers: { 'Content-Type': 'application/json', ...extraHeaders }, body: JSON.stringify(body) })
   } catch {
     throw new EngineError('Sem conexão com o servidor. Verifique sua internet e tente novamente.', 0, 'rede')
   }
@@ -159,6 +161,7 @@ export async function answer(question: string, session: store.SessionRec) {
   }
   let reason: string | null = null
   let stats: Record<string, number | boolean> = {}
+  const models: string[] = []
   if (!top.length || best < RAG.retrieval.tau) {
     reason = 'abaixo_do_limiar' // ramo 9b: nenhuma chamada ao modelo de linguagem
   } else {
@@ -169,6 +172,7 @@ export async function answer(question: string, session: store.SessionRec) {
       for (const retry of [false, true]) {
         const r = await generate({ task: 'answer', question: standalone, chunks: ctx.map(wire), retry, corr_id: corr })
         tokens += r.tokens
+        if (r.model) models.push(r.model)
         if (r.blocked) { reason = 'bloqueado_filtro_saida'; break }
         if (r.data?.insufficient_evidence) { reason = 'llm_sinalizou'; break }
         const v = await verify(r.data?.sentences || [], ctx)
@@ -199,7 +203,7 @@ export async function answer(question: string, session: store.SessionRec) {
   }
   if (reason) { result.refused = true; result.refusal_reason = reason; result.answer = REFUSAL }
   timings.total_ms = Math.round(performance.now() - t0)
-  Object.assign(result, { timings, tokens, verify: stats })
+  Object.assign(result, { timings, tokens, verify: stats, models })
 
   const now = Date.now()
   await store.put('messages', { id: `${now}-u`, ts: now, role: 'user', content: { text: question, standalone } })
@@ -209,6 +213,6 @@ export async function answer(question: string, session: store.SessionRec) {
   result.message_id = id
   logEvents([{ kind: 'question', corr_id: corr, anon_session: session.anon_id, ok: true, latency_ms: timings.total_ms,
     cited: result.citations.length > 0, refused: result.refused, tokens, reason,
-    detail: { best_score: top.length ? +best.toFixed(3) : null, ...timings, ...stats } }])
+    detail: { best_score: top.length ? +best.toFixed(3) : null, models, ...timings, ...stats } }])
   return result
 }

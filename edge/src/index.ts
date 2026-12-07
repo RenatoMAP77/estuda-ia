@@ -58,11 +58,12 @@ async function addUsage(env: Env, key: string, n: number) {
   await db(env).run('INSERT INTO usage(day,key,n) VALUES(?,?,?) ON CONFLICT(day,key) DO UPDATE SET n=n+excluded.n', day(), key, n)
 }
 
-async function checkQuota(env: Env, ipKey: string, task: string) {
+async function checkQuota(env: Env, ipKey: string, task: string, trusted = false) {
   const cap = Number(env.DAILY_TOKEN_CAP || 170000)
   if (await usage(env, 'tokens') >= cap)
     throw new HttpError(429, 'O EstudaIA atingiu o teto diário de uso do modelo de linguagem (controle de custo). As consultas ' +
       'voltam a funcionar à 0h UTC (21h de Brasília). Seus materiais continuam salvos neste navegador até expirarem.', 'limite')
+  if (trusted) return null // avaliação oficial do time (token de administração): só o teto global se aplica
   const isGen = task === 'quiz' || task === 'summary'
   const lim = Number(isGen ? env.IP_GENERATIONS_PER_DAY || 15 : env.IP_QUESTIONS_PER_DAY || 60)
   const k = `${isGen ? 'g' : 'q'}:${ipKey}`
@@ -73,33 +74,42 @@ async function checkQuota(env: Env, ipKey: string, task: string) {
 }
 
 // ------------------------------------------------------------------ LLM
-async function groq(env: Env, model: string, system: string, user: string, schema: { name: string; schema: object },
-  maxTokens: number): Promise<{ data: any; tokens: number }> {
+async function groqOnce(env: Env, model: string, system: string, user: string, schema: { name: string; schema: object },
+  maxTokens: number): Promise<{ data: any; tokens: number; model: string } | { fail: string; wait?: number }> {
   const body: any = {
     model, temperature: 0.2, max_completion_tokens: maxTokens,
     messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     response_format: { type: 'json_schema', json_schema: { name: schema.name, strict: true, schema: schema.schema } },
   }
   if (model.startsWith('openai/gpt-oss')) { body.reasoning_effort = 'low'; body.include_reasoning = false }
+  let r: Response
+  try {
+    r = await fetch(GROQ, { method: 'POST', headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body), signal: AbortSignal.timeout(25000) })
+  } catch { return { fail: 'timeout' } }
+  if (r.status === 429) return { fail: 'rate_limit', wait: Number(r.headers.get('retry-after')) || 2 }
+  if (!r.ok) return { fail: r.status >= 500 ? 'indisponivel' : `http_${r.status}` }
+  const out: any = await r.json()
+  try { return { data: JSON.parse(out.choices?.[0]?.message?.content || ''), tokens: out.usage?.total_tokens ?? 0, model } }
+  catch { return { fail: 'invalid_json' } }
+}
+
+/** Chama o modelo com nova tentativa (respeitando retry-after até 8 s) e, se o limite por minuto do modelo
+ *  principal estourar, recorre ao modelo reserva (limites independentes no plano gratuito do Groq). */
+async function groq(env: Env, model: string, system: string, user: string, schema: { name: string; schema: object },
+  maxTokens: number): Promise<{ data: any; tokens: number; model: string }> {
+  const fallback = env.LLM_REWRITE_MODEL || 'openai/gpt-oss-20b'
+  const plan = model === fallback ? [model, model] : [model, model, fallback]
   let last = ''
-  for (let attempt = 0; attempt < 2; attempt++) {
-    let r: Response
-    try {
-      r = await fetch(GROQ, { method: 'POST', headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify(body), signal: AbortSignal.timeout(25000) })
-    } catch {
-      last = 'timeout'; continue
-    }
-    if (r.status === 429) { last = 'rate_limit'; await new Promise(res => setTimeout(res, 2000)); continue }
-    if (!r.ok) { last = `http_${r.status}`; if (r.status >= 500) continue; break }
-    const out: any = await r.json()
-    const content: string = out.choices?.[0]?.message?.content || ''
-    let data: any
-    try { data = JSON.parse(content) } catch { last = 'invalid_json'; continue }
-    return { data, tokens: out.usage?.total_tokens ?? 0 }
+  for (const m of plan) {
+    const res = await groqOnce(env, m, system, user, schema, maxTokens)
+    if ('data' in res) return res
+    last = res.fail
+    if (res.fail === 'rate_limit' && m === model && res.wait! <= 8) await new Promise(ok => setTimeout(ok, res.wait! * 1000))
+    else if (res.fail.startsWith('http_4')) break
   }
   throw new HttpError(503, {
-    rate_limit: 'O modelo de linguagem está recebendo muitas solicitações agora.',
+    rate_limit: 'O modelo de linguagem está recebendo muitas solicitações agora. Aguarde um minuto e tente de novo.',
     timeout: 'O modelo de linguagem demorou demais para responder.',
   }[last] ?? 'O serviço de modelo de linguagem está indisponível no momento.', 'falha_tecnica')
 }
@@ -138,11 +148,12 @@ async function generate(env: Env, req: Request, body: any) {
   const ip = req.headers.get('CF-Connecting-IP') || 'local'
   const ipKey = await sha(`${day()}|${ip}`) // IP nunca é armazenado: só um hash diário
   const answerModel = env.LLM_ANSWER_MODEL || 'openai/gpt-oss-120b'
-  let result: { data: any; tokens: number }
+  const trusted = !!env.ADMIN_TOKEN && req.headers.get('x-admin-token') === env.ADMIN_TOKEN
+  let result: { data: any; tokens: number; model: string }
   let quotaKey: string | null = null
   switch (task) {
     case 'answer': {
-      quotaKey = await checkQuota(env, ipKey, task)
+      quotaKey = await checkQuota(env, ipKey, task, trusted)
       const q = String(body.question || '').slice(0, 1000)
       if (q.length < 2) throw new HttpError(400, 'Pergunta vazia.')
       const extra = body.retry ? '\n\nAtenção: cite em cada frase o ID do trecho que a sustenta e não afirme nada que não esteja nos trechos.' : ''
@@ -151,7 +162,7 @@ async function generate(env: Env, req: Request, body: any) {
       break
     }
     case 'rewrite': {
-      await checkQuota(env, ipKey, 'answer')
+      await checkQuota(env, ipKey, 'answer', trusted)
       const hist = (Array.isArray(body.history) ? body.history : []).slice(-6)
         .map((h: any) => `${h.role === 'user' ? 'Estudante' : 'Assistente'}: ${String(h.text || '').slice(0, 600)}`).join('\n')
       result = await groq(env, env.LLM_REWRITE_MODEL || 'openai/gpt-oss-20b', REWRITE_SYSTEM,
@@ -159,7 +170,7 @@ async function generate(env: Env, req: Request, body: any) {
       break
     }
     case 'summary': {
-      quotaKey = await checkQuota(env, ipKey, task)
+      quotaKey = await checkQuota(env, ipKey, task, trusted)
       const level = LEVELS[body.level] ? body.level : 'medio'
       if (body.partials) {
         const lines = (body.partials as any[]).slice(0, 40).map(p => `- ${String(p.text).slice(0, 500)} (fontes: ${(p.citations || []).join(', ')})`).join('\n')
@@ -175,7 +186,7 @@ async function generate(env: Env, req: Request, body: any) {
       break
     }
     case 'quiz': {
-      quotaKey = await checkQuota(env, ipKey, task)
+      quotaKey = await checkQuota(env, ipKey, task, trusted)
       const n = Math.max(5, Math.min(10, Number(body.n) || 5))
       result = await groq(env, answerModel, QUIZ_SYSTEM, `${ctxBlock(validChunks(body.chunks, 4), MAX_CHARS.quiz)}\n\nCrie ${n + 3} questões objetivas, distribuídas entre os trechos.`,
         SCHEMAS.quiz, 3500)
@@ -188,9 +199,9 @@ async function generate(env: Env, req: Request, body: any) {
   if (quotaKey) await addUsage(env, quotaKey, 1)
   if (leaks(result.data)) {
     await logEvent(env, { kind: 'guardrail', corr_id: String(body.corr_id || ''), ok: true, reason: 'filtro_saida' })
-    return { blocked: true, data: null, tokens: result.tokens }
+    return { blocked: true, data: null, tokens: result.tokens, model: result.model }
   }
-  return { blocked: false, data: result.data, tokens: result.tokens }
+  return { blocked: false, data: result.data, tokens: result.tokens, model: result.model }
 }
 
 // ------------------------------------------------------------------ métricas anônimas

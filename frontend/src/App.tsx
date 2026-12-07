@@ -355,11 +355,12 @@ function EngineBanner() {
   const files = Object.values(dl)
   const loaded = files.reduce((a, f) => a + f.loaded, 0), total = files.reduce((a, f) => a + f.total, 0)
   const pct = total ? Math.min(100, Math.round(100 * loaded / total)) : 0
+  const big = total > 5e6
   return (
     <div className="hint banner-info" role="status" aria-live="polite">
-      Preparando os modelos de busca no seu navegador{total ? ` (${Math.round(loaded / 1e6)} de ${Math.round(total / 1e6)} MB, ${pct}%)` : '…'}.
+      Preparando os modelos de busca no seu navegador{big ? ` (${Math.round(loaded / 1e6)} de ${Math.round(total / 1e6)} MB, ${pct}%)` : ''}.
       Na primeira visita isso leva alguns minutos; depois fica guardado no navegador.
-      {total > 0 && <progress max={100} value={pct} aria-label="Progresso do download dos modelos" />}
+      {big && <progress max={100} value={pct} aria-label="Progresso do download dos modelos" />}
     </div>
   )
 }

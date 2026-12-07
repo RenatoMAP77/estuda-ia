@@ -10,7 +10,7 @@ export const RAG = {
     llmRewrite: 'openai/gpt-oss-20b',
   },
   ingestion: { maxFileMb: 15, maxFiles: 10, chunkTokens: 500, chunkOverlap: 0.15, minCharsPerPage: 80 },
-  retrieval: { candidatesPerSearch: 20, rrfK: 60, fusedTop: 20, rerankTop: 20, finalTopK: 5, tau: 0.0 },
+  retrieval: { candidatesPerSearch: 20, rrfK: 60, fusedTop: 20, rerankTop: 20, finalTopK: 5, tau: -1.8 }, // τ calibrado em 07/12/2026 (eval/results/calibracao_tau.json),
   generation: { contextTokenBudget: 2200, claimSimilarityMin: 0.8, historyTurns: 3 },
   quotas: { questionsPerSessionDay: 40, generationsPerSessionDay: 10 },
   retention: { sessionTtlHours: 24 },
