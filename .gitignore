@@ -1,0 +1,13 @@
+.env
+data/raw/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.coverage
+*.pyc
+eval/results/raw_*
+.env.*
+!.env.example
+*.log
+.venv/
