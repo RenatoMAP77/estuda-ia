@@ -137,3 +137,22 @@ def test_quiz_validation_rules(monkeypatch):
     out, stats = features.validate_questions(qs, by_tid, 10)
     assert len(out) == 1
     assert stats["duplicate"] == 1 and stats["malformed"] == 3 and stats["unsupported"] == 1
+
+
+def test_quiz_ambiguity_margin_and_labels(monkeypatch):
+    from app import features
+
+    # A alternativa "perto" fica 1,0 acima da correta (ruído, dentro da margem); "longe" fica 3,0 acima (ambígua)
+    scores = {"certa": 2.0, "perto": 3.0, "longe": 5.0}
+    monkeypatch.setattr(features, "rerank", lambda q, ps: [next((v for k, v in scores.items() if q.endswith(k)), -1.0)])
+    by_tid = {"T1": {"content": "texto"}}
+    qs = [
+        {"stem": "Primeira pergunta", "options": ["AA certa", "BB perto", "CC c", "DD d", "EE e"], "correct_index": 0,
+         "explanation": "x", "source": "T1"},
+        {"stem": "Segunda questão diferente", "options": ["certa", "longe", "c", "d", "e"], "correct_index": 0,
+         "explanation": "x", "source": "T1"},
+    ]
+    out, stats = features.validate_questions(qs, by_tid, 10)
+    assert len(out) == 1 and stats["ambiguous"] == 1
+    assert out[0]["options"][:2] == ["certa", "perto"]
+    assert features._strip_label("A casa") == "A casa"

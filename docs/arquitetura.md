@@ -32,7 +32,9 @@ implementada na edição web (publicada) e na edição servidor.
   quando o material excede o orçamento, com aviso "usados X de Y trechos"; cada ponto verificado como na etapa 11.
 - **Questionário** (RF09, RF10): 4 trechos sorteados, o LLM gera n + 3 questões; cada uma passa por checagem de forma
   (5 alternativas distintas, índice válido), duplicidade (Jaccard > 0,7), apoio (escore do reranqueador para
-  enunciado + alternativa correta ≥ τ) e ambiguidade (nenhuma alternativa errada com escore maior). Mínimo de 5 válidas.
+  enunciado + alternativa correta ≥ τ) e ambiguidade (nenhuma alternativa errada com escore maior que o da correta mais
+  1,5; a margem absorve o ruído do reranqueador, ver `eval/results/quiz_diag_*.json`). Rótulos de letra copiados do
+  caderno ("AA ...") são removidos. Mínimo de 5 válidas.
 
 ## Operação (etapas 14 a 16)
 

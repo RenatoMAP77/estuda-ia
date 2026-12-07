@@ -32,7 +32,7 @@ export async function summarize(session: SessionRec, level: string, documentId?:
     chunks = ranked.slice(0, 8).filter(c => c.score >= RAG.retrieval.tau)
     if (!chunks.length) return { refused: true, message: 'Não encontrei nos seus materiais conteúdo sobre esse tema.', points: [], used_chunks: 0, total_chunks: 0, corr_id: corr }
     chunks.sort((a, b) => a.filename.localeCompare(b.filename) || a.ord - b.ord)
-    total = ranked.length
+    total = chunks.length // só os trechos relevantes ao tema; o aviso "X de Y" trata do corte por orçamento
   } else {
     chunks = (await store.getAll<ChunkRec>('chunks')).filter(c => c.docId === documentId).sort((a, b) => a.ord - b.ord)
     if (!chunks.length) throw new EngineError('Documento não encontrado ou ainda não processado.')
@@ -85,6 +85,8 @@ export async function summarize(session: SessionRec, level: string, documentId?:
 
 // ------------------------------------------------------------------ questionário
 const norm = (s: string) => (s.toLowerCase().match(/[\p{L}\p{N}_]+/gu) || []).join(' ')
+// Remove rótulos que o modelo às vezes copia do caderno ("AA texto", "B) texto"); a interface já numera as alternativas
+export const stripLabel = (o: string) => o.replace(/^\s*(?:([A-E])\1|[A-Ea-e]\s*[).:\-–])\s+/, '').trim()
 const jacc = (a: string, b: string) => {
   const sa = new Set(norm(a).split(' ')), sb = new Set(norm(b).split(' '))
   return [...sa].filter(x => sb.has(x)).length / Math.max(1, new Set([...sa, ...sb]).size)
@@ -92,32 +94,36 @@ const jacc = (a: string, b: string) => {
 
 type Item = { stem: string; options: string[]; correct_index: number; explanation: string; source_tid: string }
 
+/** Escore do reranqueador para "enunciado + alternativa" contra o trecho-fonte, uma alternativa por vez. */
+export async function scoreOptions(stem: string, opts: string[], chunk: string) {
+  const scores: number[] = []
+  for (const o of opts) scores.push((await rerank(`${stem} ${o}`, [chunk]))[0])
+  return scores
+}
+
 /** Descarta itens mal formados, duplicados, ambíguos ou cuja resposta não é confirmada pelo trecho. */
-export async function validateQuestions(qs: any[], byTid: Map<string, { text: string }>, n: number) {
+export async function validateQuestions(qs: any[], byTid: Map<string, { text: string }>, n: number, margin = RAG.quiz.ambiguityMargin) {
   const stats = { generated: qs.length, malformed: 0, duplicate: 0, unsupported: 0, ambiguous: 0 }
   const out: Item[] = []
   for (const q of qs) {
-    const opts = (Array.isArray(q?.options) ? q.options : []).map((o: unknown) => String(o).trim())
+    const opts = (Array.isArray(q?.options) ? q.options : []).map((o: unknown) => stripLabel(String(o)))
     const ci = q?.correct_index
     const stem = String(q?.stem || '').trim()
     if (opts.length !== 5 || !Number.isInteger(ci) || ci < 0 || ci > 4 || !byTid.has(q.source) || !stem ||
       new Set(opts.map(norm)).size !== 5 || ![stem, ...opts, String(q.explanation || '')].every(outputOk)) { stats.malformed++; continue }
     if (out.some(o => jacc(stem, o.stem) > 0.7)) { stats.duplicate++; continue }
-    const chunk = byTid.get(q.source)!.text
-    const scores: number[] = []
-    for (const o of opts) scores.push((await rerank(`${stem} ${o}`, [chunk]))[0])
+    const scores = await scoreOptions(stem, opts, byTid.get(q.source)!.text)
     if (scores[ci] < RAG.retrieval.tau) { stats.unsupported++; continue }
-    if (scores.some((s, j) => j !== ci && s > scores[ci])) { stats.ambiguous++; continue }
+    // Ambígua: alguma alternativa errada é sustentada pelo trecho tanto quanto a correta (ou mais), além da margem
+    if (scores.some((s, j) => j !== ci && s > scores[ci] + margin)) { stats.ambiguous++; continue }
     out.push({ stem, options: opts, correct_index: ci, explanation: String(q.explanation || '').trim(), source_tid: q.source })
     if (out.length >= n) break
   }
   return { items: out, stats }
 }
 
-export async function makeQuiz(session: SessionRec, n: number) {
-  const corr = corrId()
-  const t0 = performance.now()
-  n = Math.max(5, Math.min(10, Math.floor(n) || 5))
+/** Sorteia até 4 trechos (≥ 120 tokens, não sinalizados) dentro de 2.000 tokens e os rotula T1..Tn. */
+export async function pickQuizChunks() {
   const docs = new Set((await store.getAll<store.DocRec>('docs')).filter(d => d.status === 'concluido').map(d => d.id))
   const rows = (await store.getAll<ChunkRec>('chunks')).filter(c => docs.has(c.docId) && !c.flagged && c.nTokens > 120)
   if (!rows.length) throw new EngineError('Não há conteúdo processado suficiente para gerar um questionário.')
@@ -131,9 +137,16 @@ export async function makeQuiz(session: SessionRec, n: number) {
   }
   picked.sort((a, b) => a.filename.localeCompare(b.filename) || a.ord - b.ord)
   const tagged: T[] = picked.map((c, i) => ({ ...c, tid: `T${i + 1}` }))
-  const byTid = new Map(tagged.map(c => [c.tid, c]))
+  return { tagged, byTid: new Map(tagged.map(c => [c.tid, c])), wired: tagged.map(wire) }
+}
+
+export async function makeQuiz(session: SessionRec, n: number) {
+  const corr = corrId()
+  const t0 = performance.now()
+  n = Math.max(5, Math.min(10, Math.floor(n) || 5))
+  const { byTid, wired } = await pickQuizChunks()
   await gate()
-  const r = await generate({ task: 'quiz', n, chunks: tagged.map(wire), corr_id: corr })
+  const r = await generate({ task: 'quiz', n, chunks: wired, corr_id: corr })
   const { items, stats } = r.blocked ? { items: [], stats: { generated: 0, malformed: 0, duplicate: 0, unsupported: 0, ambiguous: 0 } }
     : await validateQuestions(r.data?.questions || [], byTid, n)
   if (items.length < 5) {

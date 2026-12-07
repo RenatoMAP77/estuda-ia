@@ -32,6 +32,9 @@ generation:
   claim_similarity_min: 0.80      # similaridade mínima afirmação x trecho citado (verificador)
   history_turns: 3
 
+quiz:
+  ambiguity_margin: 1.5           # alternativa errada com escore > correta + margem torna a questão ambígua
+
 quotas:
   questions_per_session_day: 40
   daily_token_cap: 170000         # abaixo do limite gratuito de 200 mil tokens/dia do Groq

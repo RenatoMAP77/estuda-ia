@@ -50,7 +50,7 @@ def summarize(session: dict, level: str, document_id: str | None, theme: str | N
             return {"refused": True, "message": "Não encontrei nos seus materiais conteúdo sobre esse tema.",
                     "points": [], "corr_id": corr}
         chunks.sort(key=lambda c: (c["filename"], c["ord"]))
-        total = len(cands)
+        total = len(chunks)  # só os trechos relevantes ao tema
     else:
         with conn() as c:
             chunks = c.execute(
@@ -122,6 +122,11 @@ def _norm(s: str) -> str:
     return " ".join(re.findall(r"\w+", s.lower()))
 
 
+def _strip_label(o: str) -> str:
+    """Remove rótulos copiados do caderno ("AA texto", "B) texto"); a interface já numera as alternativas."""
+    return re.sub(r"^\s*(?:([A-E])\1|[A-Ea-e]\s*[).:\-–])\s+", "", o).strip()
+
+
 def _jacc(a: str, b: str) -> float:
     sa, sb = set(_norm(a).split()), set(_norm(b).split())
     return len(sa & sb) / max(1, len(sa | sb))
@@ -131,9 +136,10 @@ def validate_questions(qs: list[dict], by_tid: dict, n: int) -> tuple[list[dict]
     """Descarta itens mal formados, duplicados, ambíguos ou cuja resposta não é confirmada pelo trecho."""
     stats = {"generated": len(qs), "malformed": 0, "duplicate": 0, "unsupported": 0, "ambiguous": 0}
     tau = rag()["retrieval"]["tau"]
+    margin = rag().get("quiz", {}).get("ambiguity_margin", 0.0)
     out: list[dict] = []
     for q in qs:
-        opts = [str(o).strip() for o in q.get("options", [])]
+        opts = [_strip_label(str(o)) for o in q.get("options", [])]
         ci = q.get("correct_index")
         src = q.get("source")
         if (len(opts) != 5 or not isinstance(ci, int) or not 0 <= ci < 5 or src not in by_tid
@@ -149,7 +155,7 @@ def validate_questions(qs: list[dict], by_tid: dict, n: int) -> tuple[list[dict]
         if scores[ci] < tau:
             stats["unsupported"] += 1
             continue
-        if any(scores[j] > scores[ci] for j in range(5) if j != ci):
+        if any(scores[j] > scores[ci] + margin for j in range(5) if j != ci):
             stats["ambiguous"] += 1
             continue
         out.append({"stem": q["stem"].strip(), "options": opts, "correct_index": ci,
