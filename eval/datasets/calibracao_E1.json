@@ -1,0 +1,339 @@
+[
+ {
+  "id": "CAL1-LC-039",
+  "co_item": "97007",
+  "area": "LC",
+  "posicao": 39,
+  "habilidade": "4",
+  "param_b": 0.91289,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “A petição on-line criada por um cidadão paulista surtiu efeito: casado há três anos…”: Segundo o texto, essa mudança foi impulsionada pela …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   17
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "utilização pública da petição pelos cidadãos.",
+  "options": {
+   "A": "inclusão de informações no verbete.",
+   "B": "relevância social da instituição casamento.",
+   "C": "utilização pública da petição pelos cidadãos.",
+   "D": "rapidez na disseminação digital do verbete.",
+   "E": "divulgação de plataformas para a criação de petição."
+  }
+ },
+ {
+  "id": "CAL1-CH-058",
+  "co_item": "140376",
+  "area": "CH",
+  "posicao": 58,
+  "habilidade": "2",
+  "param_b": 0.24521,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “A Cavalgada de Sant’Ana é uma expressão da devoção dos vaqueiros à padroeira de…”: As mudanças culturais mencionadas no texto caracterizam-se pela presença de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   23
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "elementos tradicionais e modernos em torno de uma crença religiosa.",
+  "options": {
+   "A": "elementos tradicionais e modernos em torno de uma crença religiosa.",
+   "B": "argumentos teológicos e históricos em consequência de uma ordem papal.",
+   "C": "fundamentos estéticos e etnográficos em função de uma cerimônia clerical.",
+   "D": "práticas corporais e esportivas em decorrência de uma imposição eclesiástica.",
+   "E": "discursos filosóficos e antropológicos em resultado de uma determinação paroquial."
+  }
+ },
+ {
+  "id": "CAL1-CH-070",
+  "co_item": "95744",
+  "area": "CH",
+  "posicao": 70,
+  "habilidade": "15",
+  "param_b": 0.7685,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “No cemitério, a sociedade religiosa encarregada do funeral, aterrorizada, apressou a cerimônia de tal…”: O acontecimento descrito no texto, ocorrido em meados dos anos 1970, atesta a seguinte característica do regime político-institucional vigente …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   26
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "Institucionalização de mecanismos repressivos para eliminar os focos de resistência.",
+  "options": {
+   "A": "Incorporação da estética popular para justificar o ideal de integração nacional.",
+   "B": "Afirmação da estratégia psicossocial para favorecer o objetivo de propaganda cívica.",
+   "C": "Institucionalização de mecanismos repressivos para eliminar os focos de resistência.",
+   "D": "Adoção de cerimoniais públicos para controlar as manifestações de grupos opositores.",
+   "E": "Estatização de meios de comunicação para selecionar a divulgação de atos governamentais."
+  }
+ },
+ {
+  "id": "CAL1-CH-084",
+  "co_item": "141123",
+  "area": "CH",
+  "posicao": 84,
+  "habilidade": "3",
+  "param_b": 1.69321,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “A partir da década de 1930, começam a ser discutidos no Brasil os princípios…”: No contexto descrito, as mudanças mencionadas proporcionavam às mulheres o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   29,
+   30
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "ampliação dos momentos de socialização.",
+  "options": {
+   "A": "controle do orçamento familiar.",
+   "B": "libertação das tradições religiosas.",
+   "C": "exercício da representatividade política.",
+   "D": "ampliação dos momentos de socialização.",
+   "E": "afastamento das atividades especializadas. 30 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "CAL1-LC-042",
+  "co_item": "141802",
+  "area": "LC",
+  "posicao": 42,
+  "habilidade": "10",
+  "param_b": -0.03089,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “O acesso às Práticas Corporais/Atividades Físicas (PC/AF) é desigual no Brasil, à semelhança de…”: O fator central que impacta a realização de práticas corporais/atividades físicas no tempo de lazer no Brasil é a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   17,
+   18
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "desigualdade entre classes sociais. 18 –LC • 1º DIA • CADERNO 1 • AZUL–",
+  "options": {
+   "A": "diferença entre homens e mulheres.",
+   "B": "inexistência de políticas públicas.",
+   "C": "diversidade de faixa etária.",
+   "D": "variação de condição étnica.",
+   "E": "desigualdade entre classes sociais. 18 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "CAL1-LC-045",
+  "co_item": "140920",
+  "area": "LC",
+  "posicao": 45,
+  "habilidade": "3",
+  "param_b": 0.67926,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Carta aberta à população brasileira Prezados Cidadãos e Cidadãs, O envelhecimento populacional é um…”: O objetivo desse texto é …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   18,
+   20
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "chamar a atenção da população sobre a qualidade dos serviços de saúde pública para o idoso. 19 –LC • 1º DIA • CADERNO 1 • AZUL– INSTRUÇÕES PARA A REDAÇÃO 1. O rascunho da redação deve ser feito no espaço apropriado. 2. O texto definitivo deve ser escrito à tinta preta, na folha própria, em até 30 (trinta) linhas. 3. \u0007A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para a contagem de linhas. 4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que: 4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”; 4.2. fugir ao tema ou não atender ao tipo dissertativo-argumentativo; 4.3. apresentar parte do texto deliberadamente desconectada do tema proposto; 4.4. apresentar nome, assinatura, rubrica ou outras formas de identificação no espaço destinado ao texto. TEXTO I O trabalho de cuidado não remunerado e mal pago e a crise global da desigualdade O trabalho de cuidado é essencial para nossas sociedades e para a economia. Ele inclui o trabalho de cuidar de crianças, idosos e pessoas com doenças e deficiências físicas e mentais, bem como o trabalho doméstico diário que inclui cozinhar, limpar, lavar, consertar coisas e buscar água e lenha. Se ninguém investisse tempo, esforços e recursos nessas tarefas diárias essenciais, comunidades, locais de trabalho e economias inteiras ficariam estagnados. Em todo o mundo, o trabalho de cuidado não remunerado e mal pago é desproporcionalmente assumido por mulheres e meninas em situação de pobreza, especialmente por aquelas que pertencem a grupos que, além da discriminação de gênero, sofrem preconceito em decorrência de sua raça, etnia, nacionalidade e sexualidade. As mulheres são responsáveis por mais de três quartos do cuidado não remunerado e compõem dois terços da força de trabalho envolvida em atividades de cuidado remuneradas. Documento informativo – Tempo de Cuidar. Disponível em: https://www.oxfam.org.br. Acesso em: 18 de jul. de 2023 (adaptado). TEXTO II Média de horas dedicadas pelas pessoas de 14 anos ou mais de idade aos afazeres domésticos e/ou às tarefas de cuidado de pessoas, por sexo Brasil - 2019 Sexo Horas Semanais Homens 11,0 Mulheres 21,4 Fonte: IBGE - Pnad contínua anual Disponível em: https://agenciadenoticias.ibge.gov.br. Acesso em: 18 de jul. 2023 (adaptado). PROPOSTA DE REDAÇÃO A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para a defesa de seu ponto de vista. TEXTO III A sociedade brasileira tem passado por inúmeras transformações sociais ao longo das últimas décadas. Entre elas, as percepções sociais a respeito dos valores e das convenções de gênero e a forma como mulheres têm se inserido na sociedade. Algumas permanências, porém, chamam a atenção, como a delegação quase que exclusiva às famílias – e, nestas, às mulheres – de atividades relacionadas à reprodução da vida e da sociedade, usualmente nominadas trabalho de cuidado. Disponível em: https://repositorio.ipea.gov.br. Acesso em: 24 maio 2023 (adaptado). TEXTO IV DESAFIOS DO CUIDADO Apenas 15% dos ﬁlmes nacionais foram dirigidos por mulheres entre 2001 e 2010 Rede de estradas conectava aldeias e culturas pré-colombianas na Amazônia Pterossauros podem ter se originado de pequenos répteis terrestres Cresce o número de brasileiros entre os pesquisadores mais citados em 2020 Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Covid-19: a complexidade da distribuição das vacinas; as startups que criaram os primeiros imunizantes aprovados; o impacto das mutações do vírus DESAFIOS DO CUIDADO Apenas 15% dos ﬁlmes nacionais foram dirigidos por mulheres entre 2001 e 2010 Rede de estradas conectava aldeias e culturas pré-colombianas na Amazônia Pterossauros podem ter se originado de pequenos répteis terrestres Cresce o número de brasileiros entre os pesquisadores mais citados em 2020 Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Covid-19: a complexidade da distribuição das vacinas; as startups que criaram os primeiros imunizantes aprovados; o impacto das mutações do vírus DESAFIOS DO CUIDADO Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Capa da revista Pesquisa. Disponível em: https://revistapesquisa.fapesp.br. Acesso em: 23 maio 2023 (adaptado). 20 –CH • 1º DIA • CADERNO 1 • AZUL– CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS Questões de 46 a 90",
+  "options": {
+   "A": "sensibilizar o idoso a respeito dos cuidados com a saúde.",
+   "B": "alertar os governantes sobre os cuidados requeridos pelo idoso.",
+   "C": "divulgar o trabalho da Sociedade Brasileira de Geriatria e Gerontologia.",
+   "D": "informar o setor público sobre o retrocesso da legislação destinada à população idosa.",
+   "E": "chamar a atenção da população sobre a qualidade dos serviços de saúde pública para o idoso. 19 –LC • 1º DIA • CADERNO 1 • AZUL– INSTRUÇÕES PARA A REDAÇÃO 1. O rascunho da redação deve ser feito no espaço apropriado. 2. O texto definitivo deve ser escrito à tinta preta, na folha própria, em até 30 (trinta) linhas. 3. \u0007A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para a contagem de linhas. 4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que: 4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”; 4.2. fugir ao tema ou não atender ao tipo dissertativo-argumentativo; 4.3. apresentar parte do texto deliberadamente desconectada do tema proposto; 4.4. apresentar nome, assinatura, rubrica ou outras formas de identificação no espaço destinado ao texto. TEXTO I O trabalho de cuidado não remunerado e mal pago e a crise global da desigualdade O trabalho de cuidado é essencial para nossas sociedades e para a economia. Ele inclui o trabalho de cuidar de crianças, idosos e pessoas com doenças e deficiências físicas e mentais, bem como o trabalho doméstico diário que inclui cozinhar, limpar, lavar, consertar coisas e buscar água e lenha. Se ninguém investisse tempo, esforços e recursos nessas tarefas diárias essenciais, comunidades, locais de trabalho e economias inteiras ficariam estagnados. Em todo o mundo, o trabalho de cuidado não remunerado e mal pago é desproporcionalmente assumido por mulheres e meninas em situação de pobreza, especialmente por aquelas que pertencem a grupos que, além da discriminação de gênero, sofrem preconceito em decorrência de sua raça, etnia, nacionalidade e sexualidade. As mulheres são responsáveis por mais de três quartos do cuidado não remunerado e compõem dois terços da força de trabalho envolvida em atividades de cuidado remuneradas. Documento informativo – Tempo de Cuidar. Disponível em: https://www.oxfam.org.br. Acesso em: 18 de jul. de 2023 (adaptado). TEXTO II Média de horas dedicadas pelas pessoas de 14 anos ou mais de idade aos afazeres domésticos e/ou às tarefas de cuidado de pessoas, por sexo Brasil - 2019 Sexo Horas Semanais Homens 11,0 Mulheres 21,4 Fonte: IBGE - Pnad contínua anual Disponível em: https://agenciadenoticias.ibge.gov.br. Acesso em: 18 de jul. 2023 (adaptado). PROPOSTA DE REDAÇÃO A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para a defesa de seu ponto de vista. TEXTO III A sociedade brasileira tem passado por inúmeras transformações sociais ao longo das últimas décadas. Entre elas, as percepções sociais a respeito dos valores e das convenções de gênero e a forma como mulheres têm se inserido na sociedade. Algumas permanências, porém, chamam a atenção, como a delegação quase que exclusiva às famílias – e, nestas, às mulheres – de atividades relacionadas à reprodução da vida e da sociedade, usualmente nominadas trabalho de cuidado. Disponível em: https://repositorio.ipea.gov.br. Acesso em: 24 maio 2023 (adaptado). TEXTO IV DESAFIOS DO CUIDADO Apenas 15% dos ﬁlmes nacionais foram dirigidos por mulheres entre 2001 e 2010 Rede de estradas conectava aldeias e culturas pré-colombianas na Amazônia Pterossauros podem ter se originado de pequenos répteis terrestres Cresce o número de brasileiros entre os pesquisadores mais citados em 2020 Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Covid-19: a complexidade da distribuição das vacinas; as startups que criaram os primeiros imunizantes aprovados; o impacto das mutações do vírus DESAFIOS DO CUIDADO Apenas 15% dos ﬁlmes nacionais foram dirigidos por mulheres entre 2001 e 2010 Rede de estradas conectava aldeias e culturas pré-colombianas na Amazônia Pterossauros podem ter se originado de pequenos répteis terrestres Cresce o número de brasileiros entre os pesquisadores mais citados em 2020 Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Covid-19: a complexidade da distribuição das vacinas; as startups que criaram os primeiros imunizantes aprovados; o impacto das mutações do vírus DESAFIOS DO CUIDADO Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar seus sistemas de atenção; no Brasil, protagonismo continua familiar Capa da revista Pesquisa. Disponível em: https://revistapesquisa.fapesp.br. Acesso em: 23 maio 2023 (adaptado). 20 –CH • 1º DIA • CADERNO 1 • AZUL– CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS Questões de 46 a 90"
+  }
+ },
+ {
+  "id": "CAL1-CH-051",
+  "co_item": "63635",
+  "area": "CH",
+  "posicao": 51,
+  "habilidade": "1",
+  "param_b": 1.29861,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Escrito durante a Primeira Guerra Mundial, o seguinte trecho faz parte da carta enviada…”: A análise do resultado do processo em questão revela que o governo inglês foi incapaz de garantir seu objetivo de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   21
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "mediar os conflitos territoriais.",
+  "options": {
+   "A": "promover o bem-estar social.",
+   "B": "negociar o apoio muçulmano.",
+   "C": "mediar os conflitos territoriais.",
+   "D": "estimular a cooperação regional.",
+   "E": "combater os governos autocráticos."
+  }
+ },
+ {
+  "id": "CAL1-LC-019",
+  "co_item": "141474",
+  "area": "LC",
+  "posicao": 19,
+  "habilidade": "23",
+  "param_b": 0.00891,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com ““São tantas formas de matar um preto Que para alguns sua morte é justificada…”: O uso de citação e de dados estatísticos nesse texto tem o objetivo de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   11
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "evidenciar argumentos que reforçam a ideia de que os negros são vítimas em potencial da violência.",
+  "options": {
+   "A": "ressaltar a importância da poesia para denunciar a morte de negros, que cresce a cada dia.",
+   "B": "destacar o crescimento exponencial da temática do preconceito na produção literária no Brasil.",
+   "C": "demonstrar o incremento no quantitativo de expressões artísticas na discussão de problemas sociais.",
+   "D": "evidenciar argumentos que reforçam a ideia de que os negros são vítimas em potencial da violência.",
+   "E": "salientar o aumento da participação de jovens nos movimentos de resistência na área da cultura."
+  }
+ },
+ {
+  "id": "CAL1-LC-036",
+  "co_item": "141260",
+  "area": "LC",
+  "posicao": 36,
+  "habilidade": "12",
+  "param_b": 0.77042,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “O Marabaixo é uma expressão artístico-cultural formada nas tradições e na identificação cultural entre…”: A manifestação do Marabaixo se constituiu em expressão de arte e cultura, exercendo função de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   16
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "ressignificar episódios dramáticos em novas práticas culturais.",
+  "options": {
+   "A": "ressignificar episódios dramáticos em novas práticas culturais.",
+   "B": "adaptar coreografias como imitação dos movimentos do mar.",
+   "C": "lembrar dos mortos no passado escravista como forma de lamento.",
+   "D": "perpetuar uma narrativa de apagamento dos fatos históricos traumáticos.",
+   "E": "ritualizar a passagem de atos fúnebres nas produções coletivas com espírito festivo."
+  }
+ },
+ {
+  "id": "CAL1-LC-026",
+  "co_item": "140959",
+  "area": "LC",
+  "posicao": 26,
+  "habilidade": "17",
+  "param_b": 2.45238,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “A escravidão Esses meninos que aí andam jogando peteca não viram nunca um escravo...…”: Publicado em 1902, o texto de Olavo Bilac enfatiza as mazelas da escravidão no Brasil ao …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   13
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "antecipar o futuro apagamento das marcas da escravidão no contexto social.",
+  "options": {
+   "A": "descrever de modo impessoal as consequências da exploração racial sobre as gerações futuras.",
+   "B": "contrapor a infância privilegiada das crianças da época à infância violentada das crianças escravizadas.",
+   "C": "antecipar o futuro apagamento das marcas da escravidão no contexto social.",
+   "D": "criticar a atenuação da violência contra os povos escravizados nas memórias retratadas pelos museus.",
+   "E": "imaginar a reação de indiferença de seus contemporâneos com os escravizados libertos."
+  }
+ },
+ {
+  "id": "CAL1-LC-021",
+  "co_item": "140942",
+  "area": "LC",
+  "posicao": 21,
+  "habilidade": "25",
+  "param_b": 0.2806,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Um grupo de pesquisadores da Universidade Federal do Ceará desenvolveu um dicionário para traduzir…”: Ao registrarem usos regionais de termos da área médica, pesquisadores …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   11,
+   12
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "propiciaram melhor compreensão dos sintomas dos pacientes.",
+  "options": {
+   "A": "apontaram erros motivados pelo desconhecimento da variedade linguística local.",
+   "B": "explicaram problemas provocados pela incapacidade de comunicação.",
+   "C": "descobriram novos sintomas de doenças existentes na comunidade.",
+   "D": "propiciaram melhor compreensão dos sintomas dos pacientes.",
+   "E": "divulgaram um novo rol de doenças características da localidade. 12 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "CAL1-CH-057",
+  "co_item": "125719",
+  "area": "CH",
+  "posicao": 57,
+  "habilidade": "23",
+  "param_b": 0.6643,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Quem se mete pelo caminho do pedido de perdão deve estar pronto a escutar…”: A reflexão sobre o perdão apresentada no texto encontra fundamento na(s) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   22,
+   23
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "relações interpessoais mediadas pela autonomia dos indivíduos. 23 –CH • 1º DIA • CADERNO 1 • AZUL–",
+  "options": {
+   "A": "rejeição particular amparada pelo desejo de poder.",
+   "B": "decisão subjetiva determinada pela vontade divina.",
+   "C": "liberdade mitigada pela predestinação do espírito.",
+   "D": "escolhas humanas definidas pelo conhecimento empírico.",
+   "E": "relações interpessoais mediadas pela autonomia dos indivíduos. 23 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "CAL1-CH-088",
+  "co_item": "141051",
+  "area": "CH",
+  "posicao": 88,
+  "habilidade": "18",
+  "param_b": 1.5999,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Concorrer e competir não são a mesma coisa. A concorrência pode até ser saudável…”: De acordo com a diferenciação feita pelo autor, que prática econômica é considerada moralmente condenável? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   30,
+   31
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "Adoção do dumping comercial.",
+  "options": {
+   "A": "Adoção do dumping comercial.",
+   "B": "Fusão da função administrativa.",
+   "C": "Criação de holding empresarial.",
+   "D": "Limitação do mercado monopolista.",
+   "E": "Modernização da produção industrial. 31 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "CAL1-LC-010",
+  "co_item": "111887",
+  "area": "LC",
+  "posicao": 10,
+  "habilidade": "29",
+  "param_b": 0.33951,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Se a interferência de contas falsas em discussões políticas nas redes sociais já representava…”: De acordo com o texto, a análise de características da linguagem empregada por perfis automatizados contribui para o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   7
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "identificação de padrões de disseminação de informações inverídicas.",
+  "options": {
+   "A": "controle da atuação dos profissionais de TI.",
+   "B": "desenvolvimento de tecnologias como os “trolls”.",
+   "C": "flexibilização dos turnos de trabalho dos controladores.",
+   "D": "necessidade de regulamentação do funcionamento dos “bots”.",
+   "E": "identificação de padrões de disseminação de informações inverídicas."
+  }
+ },
+ {
+  "id": "CAL1-CH-065",
+  "co_item": "141104",
+  "area": "CH",
+  "posicao": 65,
+  "habilidade": "13",
+  "param_b": 0.56073,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Nas reportagens publicadas sobre a inauguração do Museu de Arte de São Paulo, em…”: As transformações pelas quais passaram as sociedades ocidentais e que possibilitaram o reconhecimento recente do trabalho da arquiteta mencionada no texto foram resultado das mobilizações sociais pela …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   24,
+   25
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "equidade de gênero.",
+  "options": {
+   "A": "equidade de gênero.",
+   "B": "liberdade de expressão.",
+   "C": "admissibilidade de voto.",
+   "D": "igualdade de oportunidade.",
+   "E": "reciprocidade de tratamento. 25 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ }
+]

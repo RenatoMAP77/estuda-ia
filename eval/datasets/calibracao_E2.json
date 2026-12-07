@@ -1,0 +1,224 @@
+[
+ {
+  "id": "CAL2-MT-152",
+  "co_item": "86783",
+  "area": "MT",
+  "posicao": 152,
+  "habilidade": "22",
+  "param_b": 3.00088,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “A exposição a alguns níveis sonoros pode causar lesões auditivas. Por isso, em uma…”: O funcionário que operará a nova máquina deverá adotar a medida preventiva …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   21,
+   22
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "II.",
+  "options": {
+   "A": "I.",
+   "B": "II.",
+   "C": "III.",
+   "D": "IV.",
+   "E": "V. 22 MT • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "CAL2-CN-091",
+  "co_item": "84422",
+  "area": "CN",
+  "posicao": 91,
+  "habilidade": "4",
+  "param_b": 0.14732,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “O número de abelhas encontra-se em declínio em várias regiões do mundo, inclusive no…”: Esse método contribui para a preservação das abelhas porque …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   2
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "aumenta a oferta de alimento.",
+  "options": {
+   "A": "reduz sua predação.",
+   "B": "reduz o uso de pesticidas.",
+   "C": "reduz a competição por abrigo.",
+   "D": "aumenta a oferta de alimento.",
+   "E": "aumenta os locais de reprodução."
+  }
+ },
+ {
+  "id": "CAL2-CN-133",
+  "co_item": "43890",
+  "area": "CN",
+  "posicao": 133,
+  "habilidade": "27",
+  "param_b": 1.43988,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “O descarte de detergentes comuns nos esgotos domésticos ocasiona a formação de uma camada…”: S O O O– Na+ Tensoativo não biodegradável Qual modificação química na estrutura desse tensoativo o tornaria um detergente biodegradável? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   15
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "Modificar a cadeia carbônica para cadeia normal.",
+  "options": {
+   "A": "Retirar a parte polar da molécula.",
+   "B": "Eliminar as insaturações do anel aromático.",
+   "C": "Trocar o grupo aniônico por um grupo neutro.",
+   "D": "Alterar o grupo aniônico por um grupo catiônico.",
+   "E": "Modificar a cadeia carbônica para cadeia normal."
+  }
+ },
+ {
+  "id": "CAL2-MT-168",
+  "co_item": "24523",
+  "area": "MT",
+  "posicao": 168,
+  "habilidade": "28",
+  "param_b": 2.50464,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Em um colégio público, a admissão no primeiro ano se dá por sorteio. Neste…”: As probabilidades de os candidatos de inscrição número 50 e 02 serem sorteados são, respectivamente, …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   27
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "1 50 1 60 e",
+  "options": {
+   "A": "1 50 1 60 e",
+   "B": "1 50 1 50 e",
+   "C": "1 50 1 10 e",
+   "D": "1 55 1 54 e",
+   "E": "1 100 1 100 e"
+  }
+ },
+ {
+  "id": "CAL2-MT-162",
+  "co_item": "27119",
+  "area": "MT",
+  "posicao": 162,
+  "habilidade": "19",
+  "param_b": 0.86032,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Para concretar a laje de sua residência, uma pessoa contratou uma construtora. Tal empresa…”: A expressão que representa o preço y em função do volume x, em metro cúbico, é …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   24
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "y = 250x + 500",
+  "options": {
+   "A": "y = 250x",
+   "B": "y = 500x",
+   "C": "y = 750x",
+   "D": "y = 250x + 500",
+   "E": "y = 500x + 250"
+  }
+ },
+ {
+  "id": "CAL2-CN-107",
+  "co_item": "12018",
+  "area": "CN",
+  "posicao": 107,
+  "habilidade": "29",
+  "param_b": 1.82071,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Na fertilização in vitro, espermatozoides são adicionados aos gametas femininos retirados de uma mulher.…”: O coquetel de inibidores impediu o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   5
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "passagem do espermatozoide pela corona radiata e zona pelúcida.",
+  "options": {
+   "A": "formação do pronúcleo masculino.",
+   "B": "início da divisão mitótica do zigoto.",
+   "C": "término da segunda divisão meiótica do ovócito.",
+   "D": "passagem do espermatozoide pela corona radiata e zona pelúcida.",
+   "E": "fusão das membranas plasmáticas do ovócito e do espermatozoide."
+  }
+ },
+ {
+  "id": "CAL2-MT-170",
+  "co_item": "37441",
+  "area": "MT",
+  "posicao": 170,
+  "habilidade": "22",
+  "param_b": 2.67185,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Analisando as vendas de uma empresa, o gerente concluiu que o montante diário arrecadado,…”: Um dos fatores para avaliar o desempenho mensal da empresa é verificar qual é o menor montante diário V0 arrecadado ao longo do mês e classificar o desempenho conforme as categorias apresentadas a seguir, em que as quantidades estão expressas em milhar de real. • Ótimo: V0 ≥ 24 • Bom: 20 ≤ V0 < 24 • Normal: 10 ≤ V0 < 20 • Ruim: 4 ≤ V0 < 10 • Péssimo: V0 < 4 No caso analisado, qual seria a classificação do desempenho da empresa? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   27,
+   28
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "Ruim.",
+  "options": {
+   "A": "Ótimo.",
+   "B": "Bom.",
+   "C": "Normal.",
+   "D": "Ruim.",
+   "E": "Péssimo. 28 MT • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "CAL2-CN-098",
+  "co_item": "86347",
+  "area": "CN",
+  "posicao": 98,
+  "habilidade": "28",
+  "param_b": 1.19295,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Há muito tempo são conhecidas espécies de lesmas-do-mar com uma capacidade ímpar: guardar parte…”: Essa adaptação confere a esse organismo a capacidade de obter primariamente …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   3
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "carboidratos.",
+  "options": {
+   "A": "ácidos nucleicos.",
+   "B": "carboidratos.",
+   "C": "proteínas.",
+   "D": "vitaminas.",
+   "E": "lipídios."
+  }
+ },
+ {
+  "id": "CAL2-CN-123",
+  "co_item": "54804",
+  "area": "CN",
+  "posicao": 123,
+  "habilidade": "24",
+  "param_b": 1.61245,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Entre os medicamentos mais comuns consumidos para o alívio da dor está o ibuprofeno,…”: A fórmula estrutural plana do ibuprofeno é: O OH Ibuprofeno Além do ibuprofeno, destacam-se também os princípios ativos a seguir, presentes em outros medicamentos para o alívio da dor: N H O Fenacetina O O− Diclofenaco sódico NH Cl Cl Na+ Dipirona sódica O−Na+ O O S N O N N Paracetamol HO O O O H OH N+ Br − Butilbrometo de escopolamina N H O O O princípio ativo que apresenta o mesmo tipo de isomeria espacial que o ibuprofeno é o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   11
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "butilbrometo de escopolamina.",
+  "options": {
+   "A": "fenacetina.",
+   "B": "paracetamol.",
+   "C": "dipirona sódica.",
+   "D": "diclofenaco sódico.",
+   "E": "butilbrometo de escopolamina."
+  }
+ },
+ {
+  "id": "CAL2-CN-101",
+  "co_item": "117711",
+  "area": "CN",
+  "posicao": 101,
+  "habilidade": "14",
+  "param_b": 2.20856,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Muitas mulheres sofrem com desconfortos nos dias que antecedem a menstruação, a chamada tensão…”: A redução da produção desses hormônios nessa fase está relacionada com o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   4
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "regressão do corpo lúteo ovariano.",
+  "options": {
+   "A": "regressão do corpo lúteo ovariano.",
+   "B": "diminuição na produção de ocitocina.",
+   "C": "liberação do gameta feminino na ovulação.",
+   "D": "aumento nos níveis dos hormônios LH e FSH.",
+   "E": "elevação nos níveis sorológicos de adrenalina."
+  }
+ }
+]

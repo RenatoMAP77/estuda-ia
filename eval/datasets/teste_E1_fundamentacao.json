@@ -1,0 +1,1115 @@
+[
+ {
+  "id": "E1-CH-068",
+  "co_item": "118063",
+  "area": "CH",
+  "posicao": 68,
+  "habilidade": "26",
+  "param_b": 0.08088,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “O masseiro, a mulher, e quatro filhos, dormindo numa tapera de quatro paredes de…”: A aglomeração urbana representada no texto resulta em …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   25
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "interferência do espaço geográfico.",
+  "options": {
+   "A": "conservação do meio rural.",
+   "B": "crescimento da vegetação ciliar.",
+   "C": "interferência do espaço geográfico.",
+   "D": "equilíbrio do ambiente das cidades.",
+   "E": "controle da proliferação dos animais."
+  }
+ },
+ {
+  "id": "E1-CH-062",
+  "co_item": "141118",
+  "area": "CH",
+  "posicao": 62,
+  "habilidade": "7",
+  "param_b": 0.39346,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Enormes alto-falantes sul-coreanos instalados na fronteira com o Norte costumavam transmitir desde canções em…”: Os atos de competição citados têm suas origens históricas vinculadas a um contexto de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   24
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "divergências político-ideológicas de agentes estatais.",
+  "options": {
+   "A": "domínio cultural-identitário de atores sociais.",
+   "B": "disputas étnico-raciais de povos tradicionais.",
+   "C": "divergências político-ideológicas de agentes estatais.",
+   "D": "imposição econômico-financeira de empresas privadas.",
+   "E": "protestos ecológico-sustentáveis de entidades ambientais."
+  }
+ },
+ {
+  "id": "E1-CH-090",
+  "co_item": "140571",
+  "area": "CH",
+  "posicao": 90,
+  "habilidade": "4",
+  "param_b": 1.4703,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Não tinha outra filosofia. Nem eu. Não digo que a Universidade me não tivesse…”: A descrição crítica do personagem de Machado de Assis assemelha-se às características dos sofistas, contestados pelos filósofos gregos da Antiguidade, porque se mostra alinhada à …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   31,
+   32
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "utilização persuasiva do discurso.",
+  "options": {
+   "A": "elaboração conceitual de entendimentos.",
+   "B": "utilização persuasiva do discurso.",
+   "C": "narração alegórica dos rapsodos.",
+   "D": "investigação empírica da physis.",
+   "E": "expressão pictográfica da pólis. RASCUNHO DA REDAÇÃO Transcreva a sua Redação para a Folha de Redação. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32 –1º DIA • CADERNO 1 • AZUL– 01 01"
+  }
+ },
+ {
+  "id": "E1-LC-041",
+  "co_item": "141204",
+  "area": "LC",
+  "posicao": 41,
+  "habilidade": "10",
+  "param_b": -0.08926,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com ““Ganhei 25 medalhas em mundiais, sete em Jogos Olímpicos, e sou uma sobrevivente de…”: O fato relatado na notícia chama a atenção acerca da necessidade de reflexão sobre a relação entre o esporte e …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   17
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "a dimensão emocional dos atletas.",
+  "options": {
+   "A": "o desempenho atlético internacional.",
+   "B": "a dimensão emocional dos atletas.",
+   "C": "os comitês olímpicos nacionais.",
+   "D": "as instituições de inteligência.",
+   "E": "as federações esportivas."
+  }
+ },
+ {
+  "id": "E1-LC-006",
+  "co_item": "141233",
+  "area": "LC",
+  "posicao": 6,
+  "habilidade": "9",
+  "param_b": 0.50452,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “A sessão do Comitê Olímpico Internacional (COI) aprovou uma mudança histórica e inédita no…”: De acordo com o texto, a alteração do lema olímpico teve como objetivo a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   6
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "associação entre o lema olímpico e a cooperatividade.",
+  "options": {
+   "A": "unificação do lema anterior ao atual.",
+   "B": "aproximação entre o lema olímpico e o COI.",
+   "C": "junção do lema olímpico com os princípios esportivos.",
+   "D": "associação entre o lema olímpico e a cooperatividade.",
+   "E": "vinculação entre o lema olímpico e os eventos atléticos."
+  }
+ },
+ {
+  "id": "E1-LC-031",
+  "co_item": "140858",
+  "area": "LC",
+  "posicao": 31,
+  "habilidade": "16",
+  "param_b": 1.19798,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Migalhas Entre a toalha branca e um bule de café seria inapropriado dizer eu…”: Nesse poema, a representação do sentimento amoroso recupera a tradição lírica, mas se ajusta à visão contemporânea ao …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   14,
+   15
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "diluir em banalidade a comoção de um amor frustrado.",
+  "options": {
+   "A": "invocar o interlocutor para uma tomada de posição.",
+   "B": "questionar a validade do envolvimento romântico.",
+   "C": "diluir em banalidade a comoção de um amor frustrado.",
+   "D": "transformar em paz as emoções conflituosas do casal.",
+   "E": "condicionar a existência da paixão a espaços idealizados. 15 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-069",
+  "co_item": "140674",
+  "area": "CH",
+  "posicao": 69,
+  "habilidade": "12",
+  "param_b": 0.2661,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Elas foram as pioneiras dos direitos das mulheres no Afeganistão. Defensoras ferrenhas da lei,…”: O texto evidencia situação representativa de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   25,
+   26
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "desrespeito à dignidade humana.",
+  "options": {
+   "A": "afronta às estruturas sociais.",
+   "B": "desprezo aos valores religiosos.",
+   "C": "transgressão às normas morais.",
+   "D": "desrespeito à dignidade humana.",
+   "E": "oposição aos princípios hierárquicos. 26 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-055",
+  "co_item": "48754",
+  "area": "CH",
+  "posicao": 55,
+  "habilidade": "21",
+  "param_b": 0.67281,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “A diversão é o prolongamento do trabalho sob o capitalismo tardio. Ela é procurada…”: No texto, o tempo livre é concebido como …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   22
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "consumo de produtos culturais elaborados no mesmo sistema produtivo do capitalismo.",
+  "options": {
+   "A": "consumo de produtos culturais elaborados no mesmo sistema produtivo do capitalismo.",
+   "B": "forma de realizar as diversas potencialidades da natureza humana.",
+   "C": "alternativa para equilibrar tensões psicológicas do dia a dia.",
+   "D": "promoção da satisfação de necessidades artificiais.",
+   "E": "mecanismo de organização do ócio e do prazer."
+  }
+ },
+ {
+  "id": "E1-CH-085",
+  "co_item": "140476",
+  "area": "CH",
+  "posicao": 85,
+  "habilidade": "14",
+  "param_b": 1.04358,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Produtores rurais europeus são antigos opositores de um grande acordo com o Mercosul. Na…”: No contexto do acordo citado, os dois grupos econômicos europeus defendem, respectivamente, a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   30
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "manutenção das barreiras fitossanitárias e a livre circulação de mercadorias.",
+  "options": {
+   "A": "restrição dos fluxos migratórios e a maior atuação de sindicatos.",
+   "B": "ampliação das leis trabalhistas e a plena importação de manufaturados.",
+   "C": "proteção das florestas nacionais e a ampla transferência de tecnologias.",
+   "D": "manutenção das barreiras fitossanitárias e a livre circulação de mercadorias.",
+   "E": "remoção dos entraves alfandegários e a melhor remuneração de empregados."
+  }
+ },
+ {
+  "id": "E1-LC-015",
+  "co_item": "118195",
+  "area": "LC",
+  "posicao": 15,
+  "habilidade": "30",
+  "param_b": -0.06011,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “As cinzas do Museu Nacional, no Rio de Janeiro, consumido pelas chamas no mês…”: A perda dos registros linguísticos no incêndio do Museu Nacional tem impacto potencializado, uma vez que …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   9,
+   10
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "representa danos irreparáveis à memória e à identidade nacionais.",
+  "options": {
+   "A": "exige a retomada das pesquisas por especialistas de diferentes áreas.",
+   "B": "representa danos irreparáveis à memória e à identidade nacionais.",
+   "C": "impossibilita o surgimento de novas pesquisas na área.",
+   "D": "resulta na extinção da cultura de povos originários.",
+   "E": "inviabiliza o estudo da língua do povo Tikuna. 10 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-LC-013",
+  "co_item": "140949",
+  "area": "LC",
+  "posicao": 13,
+  "habilidade": "16",
+  "param_b": 0.80537,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Girassol da madrugada Teu dedo curioso me segue lento no rosto Os sulcos, as…”: Perante o outro, o eu lírico revela, na força das memórias evocadas, a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   8,
+   9
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "serenidade sedimentada pela entrega pacífica ao desejo.",
+  "options": {
+   "A": "vergonha das marcas provocadas pela passagem do tempo.",
+   "B": "indecisão em face das possibilidades afetivas do presente.",
+   "C": "serenidade sedimentada pela entrega pacífica ao desejo.",
+   "D": "frustração causada pela vontade de retorno ao passado.",
+   "E": "disponibilidade para a exploração do prazer efêmero. 9 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-077",
+  "co_item": "140543",
+  "area": "CH",
+  "posicao": 77,
+  "habilidade": "8",
+  "param_b": 1.56049,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Havia já muito tempo que a Europa desfrutava os benefícios da vacina e arrancava…”: Escrito em 1828, o texto expressa a seguinte ideia de origem iluminista …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   28
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "A responsabilidade dos governantes assegura a saúde dos povos.",
+  "options": {
+   "A": "As leis observáveis regem o mundo material.",
+   "B": "O monarca racional promove a sociedade justa.",
+   "C": "O direito natural justifica a liberdade dos homens.",
+   "D": "A produção da terra garante a riqueza das nações.",
+   "E": "A responsabilidade dos governantes assegura a saúde dos povos."
+  }
+ },
+ {
+  "id": "E1-CH-059",
+  "co_item": "48747",
+  "area": "CH",
+  "posicao": 59,
+  "habilidade": "3",
+  "param_b": 0.11476,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Do século XVI em diante, pelo menos nas classes mais altas, o garfo passou…”: O processo social relatado indica a formação de uma etiqueta que tem como princípio a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   23
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "distinção das classes sociais.",
+  "options": {
+   "A": "distinção das classes sociais.",
+   "B": "valorização de hábitos de higiene.",
+   "C": "exaltação da cultura mediterrânea.",
+   "D": "consagração de tradições medievais.",
+   "E": "disseminação de produtos manufaturados."
+  }
+ },
+ {
+  "id": "E1-CH-053",
+  "co_item": "141131",
+  "area": "CH",
+  "posicao": 53,
+  "habilidade": "26",
+  "param_b": 0.82081,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “A Cordilheira do Himalaia tem mais de 50 milhões de anos, sendo classificada como…”: Qual dinâmica natural é responsável pelo fenômeno apresentado? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   21
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "Encontro de placas tectônicas.",
+  "options": {
+   "A": "Derrame de lava vulcânica.",
+   "B": "Encontro de placas tectônicas.",
+   "C": "Ação do intemperismo químico.",
+   "D": "Sedimentação de erosão eólica.",
+   "E": "Derretimento de geleiras glaciais."
+  }
+ },
+ {
+  "id": "E1-LC-007",
+  "co_item": "140884",
+  "area": "LC",
+  "posicao": 7,
+  "habilidade": "17",
+  "param_b": 1.14954,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Mais iluminada que outras Tenho dois seios, estas duas coxas, duas mãos que me…”: Nesse texto, os recursos expressivos usados pela narradora …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   6
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "revelam as marcas da violência de raça e de gênero na construção da identidade.",
+  "options": {
+   "A": "revelam as marcas da violência de raça e de gênero na construção da identidade.",
+   "B": "questionam o pioneirismo do estado do Ceará no enfrentamento à escravidão.",
+   "C": "reproduzem padrões estéticos em busca da valorização da autoestima feminina.",
+   "D": "sugerem uma atmosfera onírica alinhada ao desejo de resgate da espiritualidade.",
+   "E": "mimetizam, na paisagem, os corpos transformados pela violência da escravidão."
+  }
+ },
+ {
+  "id": "E1-LC-038",
+  "co_item": "141214",
+  "area": "LC",
+  "posicao": 38,
+  "habilidade": "13",
+  "param_b": 0.00914,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “O mais antigo grupo de rap indígena do país, Brô MCs, surgiu em 2009,…”: O movimento rap dos povos originários do Brasil revela o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   16,
+   17
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "fusão de manifestações artísticas urbanas contemporâneas com a cultura indígena.",
+  "options": {
+   "A": "fusão de manifestações artísticas urbanas contemporâneas com a cultura indígena.",
+   "B": "contraposição das temáticas socioambientais indígenas às questões urbanas.",
+   "C": "rejeição da indústria radiofônica às músicas indígenas.",
+   "D": "distanciamento da realidade social indígena.",
+   "E": "estímulo ao estudo da poesia indígena. 17 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-072",
+  "co_item": "141046",
+  "area": "CH",
+  "posicao": 72,
+  "habilidade": "20",
+  "param_b": 0.36112,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “TEXTO I Por hora, apenas os mais abastados poderão sonhar em viajar ao espaço,…”: Os textos apresentam perspectivas da nova corrida espacial que revelam, respectivamente …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   26,
+   27
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "Expectativa e desconfiança.",
+  "options": {
+   "A": "Dependência e progresso.",
+   "B": "Expectativa e desconfiança.",
+   "C": "Angústia e adaptação.",
+   "D": "Pioneirismo e retrocesso.",
+   "E": "Receio e civilidade. 27 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-LC-029",
+  "co_item": "140944",
+  "area": "LC",
+  "posicao": 29,
+  "habilidade": "15",
+  "param_b": 1.91976,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Era um gato preto, como convinha a um cultor das boas letras, que já…”: Descrevendo seu gato, o narrador remete ao contexto e a protagonistas da Inconfidência para criar um efeito desconcertante centrado no …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   14
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "contraste entre austeridade pomposa e imagem repugnante.",
+  "options": {
+   "A": "desenho imaginativo do casario colonial de Ouro Preto.",
+   "B": "efeito de apagamento de limites entre ficção e realidade.",
+   "C": "vínculo estabelecido entre animais urbanos e literatura.",
+   "D": "questionamento sutil quanto à sanidade dos inconfidentes.",
+   "E": "contraste entre austeridade pomposa e imagem repugnante."
+  }
+ },
+ {
+  "id": "E1-CH-067",
+  "co_item": "140499",
+  "area": "CH",
+  "posicao": 67,
+  "habilidade": "30",
+  "param_b": 0.12887,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “No sul da Bahia, desde o século XVIII, tem-se registros de um tipo de…”: A prática produtiva apresentada é um exemplo de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   25
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "utilização sustentável dos recursos naturais.",
+  "options": {
+   "A": "difusão comercial de lavouras temporárias.",
+   "B": "utilização sustentável dos recursos naturais.",
+   "C": "ampliação tecnológica da pecuária intensiva.",
+   "D": "padronização alimentar dos povos tradicionais.",
+   "E": "modernização logística de plantios convencionais."
+  }
+ },
+ {
+  "id": "E1-LC-008",
+  "co_item": "141443",
+  "area": "LC",
+  "posicao": 8,
+  "habilidade": "27",
+  "param_b": 0.52119,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “De quem é esta língua? Uma pequena editora brasileira, a Urutau, acaba de lançar…”: Com base no trecho citado pelo autor, infere-se que esse preconceito se deve …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   6,
+   7
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "à existência de uma língua ideal que alguns falantes lusitanos creem ser a falada em Portugal.",
+  "options": {
+   "A": "à dificuldade de consolidação da literatura brasileira em outros países.",
+   "B": "aos diferentes graus de instrução formal entre os falantes de língua portuguesa.",
+   "C": "à existência de uma língua ideal que alguns falantes lusitanos creem ser a falada em Portugal.",
+   "D": "ao intercâmbio cultural que ocorre entre os povos dos diferentes países de língua portuguesa.",
+   "E": "à distância territorial entre os falantes do português que vivem em Portugal e no Brasil. 7 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-081",
+  "co_item": "141350",
+  "area": "CH",
+  "posicao": 81,
+  "habilidade": "12",
+  "param_b": 2.37904,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “A economia das ilegalidades se reestruturou com o desenvolvimento da sociedade capitalista. A ilegalidade…”: O texto apresenta uma relação de cálculo político-econômico que caracteriza o poder punitivo por meio da …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   29
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "gestão das ilicitudes pelo sistema judicial.",
+  "options": {
+   "A": "gestão das ilicitudes pelo sistema judicial.",
+   "B": "aplicação das sanções pelo modelo equânime.",
+   "C": "supressão dos crimes pela penalização severa.",
+   "D": "regulamentação dos privilégios pela justiça social.",
+   "E": "repartição de vantagens pela hierarquização cultural."
+  }
+ },
+ {
+  "id": "E1-CH-064",
+  "co_item": "141113",
+  "area": "CH",
+  "posicao": 64,
+  "habilidade": "27",
+  "param_b": 0.31781,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Txai Suruí, liderança da Juventude Indígena, profere seu discurso na abertura da COP-26 “O…”: O discurso da líder indígena explicita um problema global relacionado ao(à) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   24
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "exploração predatória.",
+  "options": {
+   "A": "manejo tradicional.",
+   "B": "reciclagem residual.",
+   "C": "consumo consciente.",
+   "D": "exploração predatória.",
+   "E": "reaproveitamento energético."
+  }
+ },
+ {
+  "id": "E1-CH-063",
+  "co_item": "141363",
+  "area": "CH",
+  "posicao": 63,
+  "habilidade": "11",
+  "param_b": 0.70936,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Seda, madeiras aromáticas e têxteis, obras de arte, lã, cristais e muitas, muitas peças…”: O desenvolvimento do processo artístico descrito no texto foi possível pelo(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   24
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "intercâmbio transcontinental.",
+  "options": {
+   "A": "representação arquitetônica.",
+   "B": "intercâmbio transcontinental.",
+   "C": "dependência econômica.",
+   "D": "intervenção estatal.",
+   "E": "padrão estético."
+  }
+ },
+ {
+  "id": "E1-LC-020",
+  "co_item": "140869",
+  "area": "LC",
+  "posicao": 20,
+  "habilidade": "24",
+  "param_b": 1.88931,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “No princípio era o verbo. A frase que abre o primeiro capítulo do Evangelho…”: Nesse texto, a estratégia usada para convencer o leitor de que uma grande parcela da população não compreende a linguagem daqueles que detêm o poder foi …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   11
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "criticar o obstáculo promovido pelos usos especializados da linguagem.",
+  "options": {
+   "A": "revelar a origem religiosa da linguagem.",
+   "B": "questionar o temor sobre o futuro da linguagem.",
+   "C": "descrever a relação entre sociedade e linguagem.",
+   "D": "apresentar as consequências do esfacelamento da linguagem.",
+   "E": "criticar o obstáculo promovido pelos usos especializados da linguagem."
+  }
+ },
+ {
+  "id": "E1-CH-089",
+  "co_item": "141142",
+  "area": "CH",
+  "posicao": 89,
+  "habilidade": "30",
+  "param_b": -0.05645,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Simulação de mudança da temperatura média anual em relação ao período pré-industrial em três…”: Qual medida é capaz de minimizar as mudanças apresentadas nas simulações? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   31
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "Controlar as emissões de carbono.",
+  "options": {
+   "A": "Expandir o transporte marítimo.",
+   "B": "Incentivar os fluxos migratórios.",
+   "C": "Monitorar as atividades vulcânicas.",
+   "D": "Controlar as emissões de carbono.",
+   "E": "Priorizar a utilização de termoelétricas."
+  }
+ },
+ {
+  "id": "E1-CH-073",
+  "co_item": "140657",
+  "area": "CH",
+  "posicao": 73,
+  "habilidade": "29",
+  "param_b": 0.7104,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Os séculos XV e XVI, quando se vão desmoronando as estruturas socioeconômicas da Idade…”: Qual acontecimento do período contribuiu diretamente para o agravamento da situação descrita? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   27
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "O processo de expansão marítima.",
+  "options": {
+   "A": "O processo de expansão marítima.",
+   "B": "A eclosão do renascimento cultural.",
+   "C": "A concretização da centralização política.",
+   "D": "O movimento de reformas religiosas.",
+   "E": "A manutenção do sistema feudal."
+  }
+ },
+ {
+  "id": "E1-CH-071",
+  "co_item": "140819",
+  "area": "CH",
+  "posicao": 71,
+  "habilidade": "19",
+  "param_b": 1.90011,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Alternativas logísticas estão servindo de instrumentos que ativam os mercados especuladores de terras nas…”: Na visão do autor, o problema central da situação descrita é desencadeado pela …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   26
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "apropriação de áreas devolutas.",
+  "options": {
+   "A": "apropriação de áreas devolutas.",
+   "B": "sonegação de impostos federais.",
+   "C": "incorporação de exportação ilegal.",
+   "D": "desoneração de setores produtivos.",
+   "E": "flexibilização de legislação ambiental."
+  }
+ },
+ {
+  "id": "E1-LC-027",
+  "co_item": "141814",
+  "area": "LC",
+  "posicao": 27,
+  "habilidade": "18",
+  "param_b": 0.19619,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “E assim as coisas continuaram acontecendo entre os dois, em quase sustos, um grande…”: O recurso que promove a progressão textual, contribuindo para a construção da ideia de que as relações amorosas têm um enredo comum, é a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   13
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "repetição do pronome indefinido “todos”.",
+  "options": {
+   "A": "repetição do pronome indefinido “todos”.",
+   "B": "utilização do travessão na marcação do aposto.",
+   "C": "retomada do antecedente pelo pronome “isso”.",
+   "D": "contraposição de ideias marcada pela conjunção “mas”.",
+   "E": "substantivação de expressões pela anteposição do artigo."
+  }
+ },
+ {
+  "id": "E1-LC-016",
+  "co_item": "140918",
+  "area": "LC",
+  "posicao": 16,
+  "habilidade": "26",
+  "param_b": 0.57507,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Mandioca, macaxeira, aipim e castelinha são nomes diferentes da mesma planta. Semáforo, sinaleiro e…”: Nesse texto, a Língua Brasileira de Sinais (Libras) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   10
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "passa por fenômenos de variação linguística como qualquer outra língua.",
+  "options": {
+   "A": "passa por fenômenos de variação linguística como qualquer outra língua.",
+   "B": "apresenta variações regionais, assumindo novo sentido para algumas palavras.",
+   "C": "sofre mudança estrutural motivada pelo uso de sinais diferentes para algumas palavras.",
+   "D": "diferencia-se em todo o Brasil, desenvolvendo cada região a sua própria língua de sinais.",
+   "E": "é ininteligível para parte dos usuários em razão das mudanças de sinais motivadas geograficamente."
+  }
+ },
+ {
+  "id": "E1-LC-018",
+  "co_item": "140905",
+  "area": "LC",
+  "posicao": 18,
+  "habilidade": "28",
+  "param_b": 2.41311,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “TEXTO I Alegria, alegria O sol nas bancas de revista Me enche de alegria…”: Embora oriundas de momentos históricos diferentes, essas letras de canção têm em comum a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   10,
+   11
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "percepção da profusão de informações gerada pela tecnologia.",
+  "options": {
+   "A": "referência às cores como elemento de crítica a hábitos contemporâneos.",
+   "B": "percepção da profusão de informações gerada pela tecnologia.",
+   "C": "contraposição entre os vícios e as virtudes da vida moderna.",
+   "D": "busca constante pela liberdade de expressão individual.",
+   "E": "crítica à finalidade comercial das notícias. 11 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-LC-022",
+  "co_item": "140847",
+  "area": "LC",
+  "posicao": 22,
+  "habilidade": "20",
+  "param_b": 0.25141,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Alguém muito recentemente cortara o mato, que na época das chuvas crescia e rodeava…”: A leitura do texto permite reconhecer a “cantiga de voltar” como patrimônio linguístico que …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   12
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "preserva a ancestralidade africana por meio da tradição oral.",
+  "options": {
+   "A": "representa a memória de uma língua africana extinta.",
+   "B": "exalta a rotina executada por jovens afrodescendentes.",
+   "C": "preserva a ancestralidade africana por meio da tradição oral.",
+   "D": "resgata a musicalidade africana por meio de palavras inteligíveis.",
+   "E": "remonta à tristeza dos negros mais velhos com saudade da África."
+  }
+ },
+ {
+  "id": "E1-CH-082",
+  "co_item": "125684",
+  "area": "CH",
+  "posicao": 82,
+  "habilidade": "16",
+  "param_b": 0.50483,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Os vapores cruzavam os mares transportando pessoas, mercadorias e ideias, e ainda carregavam a…”: Conforme o texto, as correspondências trocadas entre imigrantes no Brasil com os seus países de procedência constituíam um dispositivo tecnológico que possibilitava o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   29
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "circularidade cultural entre a sociedade de partida e a de acolhimento.",
+  "options": {
+   "A": "disputa ideológica entre a comunidade de estrangeiros e a de nativos.",
+   "B": "circularidade cultural entre a sociedade de partida e a de acolhimento.",
+   "C": "controle doutrinário das narrativas do cotidiano de origem e de destino.",
+   "D": "fiscalização política dos fluxos de populações do Novo e do Velho Mundo.",
+   "E": "monitoramento social dos grupos de trabalhadores da cidade e do campo."
+  }
+ },
+ {
+  "id": "E1-LC-014",
+  "co_item": "140899",
+  "area": "LC",
+  "posicao": 14,
+  "habilidade": "29",
+  "param_b": 1.21426,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Dão Lalalão Do povoado do Ão, ou dos sítios perto, alguém precisava urgente de…”: Nesse trecho do conto, o gosto dos moradores do povoado por ouvir a novela de rádio recontada por Soropita deve-se ao(à) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   9
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "jeito singular de falar aos ouvintes.",
+  "options": {
+   "A": "qualidade do som do rádio.",
+   "B": "estabilidade do enredo contado.",
+   "C": "ineditismo do capítulo da novela.",
+   "D": "jeito singular de falar aos ouvintes.",
+   "E": "dificuldade de compreensão da história."
+  }
+ },
+ {
+  "id": "E1-LC-028",
+  "co_item": "141448",
+  "area": "LC",
+  "posicao": 28,
+  "habilidade": "19",
+  "param_b": -0.13224,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “A garganta é a gruta que guarda o som A garganta está entre a…”: A função emotiva presente no poema cumpre o propósito do eu lírico de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   13,
+   14
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "expressar a dificuldade de comunicação.",
+  "options": {
+   "A": "revelar as desilusões amorosas.",
+   "B": "refletir sobre a censura à sua voz.",
+   "C": "expressar a dificuldade de comunicação.",
+   "D": "ressaltar a existência de pressões externas.",
+   "E": "manifestar as dores do processo de criação. 14 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-047",
+  "co_item": "125687",
+  "area": "CH",
+  "posicao": 47,
+  "habilidade": "9",
+  "param_b": 0.606,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Felizes tempos eram esses! As moças iam à missa de madrugada. De dia ninguém…”: Na perspectiva do autor, as tradições e os costumes sociofamiliares sofreram alterações, no século XIX, decorrentes de quais fatores? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   20
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "Práticas de letramento e transformação cultural.",
+  "options": {
+   "A": "Hábitos de leitura e mobilidade regional.",
+   "B": "Circulação de impressos e trânsito religioso.",
+   "C": "Valorização da língua e imigração estrangeira.",
+   "D": "Práticas de letramento e transformação cultural.",
+   "E": "Flexibilização do ensino e reformismo pedagógico."
+  }
+ },
+ {
+  "id": "E1-CH-078",
+  "co_item": "140430",
+  "area": "CH",
+  "posicao": 78,
+  "habilidade": "27",
+  "param_b": 1.19358,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Os movimentos da agricultura urbana no Rio de Janeiro vêm crescendo nos últimos vinte…”: A prática agrícola destacada no texto apresenta como vantagem no espaço urbano a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   28
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "ocupação de lugares ociosos.",
+  "options": {
+   "A": "ocupação de lugares ociosos.",
+   "B": "densificação da área central.",
+   "C": "valorização do mercado externo.",
+   "D": "priorização de insumos químicos.",
+   "E": "mecanização de técnicas de cultivo."
+  }
+ },
+ {
+  "id": "E1-CH-060",
+  "co_item": "141049",
+  "area": "CH",
+  "posicao": 60,
+  "habilidade": "22",
+  "param_b": 0.08591,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Negar o pedido por dinheiro indispensável para necessidades pessoais ou comprar bens usando o…”: O texto apresenta tipos de conduta sujeitos a punição, conforme previsto na Lei Maria da Penha, porque consistem em formas de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   23
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "violência patrimonial.",
+  "options": {
+   "A": "ação difamatória.",
+   "B": "desvio comportamental.",
+   "C": "expressão preconceituosa.",
+   "D": "violência patrimonial.",
+   "E": "desentendimento matrimonial."
+  }
+ },
+ {
+  "id": "E1-LC-017",
+  "co_item": "120115",
+  "area": "LC",
+  "posicao": 17,
+  "habilidade": "27",
+  "param_b": 0.59679,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Como é bom reencontrar os leitores da Revista da Cultura por meio de uma…”: O uso não padrão dos colchetes para nomear a revista atribui-lhes uma nova função e está correlacionado ao(à) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   10
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "identidade da revista, voltada para a recepção e a promoção de ideias circulantes em livros.",
+  "options": {
+   "A": "perfil de público-alvo, constituído por leitores exigentes e especializados em leitura acadêmica.",
+   "B": "propósito do editor, chamando a atenção para o rigor normativo nos textos da revista.",
+   "C": "exclusividade na seleção temática, direcionada para a área das ciências humanas.",
+   "D": "identidade da revista, voltada para a recepção e a promoção de ideias circulantes em livros.",
+   "E": "padrão editorial dos artigos, organizados em torno de uma proposta de design inovador."
+  }
+ },
+ {
+  "id": "E1-LC-009",
+  "co_item": "88031",
+  "area": "LC",
+  "posicao": 9,
+  "habilidade": "30",
+  "param_b": 1.60103,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Na Idade Média, as notícias se propagavam com surpreendente eficácia. Segundo uma emérita professora…”: No texto, a eficácia dessa propagação está diretamente relacionada ao(à) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   7
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "diversidade dos meios disponíveis em uma época histórica.",
+  "options": {
+   "A": "velocidade de circulação das notícias.",
+   "B": "nível de letramento da população marginalizada.",
+   "C": "poder de censura por parte dos serviços públicos.",
+   "D": "legitimidade da voz dos representantes da nobreza.",
+   "E": "diversidade dos meios disponíveis em uma época histórica."
+  }
+ },
+ {
+  "id": "E1-CH-083",
+  "co_item": "140815",
+  "area": "CH",
+  "posicao": 83,
+  "habilidade": "28",
+  "param_b": 0.24134,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Diversos são os fatores causadores da degradação do solo, atuando de forma direta ou…”: A partir da ocupação desordenada exposta no texto, o que impede a recuperação do recurso natural destacado é a …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   29
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "diminuição da fertilidade.",
+  "options": {
+   "A": "elevação da biomassa.",
+   "B": "redução da salinização.",
+   "C": "diminuição da fertilidade.",
+   "D": "ampliação da microfauna.",
+   "E": "decomposição do substrato."
+  }
+ },
+ {
+  "id": "E1-CH-049",
+  "co_item": "140581",
+  "area": "CH",
+  "posicao": 49,
+  "habilidade": "8",
+  "param_b": 0.67105,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “TEXTO I Com uma população de 25 milhões de habitantes (cerca de 60% de…”: A política demográfica para a província mencionada nos textos é parte da seguinte ação estratégica do governo chinês …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   20,
+   21
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "Assegurar a integridade territorial. 21 –CH • 1º DIA • CADERNO 1 • AZUL–",
+  "options": {
+   "A": "Promover a ocupação rural.",
+   "B": "Favorecer a liberdade religiosa.",
+   "C": "Descentralizar a gestão pública.",
+   "D": "Incentivar a pluralidade cultural.",
+   "E": "Assegurar a integridade territorial. 21 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-LC-043",
+  "co_item": "16384",
+  "area": "LC",
+  "posicao": 43,
+  "habilidade": "1",
+  "param_b": 0.9065,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “Mestre e companheiro, disse eu que nos íamos despedir. Mas disse mal. A morte…”: Uma das características desse discurso de homenagem é a presença de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   18
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "metáforas relacionadas à trajetória pessoal e criadora do homenageado.",
+  "options": {
+   "A": "metáforas relacionadas à trajetória pessoal e criadora do homenageado.",
+   "B": "recursos fonológicos empregados para a valorização do ritmo do texto.",
+   "C": "frases curtas e diretas no relato da vida e da morte do homenageado.",
+   "D": "contraposição de ideias presentes na obra do homenageado.",
+   "E": "seleção vocabular representativa do sentimento de nostalgia."
+  }
+ },
+ {
+  "id": "E1-CH-075",
+  "co_item": "141383",
+  "area": "CH",
+  "posicao": 75,
+  "habilidade": "10",
+  "param_b": -0.55783,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “A torcida do Fluminense inicia um movimento para mudar a letra de uma das…”: Qual mudança no comportamento social a proposta reportada no texto reflete? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   27
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "Condenação do preconceito racial.",
+  "options": {
+   "A": "Rejeição de costumes elitistas.",
+   "B": "Repulsão de condutas misóginas.",
+   "C": "Condenação do preconceito racial.",
+   "D": "Criminalização de práticas homofóbicas.",
+   "E": "Contestação do comportamento machista."
+  }
+ },
+ {
+  "id": "E1-LC-030",
+  "co_item": "140885",
+  "area": "LC",
+  "posicao": 30,
+  "habilidade": "15",
+  "param_b": 0.4163,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Enquanto estivemos entretidos com os urubus outras coisas andaram acontecendo na cidade. A Companhia…”: Sob a perspectiva do menino que narra, os fatos ficcionais oferecem um esboço do momento político vigente na década de 1970, aqui representado pelo …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   14
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "culto ao medo, infiltrado em situações do cotidiano.",
+  "options": {
+   "A": "culto ao medo, infiltrado em situações do cotidiano.",
+   "B": "sentimento de dúvida quanto à veracidade das informações.",
+   "C": "ambiente de sonho, delineado por imagens perturbadoras.",
+   "D": "incentivo ao desenvolvimento econômico com a iniciativa privada.",
+   "E": "espaço urbano marcado por uma política de isolamento das crianças."
+  }
+ },
+ {
+  "id": "E1-CH-080",
+  "co_item": "28657",
+  "area": "CH",
+  "posicao": 80,
+  "habilidade": "22",
+  "param_b": 1.40616,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “O Golpe Militar de 1964 foi implacável no combate ao que restava das Ligas…”: Os sindicatos rurais foram tratados da forma descrita no texto porque o governo pretendia utilizá-los para …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   28,
+   29
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "controlar as tensões políticas.",
+  "options": {
+   "A": "controlar as tensões políticas.",
+   "B": "limitar a legislação trabalhista.",
+   "C": "divulgar o programa populista.",
+   "D": "regularizar a propriedade da terra.",
+   "E": "estimular a oferta de mão de obra. 29 –CH • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-066",
+  "co_item": "140166",
+  "area": "CH",
+  "posicao": 66,
+  "habilidade": "15",
+  "param_b": -0.62019,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “TEXTO I Como é horrivel ver um filho comer e perguntar: “Tem mais?” Esta…”: Considerando a realidade brasileira, os textos se aproximam ao apresentarem uma reflexão sobre o(a) …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   25
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "recorrência da miséria.",
+  "options": {
+   "A": "recorrência da miséria.",
+   "B": "planejamento da saúde.",
+   "C": "superação da escassez.",
+   "D": "constância da economia.",
+   "E": "romantização da carência."
+  }
+ },
+ {
+  "id": "E1-CH-086",
+  "co_item": "141022",
+  "area": "CH",
+  "posicao": 86,
+  "habilidade": "25",
+  "param_b": 0.79149,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Durante a Revolução Francesa, um certo padre Niollant escondeu-se no pequeno castelo de L’Escarbas.…”: O comportamento desenvolvido pela personagem evidencia uma postura de …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   30
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "ruptura de valores institucionalizados.",
+  "options": {
+   "A": "abandono de laços afetivos.",
+   "B": "negação da ideia de subjetividade.",
+   "C": "aceitação da hierarquia de gênero.",
+   "D": "consolidação da estratificação social.",
+   "E": "ruptura de valores institucionalizados."
+  }
+ },
+ {
+  "id": "E1-LC-032",
+  "co_item": "141229",
+  "area": "LC",
+  "posicao": 32,
+  "habilidade": "14",
+  "param_b": 1.08302,
+  "dificuldade": "dificil",
+  "question": "Sobre o texto que começa com “O sol começa a descer por trás da vegetação da Ilha da Restinga, na…”: A interpretação musical de Jurandy do Sax, codinome de José Jurandy Félix, apresenta um repertório caracterizado pela …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   15
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "inter-relação de referenciais estéticos aparentemente distanciados.",
+  "options": {
+   "A": "inter-relação de referenciais estéticos aparentemente distanciados.",
+   "B": "valorização de músicas que revelam mensagens de serenidade.",
+   "C": "consagração do repertório erudito como cultura dominante.",
+   "D": "iniciativa de estímulo à vocação turística da cidade.",
+   "E": "divisão hierárquica entre gêneros e estilos musicais."
+  }
+ },
+ {
+  "id": "E1-LC-011",
+  "co_item": "118301",
+  "area": "LC",
+  "posicao": 11,
+  "habilidade": "23",
+  "param_b": -0.47764,
+  "dificuldade": "facil",
+  "question": "Sobre o texto que começa com “Maio foi colorido de amarelo, e o foi porque mundialmente amarelo é a cor…”: Considerando os procedimentos argumentativos utilizados, infere-se que o objetivo desse texto é …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   7,
+   8
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "sensibilizar o público para a importância de uma direção responsável.",
+  "options": {
+   "A": "enumerar as causas determinantes da violência no trânsito.",
+   "B": "contextualizar a campanha de advertência no cenário mundial.",
+   "C": "divulgar dados numéricos alarmantes sobre acidentes de trânsito.",
+   "D": "sensibilizar o público para a importância de uma direção responsável.",
+   "E": "restringir os problemas da violência no trânsito a aspectos emocionais. 8 –LC • 1º DIA • CADERNO 1 • AZUL–"
+  }
+ },
+ {
+  "id": "E1-CH-074",
+  "co_item": "140214",
+  "area": "CH",
+  "posicao": 74,
+  "habilidade": "9",
+  "param_b": 0.57309,
+  "dificuldade": "media",
+  "question": "Sobre o texto que começa com “Tahuantinsuyu — nome do Império Inca em quéchua — era dividido em quatro partes…”: Ao comparar, no texto, a vertente da dominação territorial com os aspectos culturais, os incas tinham uma postura …? Qual das alternativas está correta? Justifique com base no material.",
+  "expected_pages": [
+   27
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "flexível no que diz respeito aos costumes religiosos.",
+  "options": {
+   "A": "aceitável no que alude aos direitos humanos.",
+   "B": "admissível no que remete às crenças coloniais.",
+   "C": "tolerável no que se refere aos regimes tributários.",
+   "D": "flexível no que diz respeito aos costumes religiosos.",
+   "E": "compreensível no que concerne às normas laborais."
+  }
+ }
+]

@@ -1,0 +1,449 @@
+[
+ {
+  "id": "E2-CN-131",
+  "co_item": "117631",
+  "area": "CN",
+  "posicao": 131,
+  "habilidade": "18",
+  "param_b": 0.49481,
+  "dificuldade": "facil",
+  "question": "Entre as duas versões apresentadas, o refrigerante comum possui (contexto: O consumo exagerado de refrigerantes é preocupante, pois contribui para o aumento de casos de obesidade e diabetes. Considere dois refrigerantes enlatados, um comum e um diet, e que ambos possuam a mesma quantidade de aditivos, exceto pela presença de…)",
+  "expected_pages": [
+   13,
+   14
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "maior densidade.",
+  "options": {
+   "A": "maior densidade.",
+   "B": "menor viscosidade.",
+   "C": "maior volume de gás dissolvido.",
+   "D": "menor massa de solutos dissolvidos.",
+   "E": "maior temperatura de congelamento. 14 CN • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-CN-134",
+  "co_item": "85436",
+  "area": "CN",
+  "posicao": 134,
+  "habilidade": "29",
+  "param_b": 1.75342,
+  "dificuldade": "media",
+  "question": "Os micronúcleos se originam dos(as) (contexto: Avaliação de substâncias genotóxicas O ensaio de micronúcleos é um teste de avaliação de genotoxicidade que associa a presença de micronúcleos (pequenos núcleos que aparecem próximo aos núcleos das células) com lesões genéticas. Os micronúcleos são fragmentos de DNA encapsulados,…)",
+  "expected_pages": [
+   15
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "cromossomos.",
+  "options": {
+   "A": "nucléolos.",
+   "B": "lisossomos.",
+   "C": "ribossomos.",
+   "D": "mitocôndrias.",
+   "E": "cromossomos."
+  }
+ },
+ {
+  "id": "E2-MT-158",
+  "co_item": "117633",
+  "area": "MT",
+  "posicao": 158,
+  "habilidade": "5",
+  "param_b": 2.55621,
+  "dificuldade": "dificil",
+  "question": "A quantidade mínima de ajudantes que esse pescador precisa contratar para conseguir o lucro diário pretendido é (contexto: Um pescador tem um custo fixo diário de R$ 900,00 com combustível, iscas, manutenção de seu barco e outras pequenas despesas. Ele vende cada quilograma de peixe por R$ 5,00. Sua meta é obter um lucro mínimo de R$ 800,00…)",
+  "expected_pages": [
+   23
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "4.",
+  "options": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4.",
+   "E": "5."
+  }
+ },
+ {
+  "id": "E2-CN-128",
+  "co_item": "40724",
+  "area": "CN",
+  "posicao": 128,
+  "habilidade": "2",
+  "param_b": -0.45616,
+  "dificuldade": "facil",
+  "question": "Essa interferência poderá ocorrer somente se as ondas emitidas pelo celular e as recebidas pelo rádio do avião (contexto: É comum em viagens de avião sermos solicitados a desligar aparelhos cujo funcionamento envolva a emissão ou a recepção de ondas eletromagnéticas, como celulares. A justificativa dada para esse procedimento é, entre outras coisas, a necessidade de eliminar fontes de…)",
+  "expected_pages": [
+   13
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "tiverem a mesma frequência.",
+  "options": {
+   "A": "forem ambas audíveis.",
+   "B": "tiverem a mesma potência.",
+   "C": "tiverem a mesma frequência.",
+   "D": "tiverem a mesma intensidade.",
+   "E": "propagarem-se com velocidades diferentes."
+  }
+ },
+ {
+  "id": "E2-MT-143",
+  "co_item": "111446",
+  "area": "MT",
+  "posicao": 143,
+  "habilidade": "5",
+  "param_b": 1.52611,
+  "dificuldade": "media",
+  "question": "O número mínimo de salas que deverão ser construídas é (contexto: Em janeiro do ano passado, a direção de uma fábrica abriu uma creche para os filhos de seus funcionários, com 10 salas, cada uma com capacidade para atender 10 crianças a cada ano. As vagas são sorteadas entre os filhos…)",
+  "expected_pages": [
+   18,
+   19
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "11.",
+  "options": {
+   "A": "10.",
+   "B": "11.",
+   "C": "13.",
+   "D": "30.",
+   "E": "33. 19 MT • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-CN-099",
+  "co_item": "89769",
+  "area": "CN",
+  "posicao": 99,
+  "habilidade": "30",
+  "param_b": 2.35841,
+  "dificuldade": "dificil",
+  "question": "Em qual material biológico dos cães a presença desse protozoário representa risco de transmissão dessa zoonose? (contexto: A leishmaniose visceral é uma zoonose causada por um protozoário do gênero Leishmania que é encontrado em diversos tecidos. Ela é transmitida ao homem de forma indireta, por vetores do ambiente doméstico. O cão é considerado um importante hospedeiro desse…)",
+  "expected_pages": [
+   3
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "Sangue.",
+  "options": {
+   "A": "Urina.",
+   "B": "Saliva.",
+   "C": "Fezes.",
+   "D": "Sangue.",
+   "E": "Secreção ocular."
+  }
+ },
+ {
+  "id": "E2-MT-180",
+  "co_item": "125969",
+  "area": "MT",
+  "posicao": 180,
+  "habilidade": "30",
+  "param_b": 0.74313,
+  "dificuldade": "facil",
+  "question": "No início de qual desses meses o produtor deverá plantar esse tipo de semente? (contexto: Um tipo de semente necessita de bastante água nos dois primeiros meses após o plantio. Um produtor pretende estabelecer o melhor momento para o plantio desse tipo de semente, nos meses de outubro a março. Após consultar a previsão do…)",
+  "expected_pages": [
+   31,
+   32
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "Dezembro.",
+  "options": {
+   "A": "Outubro.",
+   "B": "Novembro.",
+   "C": "Dezembro.",
+   "D": "Janeiro.",
+   "E": "Fevereiro. 32 2º DIA • CADERNO 7 • AZUL 03 02"
+  }
+ },
+ {
+  "id": "E2-CN-108",
+  "co_item": "117823",
+  "area": "CN",
+  "posicao": 108,
+  "habilidade": "6",
+  "param_b": 1.77929,
+  "dificuldade": "media",
+  "question": "A corrente elétrica mencionada é induzida por (contexto: O fogão por indução funciona a partir do surgimento de uma corrente elétrica induzida no fundo da panela, com consequente transformação de energia elétrica em calor por efeito Joule. A principal vantagem desses fogões é a eficiência energética, que é…)",
+  "expected_pages": [
+   5
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "campo magnético variável.",
+  "options": {
+   "A": "radiação.",
+   "B": "condução.",
+   "C": "campo elétrico variável.",
+   "D": "campo magnético variável.",
+   "E": "ressonância eletromagnética."
+  }
+ },
+ {
+  "id": "E2-CN-112",
+  "co_item": "111466",
+  "area": "CN",
+  "posicao": 112,
+  "habilidade": "1",
+  "param_b": 2.02004,
+  "dificuldade": "dificil",
+  "question": "Em qual região espectral se situa o comprimento de onda do laser que otimiza o armazenamento e a leitura de dados em discos de uma mesma área? (contexto: Informações digitais — dados — são gravadas em discos ópticos, como CD e DVD, na forma de cavidades microscópicas. A gravação e a leitura óptica dessas informações são realizadas por um laser (fonte de luz monocromática). Quanto menores as dimensões…)",
+  "expected_pages": [
+   7
+  ],
+  "gabarito": "A",
+  "gabarito_texto": "Violeta.",
+  "options": {
+   "A": "Violeta.",
+   "B": "Azul.",
+   "C": "Verde.",
+   "D": "Vermelho.",
+   "E": "Infravermelho."
+  }
+ },
+ {
+  "id": "E2-CN-126",
+  "co_item": "87989",
+  "area": "CN",
+  "posicao": 126,
+  "habilidade": "2",
+  "param_b": 1.21005,
+  "dificuldade": "facil",
+  "question": "Essa conversão é representada, de forma genérica, pela equação química: R3N + HCl (R3NH)+Cl– O aumento da eficiência de circulação do fármaco no sangue, promovido por essa conversão, deve-se ao incremento de seu(sua) (contexto: Para que uma molécula dê origem a um medicamento de administração oral, além de apresentar atividade farmacológica, deve ser capaz de atingir o local de ação. Para tanto, essa molécula não deve se degradar no estômago (onde o meio é…)",
+  "expected_pages": [
+   12
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "caráter iônico.",
+  "options": {
+   "A": "basicidade.",
+   "B": "lipofilicidade.",
+   "C": "caráter iônico.",
+   "D": "cadeia carbônica.",
+   "E": "estado de oxidação."
+  }
+ },
+ {
+  "id": "E2-CN-102",
+  "co_item": "48641",
+  "area": "CN",
+  "posicao": 102,
+  "habilidade": "24",
+  "param_b": 1.55583,
+  "dificuldade": "media",
+  "question": "Para se produzir esse composto volátil em laboratório, deve-se oxidar a molécula de (contexto: As cetonas fazem parte de famílias olfativas encontradas em muitos alimentos. A molécula de hexan-3-ona é um exemplo desses compostos voláteis responsáveis pelo aroma, podendo ser obtida por processos energéticos realizados em meio ácido, na presença de oxidantes como o…)",
+  "expected_pages": [
+   4
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "hexan-3-ol.",
+  "options": {
+   "A": "hexanal.",
+   "B": "hexan-1-ol.",
+   "C": "hexan-3-ol.",
+   "D": "hex-1-en-1-ol.",
+   "E": "ácido hexanoico."
+  }
+ },
+ {
+  "id": "E2-MT-138",
+  "co_item": "141582",
+  "area": "MT",
+  "posicao": 138,
+  "habilidade": "30",
+  "param_b": 2.91942,
+  "dificuldade": "dificil",
+  "question": "Qual é o número mínimo de bolinhas brancas que o gerente deve adicionar à urna B? (contexto: Visando atrair mais clientes, o gerente de uma loja anunciou uma promoção em que cada cliente que realizar uma compra pode ganhar um voucher para ser usado em sua próxima compra. Para ganhar seu voucher, o cliente precisa retirar, ao…)",
+  "expected_pages": [
+   16,
+   17
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "64",
+  "options": {
+   "A": "20",
+   "B": "60",
+   "C": "64",
+   "D": "68",
+   "E": "80 17 MT • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-MT-141",
+  "co_item": "14994",
+  "area": "MT",
+  "posicao": 141,
+  "habilidade": "28",
+  "param_b": 1.3682,
+  "dificuldade": "facil",
+  "question": "Qual a probabilidade de o vencedor do sorteio ser um estudante de terceiro ano? (contexto: No alojamento de uma universidade, há alguns quartos com o padrão superior ao dos demais. Um desses quartos ficou disponível, e muitos estudantes se candidataram para morar no local. Para escolher quem ficará com o quarto, um sorteio será realizado.…)",
+  "expected_pages": [
+   18
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "3 8",
+  "options": {
+   "A": "1 2",
+   "B": "1 3",
+   "C": "1 8",
+   "D": "2 9",
+   "E": "3 8"
+  }
+ },
+ {
+  "id": "E2-CN-119",
+  "co_item": "88557",
+  "area": "CN",
+  "posicao": 119,
+  "habilidade": "21",
+  "param_b": 1.59379,
+  "dificuldade": "media",
+  "question": "Considere: R = 0,082 L atm mol K ⋅ ⋅ A pressão, em atm, dentro do frasco, no momento da explosão, é mais próxima de (contexto: De acordo com a Constituição Federal, é competência dos municípios o gerenciamento dos serviços de limpeza e coleta dos resíduos urbanos (lixo). No entanto, há relatos de que parte desse lixo acaba sendo incinerado, liberando substâncias tóxicas para o ambiente…)",
+  "expected_pages": [
+   9
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "76.",
+  "options": {
+   "A": "756.",
+   "B": "533.",
+   "C": "76.",
+   "D": "53.",
+   "E": "13."
+  }
+ },
+ {
+  "id": "E2-CN-127",
+  "co_item": "97813",
+  "area": "CN",
+  "posicao": 127,
+  "habilidade": "15",
+  "param_b": 2.24438,
+  "dificuldade": "dificil",
+  "question": "Esse bloqueio aumenta a concentração celular de (contexto: Toxicidade do cianeto A produção de ATP depende do gradiente de prótons gerado pela cadeia respiratória. Nessas reações, os elétrons provenientes da oxidação do NADH em NAD+ percorrem a cadeia até chegarem à citocromo c oxidase reduzindo o Fe3+ a…)",
+  "expected_pages": [
+   12,
+   13
+  ],
+  "gabarito": "C",
+  "gabarito_texto": "NADH.",
+  "options": {
+   "A": "ATP.",
+   "B": "água.",
+   "C": "NADH.",
+   "D": "dióxido de carbono.",
+   "E": "citocromo c oxidase. 13 CN • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-CN-093",
+  "co_item": "117887",
+  "area": "CN",
+  "posicao": 93,
+  "habilidade": "12",
+  "param_b": 0.32923,
+  "dificuldade": "facil",
+  "question": "A geração dessa energia tem como característica (contexto: A utilização de tecnologia nuclear é um tema bastante controverso, por causa do risco de acidentes graves, como aqueles ocorridos em Chernobyl (1986), em Goiânia (1987) e em Fukushima (2011). Apesar de muitas desvantagens, como a geração de resíduos tóxicos,…)",
+  "expected_pages": [
+   2
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "Produzir calor sem o consumo de combustíveis fósseis.",
+  "options": {
+   "A": "Formar resíduos facilmente recicláveis.",
+   "B": "Promover o aumento do desmatamento.",
+   "C": "Contribuir para a produção de chuva ácida.",
+   "D": "Emitir gases tóxicos que são lançados no ambiente.",
+   "E": "Produzir calor sem o consumo de combustíveis fósseis."
+  }
+ },
+ {
+  "id": "E2-CN-125",
+  "co_item": "64023",
+  "area": "CN",
+  "posicao": 125,
+  "habilidade": "13",
+  "param_b": 1.4199,
+  "dificuldade": "media",
+  "question": "O médico informa ao casal que, com relação ao cromossomo 21, os zigotos formados serão (contexto: Pais com síndrome de Down A síndrome de Down é uma alteração genética associada à trissomia do cromossomo 21, ou seja, o indivíduo possui três cromossomos 21 e não um par, como é normal. Isso ocorre pela união de um…)",
+  "expected_pages": [
+   12
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "normais, trissômicos ou tetrassômicos.",
+  "options": {
+   "A": "todos normais.",
+   "B": "todos tetrassômicos.",
+   "C": "apenas normais ou tetrassômicos.",
+   "D": "apenas trissômicos ou tetrassômicos.",
+   "E": "normais, trissômicos ou tetrassômicos."
+  }
+ },
+ {
+  "id": "E2-MT-173",
+  "co_item": "125933",
+  "area": "MT",
+  "posicao": 173,
+  "habilidade": "10",
+  "param_b": 2.11188,
+  "dificuldade": "dificil",
+  "question": "A unidade de medida da grandeza descrita pelo parâmetro EC é (contexto: Entre maratonistas, um parâmetro utilizado é o de economia de corrida (EC). O valor desse parâmetro é calculado pela razão entre o consumo de oxigênio, em mililitro (mL) por minuto (min), e a massa, em quilograma (kg), do atleta correndo…)",
+  "expected_pages": [
+   28,
+   29
+  ],
+  "gabarito": "B",
+  "gabarito_texto": "mL min kg ⋅",
+  "options": {
+   "A": "min mL kg ⋅",
+   "B": "mL min kg ⋅",
+   "C": "min mL kg ⋅",
+   "D": "min kg mL ⋅",
+   "E": "mL kg min ⋅ 29 MT • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-CN-105",
+  "co_item": "87721",
+  "area": "CN",
+  "posicao": 105,
+  "habilidade": "8",
+  "param_b": 1.01182,
+  "dificuldade": "facil",
+  "question": "A morte desses indivíduos, decorrente da retirada do anel completo da casca, é provocada pela interrupção da (contexto: Barbatimão é o nome popular de uma árvore cuja casca é utilizada para fins medicinais. Essa casca é constituída principalmente de dois tecidos vegetais: periderme e floema. A extração da casca tem levado à morte muitos indivíduos dessa espécie, quando…)",
+  "expected_pages": [
+   4,
+   5
+  ],
+  "gabarito": "E",
+  "gabarito_texto": "nutrição das raízes. 5 CN • 2º DIA • CADERNO 7 • AZUL",
+  "options": {
+   "A": "fotossíntese.",
+   "B": "transpiração.",
+   "C": "troca de gases.",
+   "D": "formação de brotos.",
+   "E": "nutrição das raízes. 5 CN • 2º DIA • CADERNO 7 • AZUL"
+  }
+ },
+ {
+  "id": "E2-MT-155",
+  "co_item": "13725",
+  "area": "MT",
+  "posicao": 155,
+  "habilidade": "12",
+  "param_b": 1.4869,
+  "dificuldade": "media",
+  "question": "Calçada Piscina 5 m 5 m 5 m 5 m Qual é a medida da área, em metro quadrado, ocupada pela calçada? (contexto: Na planta baixa de um clube, a piscina é representada por um quadrado cuja área real mede 400 m². Ao redor dessa piscina, será construída uma calçada, de largura constante igual a 5 m. Calçada Piscina 5 m 5 m…)",
+  "expected_pages": [
+   22
+  ],
+  "gabarito": "D",
+  "gabarito_texto": "500",
+  "options": {
+   "A": "1 000",
+   "B": "900",
+   "C": "600",
+   "D": "500",
+   "E": "400"
+  }
+ }
+]
