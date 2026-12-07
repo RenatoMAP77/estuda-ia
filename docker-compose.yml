@@ -1,0 +1,72 @@
+# EstudaIA - mesmo arquivo para desenvolvimento local e produção (RNF13)
+services:
+  caddy:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    image: estudaia-web:latest
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    volumes: [caddy_data:/data, caddy_config:/config]
+    depends_on: [api]
+
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    image: estudaia-api:latest
+    restart: unless-stopped
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql://estudaia:${POSTGRES_PASSWORD:-estudaia}@postgres:5432/estudaia
+      REDIS_URL: redis://redis:6379/0
+      COOKIE_SECURE: ${COOKIE_SECURE:-1}
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s
+
+  worker:
+    image: estudaia-api:latest
+    restart: unless-stopped
+    command: ["python", "-m", "app.worker"]
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql://estudaia:${POSTGRES_PASSWORD:-estudaia}@postgres:5432/estudaia
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      api: { condition: service_started }
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: estudaia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-estudaia}
+      POSTGRES_DB: estudaia
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U estudaia"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,42 @@
+# Parâmetros versionados do pipeline RAG do EstudaIA (LLMOps).
+# Qualquer alteração aqui exige nova regressão no conjunto de calibração
+# e invalida a avaliação oficial anterior (Plano de Execução dos Testes, seção 2).
+version: "1.0.0"
+
+models:
+  embedding: intfloat/multilingual-e5-base        # 768 dimensões, executado localmente
+  reranker: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1  # cross-encoder multilíngue (mMARCO)
+  llm_answer: openai/gpt-oss-120b                 # Groq, respostas, resumos e questionários
+  llm_rewrite: openai/gpt-oss-20b                 # Groq, reescrita de perguntas de continuação
+  llm_fallback: gpt-5-mini                        # Azure OpenAI (desabilitado sem credenciais)
+
+ingestion:
+  max_file_mb: 15
+  max_files_per_collection: 10
+  chunk_tokens: 500
+  chunk_overlap: 0.15
+  min_chars_per_page: 80          # abaixo disso o PDF é tratado como digitalizado (sem OCR)
+
+retrieval:
+  candidates_per_search: 20
+  rrf_k: 60
+  fused_top: 20
+  final_top_k: 5
+  tau: 0.0                        # limiar do cross-encoder (logit); calibrado em eval/calibrate.py
+
+generation:
+  temperature: 0.2
+  context_token_budget: 2200      # orçamento de contexto por pergunta (RNF14)
+  max_output_tokens: 1400
+  reasoning_effort: low
+  claim_similarity_min: 0.80      # similaridade mínima afirmação x trecho citado (verificador)
+  history_turns: 3
+
+quotas:
+  questions_per_session_day: 40
+  daily_token_cap: 170000         # abaixo do limite gratuito de 200 mil tokens/dia do Groq
+  generations_per_session_day: 10 # resumos + questionários
+
+retention:
+  session_ttl_hours: 24
+  cleanup_interval_minutes: 10
