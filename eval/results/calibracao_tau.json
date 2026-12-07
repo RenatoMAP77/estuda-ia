@@ -1,0 +1,420 @@
+{
+  "summary": {
+    "rag_version": "1.1.0",
+    "n_e1": 15,
+    "n_e2": 10,
+    "hit_at_5": 100,
+    "hit_at_20": 100,
+    "tau_atual": 0,
+    "recomendado": {
+      "tau": -3.12,
+      "bacc": 0.95,
+      "e1_kept": 1,
+      "e2_refused": 0.9
+    },
+    "e1_kept_at_current": 93.3,
+    "e2_refused_at_current": 90
+  },
+  "rows": [
+    {
+      "set": "E1",
+      "id": "CAL1-LC-039",
+      "best": 5.082828998565674,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        17,
+        17,
+        6,
+        29,
+        12
+      ],
+      "busca_ms": 3548,
+      "rerank_ms": 7421
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-058",
+      "best": 1.914816975593567,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        23,
+        30,
+        13,
+        6,
+        16
+      ],
+      "busca_ms": 39,
+      "rerank_ms": 5566
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-070",
+      "best": -0.50071120262146,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        26,
+        30,
+        23,
+        14,
+        27
+      ],
+      "busca_ms": 97,
+      "rerank_ms": 5261
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-084",
+      "best": 7.538745880126953,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        29,
+        30,
+        11,
+        19,
+        12
+      ],
+      "busca_ms": 65,
+      "rerank_ms": 5444
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-042",
+      "best": 9.608238220214844,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        17,
+        19,
+        19,
+        19,
+        9
+      ],
+      "busca_ms": 76,
+      "rerank_ms": 5992
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-045",
+      "best": 8.368452072143555,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        18,
+        18,
+        21,
+        11,
+        27
+      ],
+      "busca_ms": 159,
+      "rerank_ms": 4204
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-051",
+      "best": 4.543177604675293,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        21,
+        2,
+        18,
+        28,
+        11
+      ],
+      "busca_ms": 179,
+      "rerank_ms": 6134
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-019",
+      "best": 5.786928176879883,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        11,
+        7,
+        26,
+        6,
+        25
+      ],
+      "busca_ms": 142,
+      "rerank_ms": 3737
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-036",
+      "best": 6.428544044494629,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        16,
+        3,
+        28,
+        15,
+        16
+      ],
+      "busca_ms": 80,
+      "rerank_ms": 5321
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-026",
+      "best": 0.7063094973564148,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        13,
+        6,
+        30,
+        11,
+        13
+      ],
+      "busca_ms": 290,
+      "rerank_ms": 4077
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-021",
+      "best": 6.807389736175537,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        11,
+        6,
+        4,
+        28,
+        11
+      ],
+      "busca_ms": 71,
+      "rerank_ms": 3246
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-057",
+      "best": 7.162381172180176,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        22,
+        9,
+        28,
+        6,
+        5
+      ],
+      "busca_ms": 109,
+      "rerank_ms": 2532
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-088",
+      "best": 6.56804084777832,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        30,
+        19,
+        6,
+        25,
+        22
+      ],
+      "busca_ms": 38,
+      "rerank_ms": 2859
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-LC-010",
+      "best": 9.31888484954834,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        7,
+        7,
+        11,
+        6,
+        11
+      ],
+      "busca_ms": 39,
+      "rerank_ms": 2827
+    },
+    {
+      "set": "E1",
+      "id": "CAL1-CH-065",
+      "best": 5.055019855499268,
+      "hit5": true,
+      "hit20": true,
+      "top_pages": [
+        24,
+        9,
+        24,
+        19,
+        13
+      ],
+      "busca_ms": 114,
+      "rerank_ms": 3050
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-MT-152",
+      "best": -5.547353267669678,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        4,
+        27,
+        6,
+        10,
+        9
+      ],
+      "busca_ms": 75,
+      "rerank_ms": 2332
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-091",
+      "best": -5.587685585021973,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        28,
+        7,
+        25,
+        6,
+        19
+      ],
+      "busca_ms": 168,
+      "rerank_ms": 2964
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-133",
+      "best": -4.147778034210205,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        19,
+        29,
+        29,
+        28,
+        5
+      ],
+      "busca_ms": 127,
+      "rerank_ms": 2750
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-MT-168",
+      "best": -4.275567054748535,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        19,
+        4,
+        4,
+        6,
+        1
+      ],
+      "busca_ms": 25,
+      "rerank_ms": 1976
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-MT-162",
+      "best": -5.36032247543335,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        2,
+        23,
+        11,
+        29,
+        5
+      ],
+      "busca_ms": 28,
+      "rerank_ms": 2606
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-107",
+      "best": -5.249327182769775,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        29,
+        28,
+        17,
+        19,
+        6
+      ],
+      "busca_ms": 93,
+      "rerank_ms": 3400
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-MT-170",
+      "best": -3.121164083480835,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        30,
+        19,
+        14,
+        17,
+        17
+      ],
+      "busca_ms": 138,
+      "rerank_ms": 2499
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-098",
+      "best": -5.683399677276611,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        28,
+        4,
+        25,
+        5,
+        19
+      ],
+      "busca_ms": 68,
+      "rerank_ms": 1906
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-123",
+      "best": 1.1988320350646973,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        4,
+        4,
+        18,
+        5,
+        13
+      ],
+      "busca_ms": 148,
+      "rerank_ms": 3263
+    },
+    {
+      "set": "E2",
+      "id": "CAL2-CN-101",
+      "best": -4.82647705078125,
+      "hit5": null,
+      "hit20": null,
+      "top_pages": [
+        19,
+        25,
+        19,
+        17,
+        12
+      ],
+      "busca_ms": 87,
+      "rerank_ms": 2878
+    }
+  ]
+}

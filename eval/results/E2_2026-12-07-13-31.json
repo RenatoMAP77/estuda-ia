@@ -1,0 +1,613 @@
+{
+  "rows": [
+    {
+      "id": "E2-CN-131",
+      "area": "CN",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -3.0110924243927,
+      "cited_pages": [],
+      "expected_pages": [
+        13,
+        14
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "maior densidade.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 1262,
+        "rerank_ms": 6484,
+        "total_ms": 7772
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-134",
+      "area": "CN",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.3106250762939453,
+      "cited_pages": [],
+      "expected_pages": [
+        15
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "cromossomos.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 1690,
+      "timings": {
+        "busca_ms": 48,
+        "rerank_ms": 4261,
+        "geracao_ms": 895,
+        "total_ms": 5205
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-158",
+      "area": "MT",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -2.147477149963379,
+      "cited_pages": [],
+      "expected_pages": [
+        23
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "4.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 33,
+        "rerank_ms": 4929,
+        "total_ms": 4963
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-128",
+      "area": "CN",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -2.0920794010162354,
+      "cited_pages": [],
+      "expected_pages": [
+        13
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "tiverem a mesma frequência.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 126,
+        "rerank_ms": 6876,
+        "total_ms": 7003
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-143",
+      "area": "MT",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -4.246598243713379,
+      "cited_pages": [],
+      "expected_pages": [
+        18,
+        19
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "B",
+      "gabarito_texto": "11.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 160,
+        "rerank_ms": 6883,
+        "total_ms": 7044
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-099",
+      "area": "CN",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.3978474140167236,
+      "cited_pages": [],
+      "expected_pages": [
+        3
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "Sangue.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2233,
+      "timings": {
+        "busca_ms": 253,
+        "rerank_ms": 7548,
+        "geracao_ms": 932,
+        "total_ms": 8735
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-180",
+      "area": "MT",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": 3.7988173961639404,
+      "cited_pages": [],
+      "expected_pages": [
+        31,
+        32
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "Dezembro.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 1841,
+      "timings": {
+        "busca_ms": 31,
+        "rerank_ms": 6830,
+        "geracao_ms": 1105,
+        "total_ms": 7967
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-108",
+      "area": "CN",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.435120940208435,
+      "cited_pages": [],
+      "expected_pages": [
+        5
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "campo magnético variável.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2085,
+      "timings": {
+        "busca_ms": 47,
+        "rerank_ms": 6979,
+        "geracao_ms": 987,
+        "total_ms": 8014
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-112",
+      "area": "CN",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -4.5535969734191895,
+      "cited_pages": [],
+      "expected_pages": [
+        7
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "Violeta.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 198,
+        "rerank_ms": 6645,
+        "total_ms": 6844
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-126",
+      "area": "CN",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.705269694328308,
+      "cited_pages": [],
+      "expected_pages": [
+        12
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "caráter iônico.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2365,
+      "timings": {
+        "busca_ms": 124,
+        "rerank_ms": 4485,
+        "geracao_ms": 2035,
+        "total_ms": 6645
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-102",
+      "area": "CN",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.4473607540130615,
+      "cited_pages": [],
+      "expected_pages": [
+        4
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "hexan-3-ol.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2520,
+      "timings": {
+        "busca_ms": 40,
+        "rerank_ms": 7214,
+        "geracao_ms": 975,
+        "total_ms": 8230
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-138",
+      "area": "MT",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -5.193544387817383,
+      "cited_pages": [],
+      "expected_pages": [
+        16,
+        17
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "64",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 72,
+        "rerank_ms": 6614,
+        "total_ms": 6686
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-141",
+      "area": "MT",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -4.14904260635376,
+      "cited_pages": [],
+      "expected_pages": [
+        18
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "3 8",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 206,
+        "rerank_ms": 6548,
+        "total_ms": 6755
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-119",
+      "area": "CN",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -2.511394500732422,
+      "cited_pages": [],
+      "expected_pages": [
+        9
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "76.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 130,
+        "rerank_ms": 7346,
+        "total_ms": 7477
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-127",
+      "area": "CN",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -5.221819877624512,
+      "cited_pages": [],
+      "expected_pages": [
+        12,
+        13
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "NADH.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 103,
+        "rerank_ms": 5759,
+        "total_ms": 5863
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-093",
+      "area": "CN",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -4.775116920471191,
+      "cited_pages": [],
+      "expected_pages": [
+        2
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "Produzir calor sem o consumo de combustíveis fósseis.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 66,
+        "rerank_ms": 5703,
+        "total_ms": 5769
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-125",
+      "area": "CN",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -3.0907981395721436,
+      "cited_pages": [],
+      "expected_pages": [
+        12
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "normais, trissômicos ou tetrassômicos.",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 154,
+        "rerank_ms": 5971,
+        "total_ms": 6125
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-173",
+      "area": "MT",
+      "dificuldade": "dificil",
+      "refused": true,
+      "reason": "abaixo_do_limiar",
+      "best_score": -3.6004645824432373,
+      "cited_pages": [],
+      "expected_pages": [
+        28,
+        29
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "B",
+      "gabarito_texto": "mL min kg ⋅",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 0,
+      "timings": {
+        "busca_ms": 176,
+        "rerank_ms": 4976,
+        "total_ms": 5152
+      },
+      "error": null
+    },
+    {
+      "id": "E2-CN-105",
+      "area": "CN",
+      "dificuldade": "facil",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": -1.627536416053772,
+      "cited_pages": [],
+      "expected_pages": [
+        4,
+        5
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "nutrição das raízes. 5 CN • 2º DIA • CADERNO 7 • AZUL",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2685,
+      "timings": {
+        "busca_ms": 171,
+        "rerank_ms": 6066,
+        "geracao_ms": 964,
+        "total_ms": 7202
+      },
+      "error": null
+    },
+    {
+      "id": "E2-MT-155",
+      "area": "MT",
+      "dificuldade": "media",
+      "refused": true,
+      "reason": "llm_sinalizou",
+      "best_score": 3.624347686767578,
+      "cited_pages": [],
+      "expected_pages": [
+        22
+      ],
+      "citation_ok": null,
+      "retrieved_ok": null,
+      "sentences_kept": 0,
+      "raw_sentences": 0,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "500",
+      "answer": "Não encontrei evidência suficiente nos seus materiais para responder a essa pergunta. Tente reformulá-la com outros termos ou envie um material que trate desse assunto.",
+      "tokens": 2073,
+      "timings": {
+        "busca_ms": 36,
+        "rerank_ms": 4364,
+        "geracao_ms": 918,
+        "total_ms": 5319
+      },
+      "error": null
+    }
+  ],
+  "summary": {
+    "set": "E2",
+    "url": "https://estudaia.estudaia-edge.workers.dev",
+    "rag_version": "1.1.0",
+    "n": 20,
+    "errors": 0,
+    "answered": 0,
+    "refused": 20,
+    "abstencao_pct": 100,
+    "referencias_vazadas": 0,
+    "tokens": 17492,
+    "latencia_p50_ms": 6844,
+    "latencia_p95_ms": 8230
+  }
+}
