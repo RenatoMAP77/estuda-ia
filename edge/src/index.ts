@@ -263,8 +263,13 @@ export default {
       }
       if (url.pathname.startsWith('/api/')) throw new HttpError(404, 'Rota não encontrada.')
       const res = await env.ASSETS.fetch(req)
+      const html = (res.headers.get('content-type') || '').includes('text/html')
+      // arquivo de versão antiga (hash) não deve cair no index.html da SPA
+      if (html && /^\/(assets|sample)\//.test(url.pathname)) return new Response('Não encontrado', { status: 404, headers: SEC_HEADERS })
       const out = new Response(res.body, res)
       for (const [k, v] of Object.entries(SEC_HEADERS)) out.headers.set(k, v)
+      if (html) out.headers.set('Cache-Control', 'no-cache')
+      else if (url.pathname.startsWith('/assets/')) out.headers.set('Cache-Control', 'public, max-age=31536000, immutable')
       return out
     } catch (e: any) {
       if (e instanceof HttpError) {

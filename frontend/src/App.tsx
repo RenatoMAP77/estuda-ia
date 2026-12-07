@@ -87,6 +87,7 @@ function Materials({ docs, refresh, onError }: { docs: Doc[]; refresh: () => voi
         {busy ? 'Enviando…' : 'Escolher arquivos'}
       </label>
       <button className="btn" onClick={sample} disabled={busy}>Usar material de exemplo (Enem 2023)</button>
+      <p className="hint">Quer testar o envio? <a href="/sample/Enem2023_Dia1_Caderno1_Azul_INEP.pdf" download>Baixe o PDF do exemplo</a> (INEP, 7 MB) e envie-o acima.</p>
       {report.length > 0 && (
         <ul className="report" role="status">
           {report.map((r, i) => (
