@@ -4,6 +4,7 @@
 //
 //   npx tsx scripts/eval.ts calibrate                       # τ: só reranqueador, sem modelo de linguagem
 //   npx tsx scripts/eval.ts run E1 <url> [limite]           # E1 / E2 / E3 contra a URL publicada
+//   npx tsx scripts/eval.ts quiz <url> [rodadas]            # diagnóstico do questionário (escores de cada alternativa)
 //
 // Variáveis: ESTUDAIA_ADMIN_TOKEN (opcional) aplica só o teto global de tokens, sem a cota por acesso.
 import 'fake-indexeddb/auto'
@@ -13,7 +14,8 @@ import { RAG } from '../src/engine/config'
 import { extractUnits, validateUpload } from '../src/engine/extract'
 import { chunkUnits } from '../src/engine/ingest'
 import { embedPassages } from '../src/engine/models'
-import { answer, invalidate, retrieve, setGenerateUrl } from '../src/engine/rag'
+import { pickQuizChunks, scoreOptions, validateQuestions } from '../src/engine/features'
+import { answer, generate, invalidate, retrieve, setGenerateUrl } from '../src/engine/rag'
 import * as store from '../src/engine/store'
 import type { ChunkRec, DocRec } from '../src/engine/store'
 
@@ -196,10 +198,41 @@ async function run(set: string, url: string, limit: number, offset = 0) {
   console.log(JSON.stringify(out.summary, null, 2), `\n→ eval/results/${name}`)
 }
 
+// ------------------------------------------------------------------ questionário (RF09/RF10): escores por alternativa
+// Calibração da margem de ambiguidade com o material de exemplo; não usa os conjuntos E1/E2/E3.
+async function quizDiag(url: string, rounds: number) {
+  await sessionWithSample()
+  const headers: Record<string, string> = process.env.ESTUDAIA_ADMIN_TOKEN ? { 'x-admin-token': process.env.ESTUDAIA_ADMIN_TOKEN } : {}
+  setGenerateUrl(new URL('/api/generate', url).href, headers)
+  const runs: any[] = []
+  for (let r = 0; r < rounds; r++) {
+    const { byTid, wired } = await pickQuizChunks()
+    const g = await generate({ task: 'quiz', n: 5, chunks: wired, corr_id: `quizdiag${r}` })
+    const qs = g.data?.questions || []
+    const items = []
+    for (const q of qs) {
+      const ok = Array.isArray(q?.options) && q.options.length === 5 && byTid.has(q.source)
+      const scores = ok ? await scoreOptions(String(q.stem), q.options.map(String), byTid.get(q.source)!.text) : null
+      const ci = q?.correct_index
+      const bestWrong = scores ? Math.max(...scores.filter((_, j) => j !== ci)) : null
+      items.push({ stem: q.stem, options: q.options, correct_index: ci, source: q.source, page: byTid.get(q.source)?.page ?? null,
+        scores: scores?.map(x => Math.round(x * 100) / 100), gap: scores ? Math.round((bestWrong! - scores[ci]) * 100) / 100 : null })
+    }
+    const byMargin = Object.fromEntries(await Promise.all([0, 0.5, 1, 1.5, 2, 3].map(async m =>
+      [m, (await validateQuestions(qs, byTid, 10, m)).items.length])))
+    runs.push({ round: r + 1, model: g.model, tokens: g.tokens, pages: wired.map(w => w.page), generated: qs.length, valid_by_margin: byMargin, items })
+    console.log(`rodada ${r + 1}: ${qs.length} geradas; válidas por margem`, byMargin)
+  }
+  const name = `quiz_diag_${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.json`
+  writeFileSync(join(OUT, name), JSON.stringify({ url, rag_version: RAG.version, runs }, null, 2))
+  console.log(`→ eval/results/${name}`)
+}
+
 const median = (xs: number[]) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.floor(s.length / 2)] : null }
 const p95 = (xs: number[]) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.min(s.length - 1, Math.ceil(s.length * 0.95) - 1)] : null }
 
 const [mode, set, url, lim] = process.argv.slice(2) // offset opcional: 5º argumento
 if (mode === 'calibrate') await calibrate()
 else if (mode === 'run') await run(set, url || 'https://estudaia.estudaia-edge.workers.dev', Number(lim) || 1000, Number(process.argv[6]) || 0)
-else console.log('uso: calibrate | run <E1|E2|E3> <url> [limite]')
+else if (mode === 'quiz') await quizDiag(set || 'https://estudaia.estudaia-edge.workers.dev', Number(url) || 1)
+else console.log('uso: calibrate | run <E1|E2|E3> <url> [limite] | quiz <url> [rodadas]')

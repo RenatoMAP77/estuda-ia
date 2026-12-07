@@ -1,0 +1,196 @@
+{
+  "url": "https://estudaia.estudaia-edge.workers.dev",
+  "rag_version": "1.1.0",
+  "runs": [
+    {
+      "round": 1,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3420,
+      "pages": [
+        2,
+        2,
+        11,
+        21
+      ],
+      "generated": 8,
+      "valid_by_margin": {
+        "0": 2,
+        "1": 5,
+        "2": 7,
+        "3": 7,
+        "0.5": 4,
+        "1.5": 6
+      },
+      "items": [
+        {
+          "stem": "De acordo com o cartaz apresentado no trecho T1, qual é a principal mensagem que ele transmite sobre o lixo nos Estados Unidos?",
+          "options": [
+            "AA os lixões precisam de ampliação.",
+            "BB o desperdício degrada o ambiente.",
+            "CC os mercados doam alimentos perecíveis.",
+            "DD a desnutrição compromete o raciocínio.",
+            "EE as residências carecem de refrigeradores."
+          ],
+          "correct_index": 1,
+          "source": "T1",
+          "page": 2,
+          "scores": [
+            -0.76,
+            -1.09,
+            -0.16,
+            -1.06,
+            0.49
+          ],
+          "gap": 1.58
+        },
+        {
+          "stem": "No poema de John Donne citado no trecho T1, a expressão “No man is an island” enfatiza principalmente:",
+          "options": [
+            "AA medo da morte.",
+            "BB ideia de conexão.",
+            "CC conceito de solidão.",
+            "DD risco de devastação.",
+            "EE necessidade de empatia."
+          ],
+          "correct_index": 1,
+          "source": "T1",
+          "page": 2,
+          "scores": [
+            6.87,
+            7.01,
+            6.74,
+            6.05,
+            6.28
+          ],
+          "gap": -0.14
+        },
+        {
+          "stem": "No poema de W. Ping (trecho T2), a imagem da viagem marítima é usada para evidenciar:",
+          "options": [
+            "AA risco de choques culturais.",
+            "BB impacto do ensino de história.",
+            "CC importância da luta ambiental.",
+            "DD existência de experiências plurais.",
+            "EE necessidade de capacitação profissional."
+          ],
+          "correct_index": 3,
+          "source": "T2",
+          "page": 2,
+          "scores": [
+            3.81,
+            2.72,
+            2.94,
+            4.04,
+            2.75
+          ],
+          "gap": -0.23
+        },
+        {
+          "stem": "Segundo o texto de Brum (trecho T3), qual estratégia o autor utiliza para convencer o leitor de que grande parte da população não compreende a linguagem dos detentores de poder?",
+          "options": [
+            "AA revelar a origem religiosa da linguagem.",
+            "BB questionar o temor sobre o futuro da linguagem.",
+            "CC descrever a relação entre sociedade e linguagem.",
+            "DD apresentar as consequências do esfacelamento da linguagem.",
+            "EE criticar o obstáculo promovido pelos usos especializados da linguagem."
+          ],
+          "correct_index": 4,
+          "source": "T3",
+          "page": 11,
+          "scores": [
+            3.88,
+            3.53,
+            2.87,
+            2.81,
+            2.79
+          ],
+          "gap": 1.09
+        },
+        {
+          "stem": "A iniciativa da plataforma digital Ancestralidades, descrita no trecho T4, tem como objetivo principal:",
+          "options": [
+            "AA recuperação do tradicionalismo.",
+            "BB estímulo ao antropocentrismo.",
+            "CC reforço do etnocentrismo.",
+            "DD resgate do teocentrismo.",
+            "EE crítica ao eurocentrismo."
+          ],
+          "correct_index": 4,
+          "source": "T4",
+          "page": 21,
+          "scores": [
+            5.06,
+            5.12,
+            4.5,
+            4.45,
+            4.99
+          ],
+          "gap": 0.13
+        },
+        {
+          "stem": "Na Declaração Balfour (trecho T4), o governo britânico se comprometeu a:",
+          "options": [
+            "AA promover o bem‑estar social.",
+            "BB negociar o apoio muçulmano.",
+            "CC mediar os conflitos territoriais.",
+            "DD estimular a cooperação regional.",
+            "EE combater os governos autocráticos."
+          ],
+          "correct_index": 2,
+          "source": "T4",
+          "page": 21,
+          "scores": [
+            2.49,
+            2.04,
+            1.54,
+            2.26,
+            0.81
+          ],
+          "gap": 0.95
+        },
+        {
+          "stem": "Considerando o conteúdo do trecho T1, qual das alternativas abaixo representa corretamente uma consequência ambiental do desperdício de alimentos nos EUA?",
+          "options": [
+            "Aumento da produção de energia renovável.",
+            "Redução da emissão de gases de efeito estufa.",
+            "Diminuição da quantidade de resíduos nos aterros.",
+            "Elevação da quantidade de lixo nos aterros sanitários.",
+            "Melhoria na qualidade da água dos rios."
+          ],
+          "correct_index": 3,
+          "source": "T1",
+          "page": 2,
+          "scores": [
+            -3.9,
+            -3.36,
+            -2.14,
+            -2.81,
+            -3.04
+          ],
+          "gap": 0.67
+        },
+        {
+          "stem": "No poema de W. Ping (trecho T2), a expressão “we carry our mother tongues” indica que os refugiados:",
+          "options": [
+            "Abandonam completamente sua língua natal ao chegar ao novo país.",
+            "Mantêm viva a língua materna como parte essencial de sua identidade.",
+            "Aprendem apenas a língua oficial do país de destino.",
+            "Perdem a capacidade de se comunicar em qualquer idioma.",
+            "Preferem usar apenas gestos para se expressar."
+          ],
+          "correct_index": 1,
+          "source": "T2",
+          "page": 2,
+          "scores": [
+            2.66,
+            2.48,
+            1.43,
+            2.04,
+            2.41
+          ],
+          "gap": 0.18
+        }
+      ]
+    }
+  ]
+}
