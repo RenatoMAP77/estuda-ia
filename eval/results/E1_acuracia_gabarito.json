@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "n": 30,
+    "acerto": 16,
+    "erro_de_alternativa": 11,
+    "indeterminada": 0,
+    "recusa": 3,
+    "erro": 0,
+    "acuracia_sobre_total_pct": 53.3,
+    "acuracia_entre_respondidas_pct": 59.3,
+    "arquivos": [
+      "E1_2026-12-07-14-03_1-30.json"
+    ]
+  },
+  "rows": [
+    {
+      "id": "E1-CH-068",
+      "gabarito": "C",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-062",
+      "gabarito": "C",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-090",
+      "gabarito": "B",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-041",
+      "gabarito": "B",
+      "escolhida": null,
+      "status": "recusa",
+      "criterio": "sem_apoio_apos_verificacao",
+      "citation_ok": false
+    },
+    {
+      "id": "E1-LC-006",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-031",
+      "gabarito": "C",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-069",
+      "gabarito": "D",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-055",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-085",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-015",
+      "gabarito": "B",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-013",
+      "gabarito": "C",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-077",
+      "gabarito": "E",
+      "escolhida": "E",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-059",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-053",
+      "gabarito": "B",
+      "escolhida": "B",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-007",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-038",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-072",
+      "gabarito": "B",
+      "escolhida": null,
+      "status": "recusa",
+      "criterio": "abaixo_do_limiar",
+      "citation_ok": false
+    },
+    {
+      "id": "E1-LC-029",
+      "gabarito": "E",
+      "escolhida": "B",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-067",
+      "gabarito": "B",
+      "escolhida": "B",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-008",
+      "gabarito": "C",
+      "escolhida": "C",
+      "status": "acerto",
+      "criterio": "cobertura 0.80",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-081",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-064",
+      "gabarito": "D",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-063",
+      "gabarito": "B",
+      "escolhida": null,
+      "status": "recusa",
+      "criterio": "sem_apoio_apos_verificacao",
+      "citation_ok": false
+    },
+    {
+      "id": "E1-LC-020",
+      "gabarito": "E",
+      "escolhida": "D",
+      "status": "erro_de_alternativa",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-089",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-073",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-071",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-027",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-016",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-018",
+      "gabarito": "B",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    }
+  ]
+}
