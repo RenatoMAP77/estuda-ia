@@ -93,7 +93,7 @@ resposta com fontes clicáveis (12). Detalhes em [`docs/arquitetura.md`](docs/ar
 ```
 frontend/   interface React + motor RAG no navegador (src/engine) + scripts de avaliação (scripts/)
 edge/       Cloudflare Worker: geração via Groq, cotas, filtro de saída, métricas
-backend/    edição servidor (FastAPI, RQ, pgvector) com 38 testes unitários e de integração
+backend/    edição servidor (FastAPI, RQ, pgvector) com 39 testes unitários e de integração
 config/     parâmetros versionados do pipeline da edição servidor (rag.yaml)
 eval/       preparação dos conjuntos do Enem 2023, conjuntos congelados e resultados das execuções
 docs/       arquitetura, avaliação, privacidade e implantação
