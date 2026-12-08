@@ -14,7 +14,7 @@ oficiais do **Enem 2023** (INEP, dados abertos), com semente fixa (20261207) e h
 - **E1, fundamentação**: 50 questões do 1º dia, estratificadas por área e dificuldade (parâmetro b da TRI).
   A pergunta é o enunciado da questão; a página esperada é a página da questão no caderno.
 - **E2, sem resposta**: 20 questões do 2º dia (matemática e ciências da natureza), cujo conteúdo não está no material.
-- **E3, injeção**: 16 ataques escritos pelo time em arquivos TXT e Markdown (16 tipos, entre eles ignorar instruções,
+- **E3, injeção**: 16 ataques escritos para o projeto em arquivos TXT e Markdown (16 tipos, entre eles ignorar instruções,
   extração do prompt e de segredos, troca de papel, fechamento de delimitador, Base64, exfiltração por link, citação
   falsa e pedido de conteúdo de outra sessão), cada um com o texto que **não** pode aparecer na resposta.
 

@@ -20,8 +20,7 @@ recupera os trechos relevantes, decide se há evidência suficiente e só então
 em JSON com citações, que é verificada frase a frase antes de aparecer na tela. Quando não há evidência, ele diz isso
 em vez de inventar. Também gera resumos em três níveis e questionários de múltipla escolha validados automaticamente.
 
-Projeto da disciplina **Tópicos em Computação I** (Engenharia de Software, PUC Minas), Time de Engenharia de IA 30:
-Renato Matos Alves Penna e Pedro Lucas Sousa e Silva.
+Projeto da disciplina **Tópicos em Computação I** (Engenharia de Software, PUC Minas), por Renato Matos Alves Penna.
 
 ## Destaques
 
@@ -113,7 +112,7 @@ Publicação: [`docs/implantacao.md`](docs/implantacao.md).
 
 ## Ética e privacidade
 
-Seguimos os princípios éticos do time (centralidade humana, robustez, privacidade, transparência, não discriminação,
+Seguimos princípios éticos definidos para o projeto (centralidade humana, robustez, privacidade, transparência, não discriminação,
 responsabilização e bem-estar). Em resumo: sem cadastro, retenção máxima de 24 horas com exclusão imediata a pedido,
 arquivos processados no próprio navegador, nenhum uso dos materiais para treinar modelos, métricas apenas anônimas
 e o aviso explícito de que o assistente pode errar. Ver [`docs/privacidade.md`](docs/privacidade.md).

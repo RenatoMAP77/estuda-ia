@@ -1,6 +1,6 @@
 # Privacidade, segurança e ética
 
-Alinhado aos princípios éticos do Time de Engenharia de IA 30 e aos requisitos RNF04, RNF05, RNF07 e RNF12.
+Alinhado aos princípios éticos do projeto e aos requisitos RNF04, RNF05, RNF07 e RNF12.
 
 | Tema | Como o EstudaIA trata |
 |---|---|

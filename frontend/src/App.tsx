@@ -452,7 +452,7 @@ export default function App() {
           </div>
         )}
       </main>
-      <footer className="foot">EstudaIA v{EDITION === 'edge' ? '1.1 (edição web)' : '1.0'} · <a href="https://github.com/RenatoMAP77/estuda-ia">código-fonte</a> · Time de Engenharia de IA 30 · PUC Minas · Tópicos em Computação I</footer>
+      <footer className="foot">EstudaIA v{EDITION === 'edge' ? '1.1 (edição web)' : '1.0'} · <a href="https://github.com/RenatoMAP77/estuda-ia">código-fonte</a> · PUC Minas · Tópicos em Computação I</footer>
       <SourceDialog chunkId={source} onClose={() => setSource(null)} />
     </>
   )

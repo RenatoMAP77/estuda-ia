@@ -279,7 +279,7 @@ def submit_quiz(quiz_id: uuid.UUID, body: QuizAnswers, s: Session):
 def _admin(request: Request):
     tok = request.headers.get("x-admin-token") or request.query_params.get("token")
     if not settings.admin_token or tok != settings.admin_token:
-        raise HTTPException(403, "Acesso restrito ao time.")
+        raise HTTPException(403, "Acesso restrito à administração.")
 
 
 @app.get("/api/admin/metrics.csv", dependencies=[Depends(_admin)])

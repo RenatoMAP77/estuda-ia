@@ -63,7 +63,7 @@ async function checkQuota(env: Env, ipKey: string, task: string, trusted = false
   if (await usage(env, 'tokens') >= cap)
     throw new HttpError(429, 'O EstudaIA atingiu o teto diário de uso do modelo de linguagem (controle de custo). As consultas ' +
       'voltam a funcionar à 0h UTC (21h de Brasília). Seus materiais continuam salvos neste navegador até expirarem.', 'limite')
-  if (trusted) return null // avaliação oficial do time (token de administração): só o teto global se aplica
+  if (trusted) return null // avaliação oficial (token de administração): só o teto global se aplica
   const isGen = task === 'quiz' || task === 'summary'
   const lim = Number(isGen ? env.IP_GENERATIONS_PER_DAY || 15 : env.IP_QUESTIONS_PER_DAY || 60)
   const k = `${isGen ? 'g' : 'q'}:${ipKey}`
@@ -252,13 +252,13 @@ export default {
       }
       if (url.pathname === '/api/admin/metrics.csv') {
         const tok = req.headers.get('x-admin-token') || url.searchParams.get('token')
-        if (!env.ADMIN_TOKEN || tok !== env.ADMIN_TOKEN) throw new HttpError(403, 'Acesso restrito ao time.')
+        if (!env.ADMIN_TOKEN || tok !== env.ADMIN_TOKEN) throw new HttpError(403, 'Acesso restrito à administração.')
         return new Response(await metricsCsv(env, Number(url.searchParams.get('days') || 30)), {
           headers: { 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename=estudaia_metricas.csv', ...SEC_HEADERS } })
       }
       if (url.pathname === '/api/admin/status') {
         const tok = req.headers.get('x-admin-token') || url.searchParams.get('token')
-        if (!env.ADMIN_TOKEN || tok !== env.ADMIN_TOKEN) throw new HttpError(403, 'Acesso restrito ao time.')
+        if (!env.ADMIN_TOKEN || tok !== env.ADMIN_TOKEN) throw new HttpError(403, 'Acesso restrito à administração.')
         return json({ tokens_hoje: await usage(env, 'tokens'), teto: Number(env.DAILY_TOKEN_CAP || 170000) })
       }
       if (url.pathname.startsWith('/api/')) throw new HttpError(404, 'Rota não encontrada.')
