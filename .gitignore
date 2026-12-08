@@ -17,3 +17,6 @@ eval/results/raw_*
 .dev.vars
 .dev.vars.*
 .wrangler/
+
+# Saída incremental do TypeScript
+*.tsbuildinfo
