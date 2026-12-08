@@ -1,0 +1,386 @@
+{
+  "url": "https://estudaia.estudaia-edge.workers.dev",
+  "rag_version": "1.1.0",
+  "runs": [
+    {
+      "round": 1,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3301,
+      "pages": [
+        3,
+        16,
+        19,
+        29
+      ],
+      "generated": 8,
+      "valid_by_margin": {
+        "0": 2,
+        "1": 7,
+        "2": 8,
+        "3": 8,
+        "0.5": 5,
+        "1.5": 7
+      },
+      "items": [
+        {
+          "stem": "No poema de Tato Laviera, o eu lírico destaca uma convergência linguístico‑cultural. Qual alternativa corresponde ao aspecto enfatizado no texto?",
+          "options": [
+            "A mistura de idiomas e culturas que caracteriza o Spanglish",
+            "A crítica ao imperialismo linguístico europeu",
+            "A valorização exclusiva da língua inglesa nos Estados Unidos",
+            "A denúncia de censura musical nas rádios latino‑americanas",
+            "A referência a tradições literárias do século XIX"
+          ],
+          "correct_index": 0,
+          "source": "T1",
+          "page": 3,
+          "scores": [
+            8.6,
+            6.3,
+            5.78,
+            7.74,
+            7.41
+          ],
+          "gap": -0.85
+        },
+        {
+          "stem": "O cartum que mostra a frase “Oh, you’ll love working here…” tem como objetivo principal:",
+          "options": [
+            "Criticar um padrão de vestimenta no ambiente corporativo",
+            "Destacar a falta de diversidade no local de trabalho",
+            "Indicar um modo de interação entre colegas",
+            "Elogiar um modelo de organização que promove igualdade",
+            "Salientar o espírito de cooperação entre os funcionários"
+          ],
+          "correct_index": 3,
+          "source": "T1",
+          "page": 3,
+          "scores": [
+            7.95,
+            7.9,
+            6.73,
+            6.21,
+            5.35
+          ],
+          "gap": 1.73
+        },
+        {
+          "stem": "Segundo o texto sobre esporte eletrônico, qual fator contribui para a condição favorável à expansão dessa modalidade no Brasil?",
+          "options": [
+            "A condição favorável à expansão da modalidade",
+            "A promoção da prática por jogadores profissionais",
+            "O impulsionamento de um processo de marketing",
+            "O favorecimento dos fabricantes de jogos",
+            "A modificação da audiência televisiva"
+          ],
+          "correct_index": 0,
+          "source": "T2",
+          "page": 16,
+          "scores": [
+            6.78,
+            6.97,
+            5.64,
+            5.71,
+            4.85
+          ],
+          "gap": 0.18
+        },
+        {
+          "stem": "Com base nos dados apresentados sobre o esporte eletrônico, qual foi o crescimento percentual da audiência no Brasil em 2020 em relação ao ano anterior?",
+          "options": [
+            "10,7%",
+            "20,0%",
+            "30,5%",
+            "44,7%",
+            "55,4%"
+          ],
+          "correct_index": 1,
+          "source": "T2",
+          "page": 16,
+          "scores": [
+            9.12,
+            8.86,
+            8.95,
+            9.7,
+            9.58
+          ],
+          "gap": 0.84
+        },
+        {
+          "stem": "Nos textos sobre trabalho de cuidado, qual afirmação está correta quanto à carga horária semanal média dedicada por mulheres a tarefas domésticas e de cuidado no Brasil em 2019?",
+          "options": [
+            "As mulheres dedicam, em média, 11,0 horas semanais",
+            "Os homens dedicam, em média, 21,4 horas semanais",
+            "As mulheres dedicam, em média, 21,4 horas semanais",
+            "Homens e mulheres dedicam a mesma carga horária média",
+            "A carga horária média das mulheres não foi informada"
+          ],
+          "correct_index": 2,
+          "source": "T3",
+          "page": 19,
+          "scores": [
+            0.23,
+            0.22,
+            0.12,
+            0.21,
+            -0.07
+          ],
+          "gap": 0.11
+        },
+        {
+          "stem": "De acordo com o Texto III, qual é a principal razão da permanência das mulheres nas atividades de cuidado no Brasil?",
+          "options": [
+            "A exclusividade das famílias na delegação dessas tarefas",
+            "A falta de oportunidades de emprego formal para mulheres",
+            "A inexistência de políticas públicas de apoio ao cuidado",
+            "A preferência cultural por trabalhos remunerados",
+            "A maior escolaridade das mulheres em comparação aos homens"
+          ],
+          "correct_index": 0,
+          "source": "T3",
+          "page": 19,
+          "scores": [
+            -0.95,
+            -0.72,
+            -1.58,
+            -0.05,
+            -1.89
+          ],
+          "gap": 0.89
+        },
+        {
+          "stem": "No contexto da racionalização do trabalho doméstico descrito, qual foi a principal consequência para as mulheres na década de 1930?",
+          "options": [
+            "Controle do orçamento familiar",
+            "Libertação das tradições religiosas",
+            "Exercício da representatividade política",
+            "Ampliação dos momentos de socialização",
+            "Afastamento das atividades especializadas"
+          ],
+          "correct_index": 0,
+          "source": "T4",
+          "page": 29,
+          "scores": [
+            5.44,
+            5.11,
+            5.19,
+            5.92,
+            5.27
+          ],
+          "gap": 0.48
+        },
+        {
+          "stem": "Segundo o texto sobre ocupação desordenada, qual fator impede a recuperação do recurso natural mencionado?",
+          "options": [
+            "Elevação da biomassa",
+            "Redução da salinização",
+            "Diminuição da fertilidade",
+            "Ampliação da microfauna",
+            "Decomposição do substrato"
+          ],
+          "correct_index": 2,
+          "source": "T4",
+          "page": 29,
+          "scores": [
+            6.82,
+            6.85,
+            7.33,
+            7.26,
+            7.02
+          ],
+          "gap": -0.07
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3215,
+      "pages": [
+        9,
+        16,
+        17,
+        28
+      ],
+      "generated": 8,
+      "valid_by_margin": {
+        "0": 3,
+        "1": 5,
+        "2": 7,
+        "3": 7,
+        "0.5": 3,
+        "1.5": 7
+      },
+      "items": [
+        {
+          "stem": "De acordo com o trecho de \"Noites do sertão\" (Rosa, 2021), por que os moradores do povoado apreciam a recontação da novela de rádio por Soropita?",
+          "options": [
+            "Pela qualidade do som do rádio",
+            "Pela estabilidade do enredo contado",
+            "Pelo ineditismo do capítulo da novela",
+            "Pelo jeito singular de falar aos ouvintes",
+            "Pela dificuldade de compreensão da história"
+          ],
+          "correct_index": 3,
+          "source": "T1",
+          "page": 9,
+          "scores": [
+            3.87,
+            3.69,
+            4.14,
+            4.02,
+            4.64
+          ],
+          "gap": 0.62
+        },
+        {
+          "stem": "No texto sobre o Marabaixo, qual é a principal função dessa manifestação cultural segundo o autor?",
+          "options": [
+            "Ressignificar episódios dramáticos em novas práticas culturais",
+            "Adaptar coreografias como imitação dos movimentos do mar",
+            "Lembrar dos mortos no passado escravista como forma de lamento",
+            "Perpetuar uma narrativa de apagamento dos fatos históricos traumáticos",
+            "Ritualizar a passagem de atos fúnebres nas produções coletivas com espírito festivo"
+          ],
+          "correct_index": 0,
+          "source": "T2",
+          "page": 16,
+          "scores": [
+            9.31,
+            8.92,
+            8.26,
+            7.53,
+            7.03
+          ],
+          "gap": -0.39
+        },
+        {
+          "stem": "Segundo o texto sobre o esporte eletrônico, qual aspecto do contexto favorece a expansão dessa modalidade?",
+          "options": [
+            "Condição favorável à expansão da modalidade",
+            "Promoção da prática por jogadores profissionais",
+            "Impulsionamento de um processo de marketing",
+            "Favorecimento de fabricantes dos jogos",
+            "Modificação da audiência televisiva"
+          ],
+          "correct_index": 0,
+          "source": "T2",
+          "page": 16,
+          "scores": [
+            5.95,
+            7.19,
+            6.51,
+            6.5,
+            6.36
+          ],
+          "gap": 1.24
+        },
+        {
+          "stem": "Na notícia sobre a mudança da definição de \"casamento\" no dicionário Michaelis, qual fator foi apontado como impulsionador da alteração?",
+          "options": [
+            "Inclusão de informações no verbete",
+            "Relevância social da instituição casamento",
+            "Utilização pública da petição pelos cidadãos",
+            "Rapidez na disseminação digital do verbete",
+            "Divulgação de plataformas para a criação de petição"
+          ],
+          "correct_index": 2,
+          "source": "T3",
+          "page": 17,
+          "scores": [
+            8.01,
+            7.88,
+            7.3,
+            7.51,
+            6.66
+          ],
+          "gap": 0.71
+        },
+        {
+          "stem": "De acordo com o trecho sobre agricultura urbana no Rio de Janeiro, qual vantagem é destacada para a prática agrícola no espaço urbano?",
+          "options": [
+            "Ocupação de lugares ociosos",
+            "Densificação da área central",
+            "Valorização do mercado externo",
+            "Priorização de insumos químicos",
+            "Mecanização de técnicas de cultivo"
+          ],
+          "correct_index": 0,
+          "source": "T4",
+          "page": 28,
+          "scores": [
+            8.02,
+            7.94,
+            7.92,
+            7.21,
+            6.48
+          ],
+          "gap": -0.08
+        },
+        {
+          "stem": "No mesmo trecho sobre agricultura urbana, qual das alternativas abaixo NÃO corresponde a uma vantagem citada no texto?",
+          "options": [
+            "Ocupação de lugares ociosos",
+            "Densificação da área central",
+            "Redução do percurso da cadeia produtiva",
+            "Aproximação entre produtores e consumidores",
+            "Novas relações com o que se come"
+          ],
+          "correct_index": 1,
+          "source": "T4",
+          "page": 28,
+          "scores": [
+            1.14,
+            0.41,
+            0.45,
+            -0.78,
+            1.62
+          ],
+          "gap": 1.21
+        },
+        {
+          "stem": "Considerando o trecho sobre o Marabaixo, qual alternativa descreve incorretamente a origem do nome da manifestação?",
+          "options": [
+            "Remete às mortes de escravizados em navios negreiros jogados na água",
+            "É inspirado em hinos de lamento cantados \"mar abaixo, mar acima\"",
+            "Faz referência a um ritual de passagem de atos fúnebres",
+            "Foi adotado posteriormente como parte de danças e cantorias negras",
+            "Recebeu o título de Patrimônio Cultural do Brasil em 2018"
+          ],
+          "correct_index": 2,
+          "source": "T2",
+          "page": 16,
+          "scores": [
+            1.39,
+            0.97,
+            -0.35,
+            0.48,
+            3.68
+          ],
+          "gap": 4.03
+        },
+        {
+          "stem": "No relato sobre a mudança da definição de \"casamento\" no dicionário Michaelis, qual das seguintes afirmações está correta segundo o texto?",
+          "options": [
+            "A mudança ocorreu em dois dias graças à eficiência da mobilização digital.",
+            "A definição anterior incluía a palavra \"pessoas\".",
+            "A petição foi criada por um órgão governamental.",
+            "A plataforma usada não serve para causas sociais.",
+            "A alteração foi motivada por pressão de editoras tradicionais."
+          ],
+          "correct_index": 0,
+          "source": "T3",
+          "page": 17,
+          "scores": [
+            6.56,
+            5.89,
+            5.65,
+            6,
+            5.49
+          ],
+          "gap": -0.56
+        }
+      ]
+    }
+  ]
+}
