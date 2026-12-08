@@ -5,7 +5,8 @@
   <rect width="900" height="470" fill="#ffffff"/>
   <!-- navegador -->
   <rect x="10" y="10" width="560" height="450" rx="10" fill="#f3f7ff" stroke="#2f6fd6" stroke-width="1.5"/>
-  <text x="24" y="32" font-weight="700" font-size="14" fill="#16325c">Navegador do estudante (os arquivos não saem daqui)</text>
+  <g stroke="#2f6fd6" stroke-width="1.4" fill="#fff"><rect x="24" y="18" width="22" height="17" rx="2.5"/><line x1="24" y1="23.5" x2="46" y2="23.5"/></g><circle cx="27.5" cy="20.8" r="1" fill="#2f6fd6"/><circle cx="30.8" cy="20.8" r="1" fill="#2f6fd6"/>
+  <text x="54" y="32" font-weight="700" font-size="14" fill="#16325c">Navegador do estudante (os arquivos não saem daqui)</text>
   <rect x="30" y="48" width="150" height="40" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="105" y="73" text-anchor="middle">Interface React</text>
   <rect x="220" y="48" width="330" height="40" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="385" y="67" text-anchor="middle" font-weight="600">Web Worker: motor RAG</text><text x="385" y="82" text-anchor="middle" font-size="10.5" fill="#4a5670">Transformers.js + ONNX Runtime Web (WebAssembly)</text>
   <line x1="180" y1="68" x2="218" y2="68" stroke="#3b4a66" marker-end="url(#a)"/>
@@ -15,7 +16,7 @@
     <rect x="30" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="90" y="145" text-anchor="middle">Validação +</text><text x="90" y="160" text-anchor="middle">extração (pdf.js)</text>
     <rect x="165" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="225" y="145" text-anchor="middle">Segmentação</text><text x="225" y="160" text-anchor="middle">~500 tokens, 15%</text>
     <rect x="300" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="360" y="145" text-anchor="middle">Embeddings</text><text x="360" y="160" text-anchor="middle">multilingual-e5</text>
-    <rect x="435" y="126" width="115" height="46" rx="6" fill="#e8f5ec" stroke="#5aa772"/><text x="492" y="145" text-anchor="middle">IndexedDB</text><text x="492" y="160" text-anchor="middle">TTL 24 h</text>
+    <path d="M435,131 v36 a57.5,7 0 0 0 115,0 v-36" fill="#e8f5ec" stroke="#5aa772"/><ellipse cx="492.5" cy="131" rx="57.5" ry="7" fill="#d3ecdb" stroke="#5aa772"/><text x="492" y="152" text-anchor="middle" font-weight="600">IndexedDB</text><text x="492" y="166" text-anchor="middle">TTL 24 h</text>
   </g>
   <line x1="150" y1="149" x2="163" y2="149" stroke="#3b4a66" marker-end="url(#a)"/>
   <line x1="285" y1="149" x2="298" y2="149" stroke="#3b4a66" marker-end="url(#a)"/>
@@ -39,7 +40,8 @@
   <line x1="157" y1="390" x2="100" y2="352" stroke="#3b4a66" marker-end="url(#a)"/>
   <!-- borda -->
   <rect x="610" y="10" width="280" height="300" rx="10" fill="#fff8ef" stroke="#d99a1e" stroke-width="1.5"/>
-  <text x="624" y="32" font-weight="700" font-size="14" fill="#7a4b00">Cloudflare Worker (gratuito)</text>
+  <path d="M630,34 h22 a6,6 0 0 0 0,-12 a8,8 0 0 0 -15,-2 a6,6 0 0 0 -7,14 z" fill="#f6a23a" stroke="#c77a12" stroke-width="1"/>
+  <text x="662" y="32" font-weight="700" font-size="14" fill="#7a4b00">Cloudflare Worker (gratuito)</text>
   <g font-size="11">
     <rect x="630" y="46" width="240" height="96" rx="6" fill="#fff" stroke="#e0b25c"/>
     <text x="642" y="66" font-weight="600">POST /api/generate</text>
@@ -50,12 +52,13 @@
     <rect x="630" y="156" width="240" height="52" rx="6" fill="#fff" stroke="#e0b25c"/>
     <text x="642" y="176" font-weight="600">POST /api/events · métricas CSV</text>
     <text x="642" y="194">eventos anônimos, sem texto</text>
-    <rect x="630" y="222" width="240" height="40" rx="6" fill="#e8f5ec" stroke="#5aa772"/><text x="750" y="246" text-anchor="middle">Durable Object (SQLite)</text>
+    <path d="M630,228 v30 a120,6 0 0 0 240,0 v-30" fill="#e8f5ec" stroke="#5aa772"/><ellipse cx="750" cy="228" rx="120" ry="6" fill="#d3ecdb" stroke="#5aa772"/><text x="750" y="252" text-anchor="middle" font-weight="600">Durable Object (SQLite)</text>
     <text x="630" y="290" font-size="10.5" fill="#5b6780">também serve a interface com HTTPS, COOP/COEP</text>
   </g>
   <line x1="750" y1="208" x2="750" y2="220" stroke="#3b4a66" marker-end="url(#a)"/>
   <!-- groq -->
   <rect x="630" y="360" width="240" height="70" rx="10" fill="#f1ecfb" stroke="#7b5cc4" stroke-width="1.5"/>
+  <g stroke="#7b5cc4" stroke-width="1.3"><rect x="648" y="373" width="16" height="16" rx="2" fill="#fff"/><path d="M652,370v3M656,370v3M660,370v3M652,389v3M656,389v3M660,389v3M645,377h3M645,381h3M645,385h3M664,377h3M664,381h3M664,385h3" fill="none"/></g><text x="656" y="384.5" text-anchor="middle" font-size="7" font-weight="700" fill="#4b2d99">AI</text>
   <text x="750" y="386" text-anchor="middle" font-weight="700" fill="#4b2d99">Groq (gratuito)</text>
   <text x="750" y="404" text-anchor="middle" font-size="11">gpt-oss-120b (resposta, resumo, quiz)</text>
   <text x="750" y="420" text-anchor="middle" font-size="11">gpt-oss-20b (reescrita e reserva)</text>
