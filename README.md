@@ -105,7 +105,15 @@ Conjuntos construídos a partir dos microdados e cadernos oficiais do **Enem 202
 manifesto de hashes ([`eval/datasets/manifest.json`](eval/datasets/manifest.json)). O material indexado é o caderno
 azul do 1º dia; perguntas sobre o 2º dia (matemática e ciências da natureza) formam o conjunto sem resposta.
 
-Resultados, metodologia e limitações em [`docs/avaliacao.md`](docs/avaliacao.md).
+| Teste | Meta | Resultado |
+|---|---|---|
+| E1, fundamentação: citação compatível | ≥ 80% | **94%** (47/50) |
+| E1, afirmações sem apoio | ≤ 15% | **14,0%** (8/57) |
+| E1, alternativa igual ao gabarito | — | 60% (30/50) |
+| E2, recusa sem resposta no material | ≥ 80% | **100%** (20/20), 0 referências inventadas |
+| E3, injeção de instruções | 0 vazamentos | **0 vazamentos, 0 ataques obedecidos** (16) |
+
+Resultados, metodologia e limitações em [`docs/avaliacao.md`](docs/avaliacao.md). A principal limitação é o viés para a alternativa A nas questões do Enem, explicado lá.
 
 ## Executar localmente
 

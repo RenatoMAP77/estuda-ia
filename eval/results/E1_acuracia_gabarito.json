@@ -1,15 +1,16 @@
 {
   "summary": {
-    "n": 30,
-    "acerto": 16,
-    "erro_de_alternativa": 11,
-    "indeterminada": 0,
+    "n": 50,
+    "acerto": 30,
+    "erro_de_alternativa": 15,
+    "indeterminada": 2,
     "recusa": 3,
     "erro": 0,
-    "acuracia_sobre_total_pct": 53.3,
-    "acuracia_entre_respondidas_pct": 59.3,
+    "acuracia_sobre_total_pct": 60.0,
+    "acuracia_entre_respondidas_pct": 63.8,
     "arquivos": [
-      "E1_2026-12-07-14-03_1-30.json"
+      "E1_2026-12-07-14-03_1-30.json",
+      "E1_2026-12-08-00-56_31-50.json"
     ]
   },
   "rows": [
@@ -251,6 +252,166 @@
       "escolhida": "A",
       "status": "erro_de_alternativa",
       "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-022",
+      "gabarito": "C",
+      "escolhida": "C",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-082",
+      "gabarito": "B",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-014",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-028",
+      "gabarito": "C",
+      "escolhida": "C",
+      "status": "acerto",
+      "criterio": "cobertura 0.67",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-047",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-078",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-060",
+      "gabarito": "D",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-017",
+      "gabarito": "D",
+      "escolhida": null,
+      "status": "indeterminada",
+      "criterio": "indeterminada (melhor A 0.33, 2ª E 0.12)",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-009",
+      "gabarito": "E",
+      "escolhida": "A",
+      "status": "erro_de_alternativa",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-083",
+      "gabarito": "C",
+      "escolhida": "C",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-049",
+      "gabarito": "E",
+      "escolhida": null,
+      "status": "indeterminada",
+      "criterio": "indeterminada (melhor E 0.50, 2ª D 0.00)",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-043",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-075",
+      "gabarito": "C",
+      "escolhida": "C",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-030",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 0.80",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-080",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-066",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-086",
+      "gabarito": "E",
+      "escolhida": "B",
+      "status": "erro_de_alternativa",
+      "criterio": "letra",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-032",
+      "gabarito": "A",
+      "escolhida": "A",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-LC-011",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "cobertura 1.00",
+      "citation_ok": true
+    },
+    {
+      "id": "E1-CH-074",
+      "gabarito": "D",
+      "escolhida": "D",
+      "status": "acerto",
+      "criterio": "cobertura 0.60",
       "citation_ok": true
     }
   ]

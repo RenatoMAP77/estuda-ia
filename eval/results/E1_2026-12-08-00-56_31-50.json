@@ -1,0 +1,726 @@
+{
+  "rows": [
+    {
+      "id": "E1-LC-022",
+      "area": "LC",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": 2.3148560523986816,
+      "cited_pages": [
+        12
+      ],
+      "expected_pages": [
+        12
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "preserva a ancestralidade africana por meio da tradição oral.",
+      "answer": "A leitura do texto indica que a “cantiga de voltar” preserva a ancestralidade africana por meio da tradição oral. [1]",
+      "tokens": 2863,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 1465,
+        "rerank_ms": 6636,
+        "geracao_ms": 6372,
+        "total_ms": 14518
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-082",
+      "area": "CH",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": -0.48315101861953735,
+      "cited_pages": [
+        29
+      ],
+      "expected_pages": [
+        29
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "B",
+      "gabarito_texto": "circularidade cultural entre a sociedade de partida e a de acolhimento.",
+      "answer": "Conforme o texto, as correspondências trocadas entre imigrantes no Brasil e seus países de procedência constituíam um dispositivo tecnológico que possibilitava a disputa ideológica entre a comunidade de estrangeiros e a de nativos. [1]",
+      "tokens": 2884,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 52,
+        "rerank_ms": 5784,
+        "geracao_ms": 3302,
+        "total_ms": 9158
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-014",
+      "area": "LC",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": 0.5155289769172668,
+      "cited_pages": [
+        9
+      ],
+      "expected_pages": [
+        9
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "jeito singular de falar aos ouvintes.",
+      "answer": "A alternativa correta é DD – jeito singular de falar aos ouvintes, pois o texto destaca que os moradores apreciam a forma como Soropita reconta a novela, trazendo luz e prazer ao público. [1]",
+      "tokens": 2967,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 80,
+        "rerank_ms": 8610,
+        "geracao_ms": 1267,
+        "total_ms": 9975
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-028",
+      "area": "LC",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": 5.611761569976807,
+      "cited_pages": [
+        13
+      ],
+      "expected_pages": [
+        13,
+        14
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 2,
+      "unsupported": 1,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "expressar a dificuldade de comunicação.",
+      "answer": "A função emotiva do poema evidencia a dificuldade de comunicação do eu lírico, como indica a referência à garganta como “a gruta que guarda o som” e ao fato de que “quando eu quero falar eu grito, quando eu quero gritar eu falo, o resultado Calo”. [1]",
+      "tokens": 2808,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 105,
+        "rerank_ms": 6339,
+        "geracao_ms": 1707,
+        "total_ms": 8150
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-047",
+      "area": "CH",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": 0.7077363133430481,
+      "cited_pages": [
+        20
+      ],
+      "expected_pages": [
+        20
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "Práticas de letramento e transformação cultural.",
+      "answer": "A alternativa correta é DD – Práticas de letramento e transformação cultural, pois o texto destaca que as filhas não sabiam escrever, indicando que a alfabetização e as mudanças nos hábitos de leitura alteraram as tradições e costumes sociofamiliares no século XIX. [1]",
+      "tokens": 2719,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 52,
+        "rerank_ms": 5928,
+        "geracao_ms": 1408,
+        "total_ms": 7388
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-078",
+      "area": "CH",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": 8.879939079284668,
+      "cited_pages": [
+        28
+      ],
+      "expected_pages": [
+        28
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "ocupação de lugares ociosos.",
+      "answer": "A prática agrícola destacada no texto apresenta como vantagem no espaço urbano a ocupação de lugares ociosos (alternativa AA). [1]",
+      "tokens": 2635,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 22,
+        "rerank_ms": 3717,
+        "geracao_ms": 1202,
+        "total_ms": 4941
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-060",
+      "area": "CH",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": -1.1966830492019653,
+      "cited_pages": [
+        23
+      ],
+      "expected_pages": [
+        23
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "violência patrimonial.",
+      "answer": "O texto indica que as condutas descritas são puníveis pela Lei Maria da Penha porque são formas de ação difamatória. [1]",
+      "tokens": 2740,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 57,
+        "rerank_ms": 3499,
+        "geracao_ms": 1194,
+        "total_ms": 4751
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-017",
+      "area": "LC",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": 2.4713051319122314,
+      "cited_pages": [
+        10
+      ],
+      "expected_pages": [
+        10
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "identidade da revista, voltada para a recepção e a promoção de ideias circulantes em livros.",
+      "answer": "A alternativa correta é AA, pois o texto afirma que o uso não padrão dos colchetes está correlacionado ao perfil de público‑alvo da revista. [1]",
+      "tokens": 2930,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 25,
+        "rerank_ms": 3656,
+        "geracao_ms": 1462,
+        "total_ms": 5143
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-009",
+      "area": "LC",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": 0.4585486054420471,
+      "cited_pages": [
+        7
+      ],
+      "expected_pages": [
+        7
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 2,
+      "raw_sentences": 2,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "diversidade dos meios disponíveis em uma época histórica.",
+      "answer": "A eficácia da propagação das notícias na Idade Média está diretamente relacionada à velocidade de circulação das notícias, conforme indicado no texto que menciona que um cavalo percorria 30 km por dia e que o tempo podia se acelerar dependendo do interesse da notícia. [1] Portanto, a alternativa correta é a letra AA – velocidade de circulação das notícias. [1]",
+      "tokens": 2588,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 36,
+        "rerank_ms": 2985,
+        "geracao_ms": 1303,
+        "total_ms": 4324
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-083",
+      "area": "CH",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": 5.980571746826172,
+      "cited_pages": [
+        29
+      ],
+      "expected_pages": [
+        29
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "diminuição da fertilidade.",
+      "answer": "A alternativa correta é a letra CC – diminuição da fertilidade, pois o texto indica que a ocupação desordenada inicia o processo de degradação do solo e impede sua recuperação ao reduzir a fertilidade do solo. [1]",
+      "tokens": 2798,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 23,
+        "rerank_ms": 3323,
+        "geracao_ms": 1119,
+        "total_ms": 4465
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-049",
+      "area": "CH",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": -1.3470191955566406,
+      "cited_pages": [
+        20
+      ],
+      "expected_pages": [
+        20,
+        21
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 2,
+      "unsupported": 1,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "Assegurar a integridade territorial. 21 –CH • 1º DIA • CADERNO 1 • AZUL–",
+      "answer": "A política demográfica descrita, que visa aumentar a proporção de chineses da etnia Han em Xinjiang por meio de subsídios e migração, tem como objetivo assegurar a integridade territorial da província. [1]",
+      "tokens": 2889,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 35,
+        "rerank_ms": 3224,
+        "geracao_ms": 2307,
+        "total_ms": 5577
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-043",
+      "area": "LC",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": -0.20765739679336548,
+      "cited_pages": [
+        18
+      ],
+      "expected_pages": [
+        18
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "metáforas relacionadas à trajetória pessoal e criadora do homenageado.",
+      "answer": "Uma das características desse discurso de homenagem é a presença de metáforas relacionadas à trajetória pessoal e criadora do homenageado. [1]",
+      "tokens": 2922,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 76,
+        "rerank_ms": 2985,
+        "geracao_ms": 1727,
+        "total_ms": 4813
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-075",
+      "area": "CH",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": -0.1954549252986908,
+      "cited_pages": [
+        27
+      ],
+      "expected_pages": [
+        27
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "C",
+      "gabarito_texto": "Condenação do preconceito racial.",
+      "answer": "A proposta de mudar a letra da música, removendo o termo “mulambo imundo”, reflete a condenação do preconceito racial, pois busca eliminar um vocábulo historicamente ligado à escravidão e ao racismo. [1]",
+      "tokens": 2874,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 34,
+        "rerank_ms": 3577,
+        "geracao_ms": 1038,
+        "total_ms": 4661
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-030",
+      "area": "LC",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": 4.655110836029053,
+      "cited_pages": [
+        14
+      ],
+      "expected_pages": [
+        14
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "culto ao medo, infiltrado em situações do cotidiano.",
+      "answer": "Sob a perspectiva do menino narrador, os fatos ficcionais esboçam o momento político da década de 1970 representado pelo culto ao medo infiltrado no cotidiano. [1]",
+      "tokens": 2927,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 38,
+        "rerank_ms": 3312,
+        "geracao_ms": 1247,
+        "total_ms": 4610
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-080",
+      "area": "CH",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": 7.14549446105957,
+      "cited_pages": [
+        28
+      ],
+      "expected_pages": [
+        28,
+        29
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "controlar as tensões políticas.",
+      "answer": "Os sindicatos rurais foram tratados dessa forma porque o governo pretendia utilizá‑los para controlar as tensões políticas, correspondendo à alternativa AA. [1]",
+      "tokens": 2889,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 37,
+        "rerank_ms": 3301,
+        "geracao_ms": 1622,
+        "total_ms": 4960
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-066",
+      "area": "CH",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": 2.463876724243164,
+      "cited_pages": [
+        25
+      ],
+      "expected_pages": [
+        25
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "recorrência da miséria.",
+      "answer": "A alternativa correta é AA recorrência da miséria, pois tanto o Texto I quanto o Texto II descrevem situações de fome e falta de recursos, refletindo a persistência da miséria no Brasil. [1]",
+      "tokens": 2894,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 29,
+        "rerank_ms": 2818,
+        "geracao_ms": 1358,
+        "total_ms": 4205
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-086",
+      "area": "CH",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": 6.792001724243164,
+      "cited_pages": [
+        30
+      ],
+      "expected_pages": [
+        30
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "E",
+      "gabarito_texto": "ruptura de valores institucionalizados.",
+      "answer": "O comportamento desenvolvido pela personagem evidencia uma postura de negação da ideia de subjetividade (alternativa BB). [1]",
+      "tokens": 2956,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 31,
+        "rerank_ms": 3627,
+        "geracao_ms": 1988,
+        "total_ms": 5660
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-032",
+      "area": "LC",
+      "dificuldade": "dificil",
+      "refused": false,
+      "reason": null,
+      "best_score": 2.9660274982452393,
+      "cited_pages": [
+        15
+      ],
+      "expected_pages": [
+        15
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "A",
+      "gabarito_texto": "inter-relação de referenciais estéticos aparentemente distanciados.",
+      "answer": "A alternativa correta é AA, pois o texto afirma que a interpretação musical de Jurandy do Sax apresenta um repertório caracterizado pela \"inter‑relação de referenciais estéticos aparentemente distanciados\". [1]",
+      "tokens": 3001,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 97,
+        "rerank_ms": 3548,
+        "geracao_ms": 1348,
+        "total_ms": 5003
+      },
+      "error": null
+    },
+    {
+      "id": "E1-LC-011",
+      "area": "LC",
+      "dificuldade": "facil",
+      "refused": false,
+      "reason": null,
+      "best_score": 3.504617691040039,
+      "cited_pages": [
+        7
+      ],
+      "expected_pages": [
+        7,
+        8
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 1,
+      "unsupported": 0,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "sensibilizar o público para a importância de uma direção responsável.",
+      "answer": "O objetivo do texto é sensibilizar o público para a importância de uma direção responsável, pois ele destaca a campanha do Maio Amarelo e enfatiza valores como civilidade, solidariedade e respeito para reduzir a violência no trânsito. [1]",
+      "tokens": 2950,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 64,
+        "rerank_ms": 3303,
+        "geracao_ms": 1734,
+        "total_ms": 5121
+      },
+      "error": null
+    },
+    {
+      "id": "E1-CH-074",
+      "area": "CH",
+      "dificuldade": "media",
+      "refused": false,
+      "reason": null,
+      "best_score": 4.1796369552612305,
+      "cited_pages": [
+        27
+      ],
+      "expected_pages": [
+        27
+      ],
+      "citation_ok": true,
+      "retrieved_ok": true,
+      "sentences_kept": 1,
+      "raw_sentences": 2,
+      "unsupported": 1,
+      "invalid_ids": 0,
+      "regenerated": false,
+      "gabarito": "D",
+      "gabarito_texto": "flexível no que diz respeito aos costumes religiosos.",
+      "answer": "A postura dos incas em relação aos costumes religiosos era flexível, pois, embora impusessem a adoração ao Sapa Inca e ao Sol, permitiam que os diferentes grupos continuassem adorando seus deuses locais e falando suas línguas nativas. [1]",
+      "tokens": 2992,
+      "models": [
+        "openai/gpt-oss-120b"
+      ],
+      "timings": {
+        "busca_ms": 69,
+        "rerank_ms": 3012,
+        "geracao_ms": 2166,
+        "total_ms": 5261
+      },
+      "error": null
+    }
+  ],
+  "summary": {
+    "set": "E1",
+    "url": "https://estudaia.estudaia-edge.workers.dev",
+    "rag_version": "1.1.0",
+    "n": 20,
+    "errors": 0,
+    "answered": 20,
+    "refused": 0,
+    "citacao_compativel_pct": 100,
+    "citacao_compativel_entre_respondidas_pct": 100,
+    "recuperacao_top5_pct": 100,
+    "afirmacoes_sem_apoio_pct": 12.5,
+    "afirmacoes_geradas": 24,
+    "afirmacoes_descartadas": 3,
+    "tokens": 57226,
+    "latencia_p50_ms": 5121,
+    "latencia_p95_ms": 9975
+  }
+}
