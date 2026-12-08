@@ -1,5 +1,7 @@
 # Arquitetura
 
+![Arquitetura do EstudaIA](arquitetura.svg)
+
 O pipeline segue as 16 etapas do documento de arquitetura do projeto. Esta página descreve como cada etapa foi
 implementada na edição web (publicada) e na edição servidor.
 

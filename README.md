@@ -61,28 +61,7 @@ O repositório tem duas implementações do mesmo pipeline, com os mesmos requis
 | **Web (publicada)** | Navegador (motor em `frontend/src/engine`) + Cloudflare Worker (`edge/`) | Sistema público, custo zero |
 | **Servidor** | FastAPI + RQ + PostgreSQL/pgvector + Redis + Caddy (`backend/`, `docker-compose.yml`) | Arquitetura original do projeto, auto-hospedável |
 
-```mermaid
-flowchart LR
-  subgraph Navegador
-    UI[Interface React] --> W[Web Worker do motor]
-    W --> X[Extração pdf.js / TXT / MD]
-    X --> S[Segmentação ~500 tokens, 15%]
-    S --> E[Embeddings e5 ONNX]
-    E --> DB[(IndexedDB, TTL 24 h)]
-    W --> H[Busca híbrida: cosseno + BM25, RRF]
-    H --> R[Reranqueador mMiniLM ONNX]
-    R --> T{maior escore ≥ τ?}
-    T -- não --> NO[Recusa: sem evidência]
-    T -- sim --> C[Contexto top-5, orçamento de tokens]
-    V[Verificação frase × trecho] --> UI
-  end
-  subgraph Cloudflare Worker
-    G[/api/generate: prompts, JSON Schema, cotas, filtro de saída/] --> GQ[(Groq gpt-oss-120b)]
-    M[/api/events: métricas anônimas/] --> DO[(Durable Object SQLite)]
-  end
-  C --> G --> V
-  W -.-> M
-```
+<p align="center"><img src="docs/arquitetura.svg" alt="Arquitetura do EstudaIA: navegador (ingestão e consulta), Cloudflare Worker e Groq" width="100%"></p>
 
 Fluxo de uma pergunta (etapas do documento de arquitetura): reescrita com histórico (7), busca híbrida (8),
 reranqueamento e limiar τ (9 / 9b), geração fundamentada em JSON (10), verificação de citações e filtro de saída (11),

@@ -1,0 +1,69 @@
+<svg viewBox="0 0 900 470" width="900" height="470" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+  </defs>
+  <rect width="900" height="470" fill="#ffffff"/>
+  <!-- navegador -->
+  <rect x="10" y="10" width="560" height="450" rx="10" fill="#f3f7ff" stroke="#2f6fd6" stroke-width="1.5"/>
+  <text x="24" y="32" font-weight="700" font-size="14" fill="#16325c">Navegador do estudante (os arquivos não saem daqui)</text>
+  <rect x="30" y="48" width="150" height="40" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="105" y="73" text-anchor="middle">Interface React</text>
+  <rect x="220" y="48" width="330" height="40" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="385" y="67" text-anchor="middle" font-weight="600">Web Worker: motor RAG</text><text x="385" y="82" text-anchor="middle" font-size="10.5" fill="#4a5670">Transformers.js + ONNX Runtime Web (WebAssembly)</text>
+  <line x1="180" y1="68" x2="218" y2="68" stroke="#3b4a66" marker-end="url(#a)"/>
+  <!-- ingestão -->
+  <text x="30" y="118" font-weight="700" fill="#16325c">Ingestão</text>
+  <g font-size="11">
+    <rect x="30" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="90" y="145" text-anchor="middle">Validação +</text><text x="90" y="160" text-anchor="middle">extração (pdf.js)</text>
+    <rect x="165" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="225" y="145" text-anchor="middle">Segmentação</text><text x="225" y="160" text-anchor="middle">~500 tokens, 15%</text>
+    <rect x="300" y="126" width="120" height="46" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="360" y="145" text-anchor="middle">Embeddings</text><text x="360" y="160" text-anchor="middle">multilingual-e5</text>
+    <rect x="435" y="126" width="115" height="46" rx="6" fill="#e8f5ec" stroke="#5aa772"/><text x="492" y="145" text-anchor="middle">IndexedDB</text><text x="492" y="160" text-anchor="middle">TTL 24 h</text>
+  </g>
+  <line x1="150" y1="149" x2="163" y2="149" stroke="#3b4a66" marker-end="url(#a)"/>
+  <line x1="285" y1="149" x2="298" y2="149" stroke="#3b4a66" marker-end="url(#a)"/>
+  <line x1="420" y1="149" x2="433" y2="149" stroke="#3b4a66" marker-end="url(#a)"/>
+  <!-- consulta -->
+  <text x="30" y="205" font-weight="700" fill="#16325c">Consulta</text>
+  <g font-size="11">
+    <rect x="30" y="213" width="120" height="50" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="90" y="233" text-anchor="middle">Busca híbrida</text><text x="90" y="249" text-anchor="middle">cosseno + BM25, RRF</text>
+    <rect x="165" y="213" width="120" height="50" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="225" y="233" text-anchor="middle">Reranqueador</text><text x="225" y="249" text-anchor="middle">mMiniLM, top-5</text>
+    <polygon points="360,211 420,238 360,265 300,238" fill="#fff6e5" stroke="#d99a1e"/><text x="360" y="236" text-anchor="middle">escore</text><text x="360" y="250" text-anchor="middle">≥ τ?</text>
+    <rect x="435" y="213" width="115" height="50" rx="6" fill="#fdecea" stroke="#c45a52"/><text x="492" y="233" text-anchor="middle">Recusa sem</text><text x="492" y="249" text-anchor="middle">chamar o LLM</text>
+    <rect x="300" y="300" width="120" height="50" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="360" y="320" text-anchor="middle">Contexto: 5 trechos</text><text x="360" y="336" text-anchor="middle">≤ 2.200 tokens</text>
+    <rect x="30" y="390" width="255" height="50" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="157" y="410" text-anchor="middle">Verificação: ID válido e similaridade</text><text x="157" y="426" text-anchor="middle">frase × trecho ≥ 0,80; regenera 1 vez</text>
+    <rect x="30" y="300" width="120" height="50" rx="6" fill="#fff" stroke="#9fb3d6"/><text x="90" y="320" text-anchor="middle">Resposta com</text><text x="90" y="336" text-anchor="middle">fontes clicáveis</text>
+  </g>
+  <line x1="150" y1="238" x2="163" y2="238" stroke="#3b4a66" marker-end="url(#a)"/>
+  <line x1="285" y1="238" x2="298" y2="238" stroke="#3b4a66" marker-end="url(#a)"/>
+  <line x1="420" y1="238" x2="433" y2="238" stroke="#3b4a66" marker-end="url(#a)"/><text x="426" y="230" font-size="10" fill="#b3261e">não</text>
+  <line x1="360" y1="265" x2="360" y2="298" stroke="#3b4a66" marker-end="url(#a)"/><text x="366" y="285" font-size="10" fill="#127a3a">sim</text>
+  <line x1="492" y1="172" x2="492" y2="190" stroke="#9fb3d6" stroke-dasharray="3 3"/><line x1="492" y1="190" x2="90" y2="190" stroke="#9fb3d6" stroke-dasharray="3 3"/><line x1="90" y1="190" x2="90" y2="211" stroke="#9fb3d6" stroke-dasharray="3 3" marker-end="url(#a)"/>
+  <line x1="157" y1="390" x2="100" y2="352" stroke="#3b4a66" marker-end="url(#a)"/>
+  <!-- borda -->
+  <rect x="610" y="10" width="280" height="300" rx="10" fill="#fff8ef" stroke="#d99a1e" stroke-width="1.5"/>
+  <text x="624" y="32" font-weight="700" font-size="14" fill="#7a4b00">Cloudflare Worker (gratuito)</text>
+  <g font-size="11">
+    <rect x="630" y="46" width="240" height="96" rx="6" fill="#fff" stroke="#e0b25c"/>
+    <text x="642" y="66" font-weight="600">POST /api/generate</text>
+    <text x="642" y="84">prompts e JSON Schema no servidor</text>
+    <text x="642" y="100">cotas por acesso e teto diário de tokens</text>
+    <text x="642" y="116">filtro de saída (marcador, segredos)</text>
+    <text x="642" y="132">chave do Groq como segredo</text>
+    <rect x="630" y="156" width="240" height="52" rx="6" fill="#fff" stroke="#e0b25c"/>
+    <text x="642" y="176" font-weight="600">POST /api/events · métricas CSV</text>
+    <text x="642" y="194">eventos anônimos, sem texto</text>
+    <rect x="630" y="222" width="240" height="40" rx="6" fill="#e8f5ec" stroke="#5aa772"/><text x="750" y="246" text-anchor="middle">Durable Object (SQLite)</text>
+    <text x="630" y="290" font-size="10.5" fill="#5b6780">também serve a interface com HTTPS, COOP/COEP</text>
+  </g>
+  <line x1="750" y1="208" x2="750" y2="220" stroke="#3b4a66" marker-end="url(#a)"/>
+  <!-- groq -->
+  <rect x="630" y="360" width="240" height="70" rx="10" fill="#f1ecfb" stroke="#7b5cc4" stroke-width="1.5"/>
+  <text x="750" y="386" text-anchor="middle" font-weight="700" fill="#4b2d99">Groq (gratuito)</text>
+  <text x="750" y="404" text-anchor="middle" font-size="11">gpt-oss-120b (resposta, resumo, quiz)</text>
+  <text x="750" y="420" text-anchor="middle" font-size="11">gpt-oss-20b (reescrita e reserva)</text>
+  <line x1="750" y1="142" x2="750" y2="150" stroke="#e0b25c"/>
+  <path d="M870 94 C 905 94, 905 395, 872 395" fill="none" stroke="#3b4a66" marker-end="url(#a)"/>
+  <!-- ligações navegador -> borda -->
+  <path d="M420 325 C 520 325, 540 110, 628 100" fill="none" stroke="#3b4a66" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="470" y="300" font-size="10.5" fill="#3b4a66">pergunta + 5 trechos</text>
+  <path d="M628 120 C 560 140, 560 415, 287 415" fill="none" stroke="#3b4a66" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="440" y="440" font-size="10.5" fill="#3b4a66">JSON: frases + IDs citados</text>
+</svg>
